@@ -79,7 +79,7 @@ arganista|Arganista di cava|m|argano, verricello, cava|ope cave:comuni|
 scalpellino|Scalpellino di cava|m|tagliapietre, pietra, cava|ope cave:qualificati|
 guardiano-di-centrale-elettrica|Guardiano di centrale elettrica|m|diga, custode, centrale|ope elettricita:comuni|
 [industria] Fabbriche e officine
-operaio-metalmeccanico|Operaio metalmeccanico|m|operaia metalmeccanica, metalmeccanico, operaio di fabbrica, operaio specializzato, tuta blu, factory worker|sito|
+operaio-metalmeccanico|Operaio metalmeccanico|m|operaio, operaia, operaia metalmeccanica, metalmeccanico, operaio di fabbrica, operaio specializzato, tuta blu, factory worker|sito|
 attrezzista-di-macchine-utensili|Attrezzista di macchine utensili|m|tornitore, tornitrice, fresatore, fresatrice, operatore CNC, macchine utensili|ctr 66 Z0720 op 13.0 pre=meccanica:specializzati|
 montatore-meccanico|Montatore meccanico|m|aggiustatore meccanico, montatrice, operaio Fiat, meccanico di fabbrica|ctr 69 Z0720 op 13.0 pre=meccanica:qualificati|
 manovale-metalmeccanico|Manovale metalmeccanico|m|operaio comune metalmeccanico, operaio generico di fabbrica|ctr 70 Z0720 op 13.0 pre=meccanica:manovali|
@@ -354,7 +354,7 @@ notaio|Notaio|m|notaia, notary|mef K01U|
 commercialista|Commercialista|m|dottore commercialista, ragioniere, dottoressa commercialista, accountant|cas|
 revisore-contabile|Revisore contabile|m|revisora, perito, liquidatore|mef K06U|
 traduttore|Traduttore o interprete|m|traduttrice, interprete, organizzatore di convegni|mef G53U|
-designer|Designer|m|stilista, arredatore, arredatrice, interior designer, grafico, fashion designer|mef G93U|
+designer|Designer|m|stilista, arredatore, arredatrice, interior designer, grafico, graphic designer, fashion designer|mef G93U|
 fotografo|Fotografo|m|fotografa, photographer|mef G74U|
 pubblicitario|Pubblicitario|m|pubblicitaria, pubbliche relazioni, comunicazione, social media manager, marketing|mef G82U|
 ricercatore-in-proprio|Ricercatore in proprio|m|ricerca e sviluppo, ricercatrice, consulente scientifico|mef G08S+G08U|

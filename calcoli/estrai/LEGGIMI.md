@@ -22,7 +22,7 @@ Quattro tabelle sono ricopiate a mano, con la fonte su ogni riga:
 | Tabella | Che cosa contiene |
 |---|---|
 | `istat-operai-1947-1953.csv` | Paghe lorde minime degli operai a Torino, Milano e Genova: Annuari statistici 1944-48 (tavola 391), 1949-50 (tavola 397) e 1954 |
-| `istat-salariati-agricoli.csv` | Paga annua minima dei salariati fissi dell'agricoltura, per provincia: Annuari dal 1954 al 1965 |
+| `istat-salariati-agricoli.csv` | Paga annua minima dei salariati fissi dell'agricoltura, per provincia: Annuari dal 1954 al 1965. Nell'Annuario del 1957 due righe di Bari sono scambiate, «Salariato non qualificato» e «Massaro di pecore»: al massaro è assegnata la cifra giusta, 282.040 lire |
 | `casse.csv` | Redditi medi dei professionisti, dalle casse di previdenza |
 | `a-mano.csv` | Paghe fissate da una legge o da un contratto, o lette in una pagina: sindaci, parlamentari, clero, soldati di leva, colf, mondine |
 

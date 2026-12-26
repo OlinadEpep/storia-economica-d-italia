@@ -61,6 +61,8 @@ export function calcola(voci: Voce[], conto: (...valori: number[]) => number): N
 }
 
 export const inLire = (anno: number): boolean => anno <= ULTIMO_ANNO_LIRE;
+/** «518.842 lire nette», «1.582 € netti». */
+export const nettiOLordi = (tipo: TipoPaga, anno: number): string => (tipo === 'netta' ? 'nett' : 'lord') + (inLire(anno) ? 'e' : 'i');
 
 export const seriePaga = (m: Mestiere, tipo: TipoPaga): Serie => `paga-${m}-${tipo}`;
 const serieOre = (m: Mestiere) => `ore-${m}` as NomeSerie;
@@ -76,6 +78,8 @@ export const riporta = (importo: number, da: number, a: number): number =>
   da === a ? importo : (inEuroDiOggi(importo, da) * (inLire(a) ? LIRE_PER_EURO : 1)) / voce('valore-della-moneta', a).valore!;
 
 export const paga = (m: Mestiere, tipo: TipoPaga, anno: number): Numero => calcola([voce(seriePaga(m, tipo), anno)], (p) => p);
+/** Vero se di un anno si conosce la paga lorda ma non la netta. */
+export const soloLorda = (m: Mestiere, anno: number): boolean => paga(m, 'lorda', anno).valore !== null && paga(m, 'netta', anno).valore === null;
 
 export const oreDiLavoro = (m: Mestiere, anno: number): Numero => calcola([voce(serieOre(m), anno)], (o) => o);
 /** Vero se in tutti questi anni si sa quante ore si lavorava. */

@@ -189,6 +189,8 @@ export function estremi(serie: Serie): { primo: number; ultimo: number } {
 /** Perché un dato manca: la nota della tabella, oppure gli anni in cui la serie comincia o finisce. */
 export function motivoMancanza(v: Voce): string {
   if (v.nota) return v.nota;
+  const { lorda } = serieDi(v.serie);
+  if (lorda && voce(lorda, v.anno).valore !== null) return 'Di quest’anno c’è solo la paga lorda';
   const { primo, ultimo } = estremi(v.serie);
   // Accanto a un prezzo che c'è, deve essere chiaro che a mancare è la paga.
   const diPaga = v.serie.startsWith('paga-');

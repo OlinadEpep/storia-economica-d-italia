@@ -144,13 +144,20 @@ interface Indice {
   radici: string[];
   altri: string[];
   altriInteri: Set<string>;
+  /** Le parole che valgono per tutto un gruppo di lavori, come «dipendente pubblico». */
+  gruppo: string[];
 }
+/** Chi non cerca un lavoro preciso ma un tipo di lavoro lo trova così, senza ripetere le stesse parole in centinaia di righe. */
+const parolaDiGruppo = ({ misura, settore }: Lavoro): string =>
+  misura.id === 'pubblico' ? 'dipendente pubblico' : misura.id !== 'autonomo' ? '' : `lavoratore autonomo partita iva${settore === 'Negozi e commercio' ? ' commerciante negoziante' : ''}`;
 const INDICE: Indice[] = MESTIERI.map((m) => {
   const nome = semplice(m.nome);
   const altri = m.altri.map(semplice);
   const nomi = nome.split(' ');
-  return { lavoro: m, nome, nomi, radici: nomi.map(radice), altri: [...new Set(altri.flatMap((x) => x.split(' ')))], altriInteri: new Set(altri) };
+  return { lavoro: m, nome, nomi, radici: nomi.map(radice), altri: [...new Set(altri.flatMap((x) => x.split(' ')))], altriInteri: new Set(altri), gruppo: parolaDiGruppo(m).split(' ').filter(Boolean) };
 });
+
+const DI_GRUPPO = 7;
 
 /** Quanto una parola cercata somiglia a un lavoro: più basso è meglio, nullo se non c'entra. */
 function punti(parola: string, l: Indice): number | null {
@@ -165,6 +172,7 @@ function punti(parola: string, l: Indice): number | null {
   if (comincia(l.altri, parola)) return 4;
   if (comincia(l.altri, r)) return 5;
   if (parola.length > 3 && [...l.nomi, ...l.altri].some((p) => p.includes(parola))) return 6;
+  if (parola.length > 2 && comincia(l.gruppo, r)) return DI_GRUPPO;
   return null;
 }
 
@@ -201,18 +209,20 @@ export function cerca(testo: string, tra: readonly Lavoro[] = MESTIERI): Ricerca
     INDICE.flatMap((l) => {
       if (ammessi && !ammessi.has(l.lavoro.id)) return [];
       let somma = 0;
+      let lungo = l.nome.length;
       for (const p of parole) {
         const x = misura(p, l);
         if (x === null) return [];
         somma += x;
+        if (x === DI_GRUPPO) lungo = 0;
       }
-      // Chi si chiama proprio così viene prima di tutti; a parità, chi ha il nome più corto.
+      // Chi si chiama proprio così viene prima di tutti; a parità, chi ha il nome più corto. Un gruppo intero si legge meglio in ordine alfabetico.
       if (l.nome === intero) somma -= 100;
       else if (l.altriInteri.has(intero)) somma -= 20;
       else if (l.nome.startsWith(intero)) somma -= 10;
-      return [{ l, somma }];
+      return [{ l, somma, lungo }];
     })
-      .sort((x, y) => x.somma - y.somma || x.l.nome.length - y.l.nome.length || x.l.nome.localeCompare(y.l.nome, 'it'))
+      .sort((x, y) => x.somma - y.somma || x.lungo - y.lungo || x.l.nome.localeCompare(y.l.nome, 'it'))
       .map((x) => x.l.lavoro);
   const trovati = con(punti);
   if (trovati.length) return { trovati, vicini: false };
@@ -226,7 +236,8 @@ export function altroNome(l: Lavoro, testo: string): string | undefined {
     const sue = semplice(nome).split(' ');
     return parole.filter((p) => sue.some((x) => x.startsWith(p) || x.startsWith(radice(p)))).length;
   };
-  if (quante(l.nome) === parole.length) return undefined;
+  const nelNome = quante(l.nome);
+  if (nelNome === parole.length) return undefined;
   const [migliore] = l.altri.map((nome) => ({ nome, n: quante(nome) })).sort((x, y) => y.n - x.n);
-  return migliore?.n ? migliore.nome : undefined;
+  return migliore && migliore.n > nelNome ? migliore.nome : undefined;
 }

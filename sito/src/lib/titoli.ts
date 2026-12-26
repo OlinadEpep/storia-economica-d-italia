@@ -1,6 +1,6 @@
 // I titoli delle pagine: gli stessi nella pagina già pronta e dopo un cambio di anno nel browser.
 import { ULTIMO_ANNO } from './archivio.ts';
-import { inStipendi, mestiereDiPartenza, paga, type Grande } from './calcoli.ts';
+import { inStipendi, mestiereDiPartenza, nettiOLordi, paga, type Grande } from './calcoli.ts';
 import { diOggi, importo, quantita } from './formato.ts';
 import { mestiere, type Mestiere } from './mestieri.ts';
 import { NOME_SITO } from './sito.ts';
@@ -29,7 +29,7 @@ export function descrizioneLavoro(m: Mestiere): string {
   const tipo = netto && paga(m, 'netta', ultimo).valore !== null ? 'netta' : 'lorda';
   const p = paga(m, tipo, ultimo).valore!;
   const oggi = diOggi(p, ultimo, ULTIMO_ANNO);
-  return `Nel ${ultimo} ${un} prendeva ${importo(p, ultimo)} ${tipo === 'netta' ? 'netti' : 'lordi'} al mese${oggi ? `, cioè ${oggi}` : ''}.${
+  return `Nel ${ultimo} ${un} prendeva ${importo(p, ultimo)} ${nettiOLordi(tipo, ultimo)} al mese${oggi ? `, cioè ${oggi}` : ''}.${
     primo < ultimo ? ` Tutte le paghe dal ${primo} al ${ultimo}, con le fonti.` : ''
   }`;
 }

@@ -1,7 +1,7 @@
 // La pagina di un anno e quella del confronto tra due anni: stesse righe, ma la prima mostra solo il suo anno.
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ANNI, PRIMO_ANNO, ULTIMO_ANNO } from '../lib/archivio.ts';
-import { annoConPaga, inStipendi, mestiereDiPartenza, misuraComune, paga, type TipoPaga } from '../lib/calcoli.ts';
+import { annoConPaga, inStipendi, mestiereDiPartenza, misuraComune, nettiOLordi, paga, soloLorda, type TipoPaga } from '../lib/calcoli.ts';
 import { ALTEZZA_MASSIMA, LARGHEZZA, disegnaScheda } from '../lib/disegna.ts';
 import { SP, diOggi, importo, quantita, stipendi } from '../lib/formato.ts';
 import { mestiere as mestiereDa, type Mestiere } from '../lib/mestieri.ts';
@@ -24,7 +24,7 @@ interface Props {
   secondo?: number;
 }
 
-/** «Nel 1981 un operaio metalmeccanico prendeva 518.842 lire netti al mese, cioè 1.296 € di oggi.» */
+/** «Nel 1981 un operaio metalmeccanico prendeva 518.842 lire nette al mese, cioè 1.296 € di oggi.» */
 function FrasePaga({ anno, mestiere: m, tipo, breve = false }: { anno: number; mestiere: Mestiere; tipo: TipoPaga; breve?: boolean }) {
   const n = paga(m, tipo, anno).valore;
   if (n === null) return <>{`Nel ${anno} la paga ${mestiereDa(m).dell} non è disponibile.`}</>;
@@ -33,7 +33,7 @@ function FrasePaga({ anno, mestiere: m, tipo, breve = false }: { anno: number; m
     <>
       Nel {anno} {breve ? '' : `${mestiereDa(m).un} prendeva `}
       <strong>{importo(n, anno)}</strong>
-      {breve ? '' : ` ${tipo === 'netta' ? 'netti' : 'lordi'} al mese`}
+      {breve ? '' : ` ${nettiOLordi(tipo, anno)} al mese`}
       {oggi && `, cioè ${oggi}`}.
     </>
   );
@@ -219,7 +219,8 @@ export default function Scheda({ modo, primo, secondo = primo }: Props) {
           {avviso && <p className="avviso">{avviso}</p>}
           {lavoro.netto && misura.ripiego && (
             <p className="avviso">
-              {solo ? `Nel ${a} il netto non è disponibile: i conti usano il lordo.` : 'Il netto manca in uno dei due anni: entrambe le colonne usano il lordo.'}
+              {solo ? `Nel ${a} il netto non è disponibile: i conti usano il lordo.` : 'Il netto manca in uno dei due anni: entrambe le colonne usano il lordo.'}{' '}
+              {anni.some((x) => soloLorda(m, x)) && lavoro.misura.senzaNetto}
             </p>
           )}
         </div>

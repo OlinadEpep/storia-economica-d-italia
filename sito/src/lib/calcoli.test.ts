@@ -1,7 +1,7 @@
 // Si lancia con `npm test`. I numeri attesi sono gli esempi di dati/LEGGIMI.md.
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { ANNI, NOMI_SERIE, PRIMO_ANNO, ULTIMO_ANNO, cambiTra, governiDi, voce } from './archivio.ts';
+import { ANNI, NOMI_SERIE, PRIMO_ANNO, ULTIMO_ANNO, cambiTra, governiDi, motivoMancanza, voce } from './archivio.ts';
 import {
   CIBI,
   CON_LE_ORE,
@@ -14,10 +14,13 @@ import {
   inStipendi,
   mestiereDiPartenza,
   misuraComune,
+  nettiOLordi,
   oreDiLavoro,
   paga,
   prezzo,
   riporta,
+  seriePaga,
+  soloLorda,
   ultimaPaga,
 } from './calcoli.ts';
 import { data, euro, importo, leggiImporto, minuti, numero, percento, periodi, quantita, quantitaDiCibo, stipendi, tempoDiPaga, testoVoce } from './formato.ts';
@@ -161,6 +164,19 @@ test('ogni valore delle tabelle ha un formato', () => {
       const v = voce(s, a);
       if (!conFormatoProprio.test(s)) assert.equal(testoVoce(v, ULTIMO_ANNO) === null, v.valore === null);
     }
+});
+
+test('netti e lordi vanno d’accordo con la moneta', () => {
+  assert.equal(nettiOLordi('netta', 1981), 'nette');
+  assert.equal(nettiOLordi('lorda', 2001), 'lorde');
+  assert.equal(nettiOLordi('netta', 2002), 'netti');
+  assert.equal(nettiOLordi('lorda', 2025), 'lordi');
+});
+
+test('dove di un anno c’è solo la paga lorda si dice perché', () => {
+  assert.ok(soloLorda('linotipista', 1955) && !soloLorda('linotipista', 1980) && !soloLorda('linotipista', 2020));
+  assert.match(motivoMancanza(voce(seriePaga('linotipista', 'netta'), 1955)), /solo la paga lorda/);
+  for (const m of MESTIERI) if (ANNI.some((a) => soloLorda(m.id, a))) assert.ok(m.misura.senzaNetto, m.id);
 });
 
 test('i numeri si scrivono all’italiana', () => {

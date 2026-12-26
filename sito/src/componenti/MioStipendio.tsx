@@ -2,7 +2,7 @@
 // nelle immagini o nella memoria del browser.
 import { useEffect, useId, useMemo, useState } from 'react';
 import { ANNI, ULTIMO_ANNO, motivoMancanza, voce } from '../lib/archivio.ts';
-import { CON_LE_ORE, inEuroDiOggi, inLire, inStipendiDi, paga, riporta, seriePaga } from '../lib/calcoli.ts';
+import { CON_LE_ORE, inEuroDiOggi, inLire, inStipendiDi, nettiOLordi, paga, riporta, seriePaga } from '../lib/calcoli.ts';
 import { colore, decennio } from '../lib/colori.ts';
 import { SP, euro, importo, leggiImporto, numero, quantita, stipendi } from '../lib/formato.ts';
 import { mestiere as mestiereDa } from '../lib/mestieri.ts';
@@ -42,7 +42,6 @@ export default function MioStipendio() {
 
   const mio = leggiImporto(scritto);
   const moneta = inLire(anno) ? 'lire' : '€';
-  const aggettivo = scelte.tipo === 'netta' ? 'netti' : 'lordi';
   const oggi = mio === null ? null : inEuroDiOggi(mio, anno);
 
   const problema =
@@ -259,7 +258,7 @@ export default function MioStipendio() {
             <section aria-labelledby="tutti-gli-anni">
               <h2 id="tutti-gli-anni">Il tuo stipendio in tutti gli anni</h2>
               <p className="premessa">
-                Per ogni anno: l’importo che valeva quanto i tuoi {importo(mio, anno)} {aggettivo} del {anno}, e quanti ne servivano.
+                Per ogni anno: l’importo che valeva quanto {inLire(anno) ? 'le tue' : 'i tuoi'} {importo(mio, anno)} {nettiOLordi(scelte.tipo, anno)} del {anno}, e quanti ne servivano.
               </p>
               <details className="apri">
                 <summary>

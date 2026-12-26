@@ -1,7 +1,7 @@
 // La pagina di un lavoro: la sua paga in tutti gli anni, quanto ci si comprava, come è misurata e da dove viene.
 import { useMemo, useState, type CSSProperties } from 'react';
 import { ULTIMO_ANNO, voce } from '../lib/archivio.ts';
-import { seriePaga } from '../lib/calcoli.ts';
+import { seriePaga, soloLorda } from '../lib/calcoli.ts';
 import { ALTEZZA_MASSIMA, LARGHEZZA, disegnaAndamento } from '../lib/disegna.ts';
 import { diOggi, importo } from '../lib/formato.ts';
 import { PER_SETTORE, mestiere, type Mestiere } from '../lib/mestieri.ts';
@@ -94,7 +94,8 @@ export default function PaginaLavoro({ lavoro: id }: { lavoro: Mestiere }) {
           {!unoSolo && <Grafico dati={dati} anno={anno} alCambio={setAnno} nome={`${l.nome}, paga ${tipo} in euro di oggi`} />}
           <p className="didascalia">
             {unoSolo ? `Per questo lavoro c’è solo la paga del ${l.primo}.` : 'La paga di un mese di ogni anno, riportata a oggi con l’aumento medio dei prezzi.'}{' '}
-            {!l.netto && `C’è solo il lordo. ${l.misura.senzaNetto}`}{' '}
+            {!l.netto && `C’è solo il lordo. ${l.misura.senzaNetto}`}
+            {tipo === 'netta' && dati.anni.some((a) => soloLorda(id, a)) && `Per alcuni anni c’è solo il lordo. ${l.misura.senzaNetto}`}{' '}
             {dati.stime === 'tutte' ? 'Tutti i numeri sono stime.' : dati.stime === 'alcune' ? 'Dove la linea è tratteggiata il numero è una stima.' : ''}
           </p>
           <Condividi

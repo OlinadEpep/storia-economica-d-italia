@@ -47,7 +47,7 @@ Si sceglie un bene e si vede come cambia nel tempo: casa, monolocale, auto, pane
 
 Si scrive il nome di un lavoro e si apre la sua pagina.
 
-- La ricerca capisce sinonimi, maschile e femminile, plurale ed errori di battitura. Se non trova niente lo dice, e propone i nomi più vicini.
+- La ricerca capisce sinonimi, maschile e femminile, plurale ed errori di battitura. Trova anche un tipo di lavoro, come «dipendente pubblico» o «partita iva». Se non trova niente lo dice, e propone i nomi più vicini.
 - I lavori sono divisi in 19 settori. Due gruppi raccolgono quelli spariti o quasi e quelli nati dopo il 1946: li ha scelti il progetto, non una fonte.
 - La pagina di un lavoro mostra la paga di ogni anno, che cosa misura, quanti stipendi servivano per casa e auto, le fonti e gli altri lavori del settore.
 - La stessa ricerca serve a scegliere il lavoro nelle altre pagine. Se nell'anno aperto quel lavoro non ha una paga, il sito lo scrive e porta all'anno più vicino.

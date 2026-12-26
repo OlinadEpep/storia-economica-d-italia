@@ -55,12 +55,24 @@ test('la ricerca trova un lavoro con il femminile, il plurale, gli accenti e gli
     ['maestra', 'maestro-scuola-primaria'],
     ['dattilografo', 'dattilografa'],
     ['l’attore', 'attore'],
+    ['operaio', 'operaio-metalmeccanico'],
+    ['impiegato', 'impiegato-industria'],
   ])
     assert.equal(trova(testo)[0], id, testo);
   assert.ok(trova('lattaio').length > 0);
   // Anche con la parola a metà.
   assert.ok(trova('infe').includes('infermiere'));
   assert.deepEqual(cerca('  ').trovati.length, MESTIERI.length);
+});
+
+test('si può cercare anche un tipo di lavoro', () => {
+  const pubblici = MESTIERI.filter((m) => m.misura.id === 'pubblico');
+  for (const testo of ['dipendente pubblico', 'dipendenti pubblici']) for (const m of pubblici) assert.ok(trova(testo).includes(m.id), `${testo}: manca ${m.nome}`);
+  assert.equal(trova('partita iva').length >= MESTIERI.filter((m) => m.misura.id === 'autonomo').length, true);
+  assert.ok(trova('commerciante').length > 30);
+  // Chi ha proprio quella parola nel nome resta davanti al gruppo.
+  assert.equal(trova('commerciante')[0], 'commerciante-di-bestiame');
+  assert.equal(trova('medico')[0], 'medico-ospedaliero');
 });
 
 test('ogni lavoro si trova con il suo nome e con ognuno degli altri nomi', () => {
@@ -86,6 +98,7 @@ test('i risultati dicono con quale altro nome sono stati trovati', () => {
   assert.equal(altroNome(caseificio, 'lattaio'), 'lattaio');
   assert.equal(altroNome(mestiere('muratore'), 'muratori'), undefined);
   assert.equal(altroNome(mestiere('sviluppatore-software'), 'software'), undefined);
+  assert.equal(altroNome(mestiere('medico-ospedaliero'), 'medico pubblico'), undefined);
 });
 
 test('senza accenti, segni e maiuscole', () => {
