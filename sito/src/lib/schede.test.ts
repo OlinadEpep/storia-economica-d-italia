@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { ANNI, FONTI, NOMI_SERIE, PRIMO_ANNO, ULTIMO_ANNO, descrizione } from './archivio.ts';
 import { CIBI, GRANDI, MESTIERI, inStipendi, mestiereDiPartenza, misuraComune, type Bene } from './calcoli.ts';
+import { disegnaScheda } from './disegna.ts';
 import { LARGHEZZA_MURO, altezzaMuro, mattoncini } from './muro.ts';
 import { altriDati, righeGrandi, righePaese, righePaga, righeStipendio, type Riga } from './schede.ts';
 import { andamento, isolati, posizioneX, posizioneY, tratti } from './tempo.ts';
@@ -43,14 +44,18 @@ const scheda = (anni: number[], m: (typeof MESTIERI)[number]['id'], tipo: 'netta
   ...altriDati(anni, m, tipo).flatMap((g) => g.righe),
 ];
 
-test('la scheda di ogni anno, per ogni mestiere, netta e lorda', () => {
+test('la scheda di ogni anno e il suo confronto con l’ultimo, per ogni mestiere, netta e lorda', () => {
   for (const anno of ANNI)
     for (const { id } of MESTIERI)
-      for (const tipo of ['netta', 'lorda'] as const) {
-        const anni = anno === ULTIMO_ANNO ? [anno] : [anno, ULTIMO_ANNO];
-        controllaRighe(scheda(anni, id, tipo), anni, `${anno} ${id} ${tipo}`);
-        controlla(altriDati(anni, id, tipo).map((g) => [g.titolo, g.premessa]).flat().filter(Boolean), `${anno} ${id}`);
-      }
+      for (const tipo of ['netta', 'lorda'] as const)
+        for (const anni of [[anno], [anno, ULTIMO_ANNO]]) {
+          const dove = `${anni.join(' e ')} ${id} ${tipo}`;
+          const righe = scheda(anni, id, tipo);
+          controllaRighe(righe, anni, dove);
+          controlla(altriDati(anni, id, tipo).map((g) => [g.titolo, g.premessa]).flat().filter(Boolean), dove);
+          // Con un anno solo non c'è niente da confrontare.
+          if (anni.length === 1) assert.ok(righe.every((r) => r.cambi.length === 0), dove);
+        }
 });
 
 test('il confronto tra ogni coppia di anni, in tutti e due i versi', () => {
@@ -87,6 +92,23 @@ test('il muro ha un mattoncino per stipendio, in file da 13', () => {
     const n = inStipendi('casa', anno, mestiereDiPartenza(anno), 'netta').valore!;
     for (const x of mattoncini(n)) assert.ok(x.x + x.largo <= LARGHEZZA_MURO + 1e-9 && x.y + x.alto <= altezzaMuro(n) + 1e-9);
   }
+});
+
+test('nell’immagine da scaricare i mattoncini sono grandi uguale in tutte le righe', () => {
+  for (const anno of ANNI)
+    for (const { id } of MESTIERI)
+      for (const anni of [[anno], [anno, ULTIMO_ANNO]]) {
+        // Una tela finta, che segna solo l'altezza dei mattoncini: i fili sono alti 2 e lo sfondo più di 1.000.
+        const altezze = new Set<string>();
+        const finta: Record<string, unknown> = {
+          measureText: (testo: string) => ({ width: testo.length * 10 }),
+          fillRect: (_x: number, _y: number, _largo: number, alto: number) => alto > 2 && alto < 100 && altezze.add(alto.toFixed(3)),
+        };
+        const ctx = new Proxy(finta, { get: (o, nome) => o[String(nome)] ?? (() => {}) }) as unknown as CanvasRenderingContext2D;
+        disegnaScheda({ ctx, carattere: () => {} }, { anni, mestiere: id, tipo: 'netta' }, 'firma');
+        assert.ok(altezze.size <= 1, `${anni.join(' e ')} ${id}: ${[...altezze].join(', ')}`);
+        if (anno !== PRIMO_ANNO) assert.equal(altezze.size, 1, `${anni.join(' e ')} ${id}`);
+      }
 });
 
 const BENI: Bene[] = [...GRANDI, ...CIBI.map((c) => c.id)];

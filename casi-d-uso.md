@@ -1,6 +1,6 @@
 # Casi d'uso
 
-Confermati il 25 dicembre 2026. Questo documento dice che cosa fa il sito e con quali regole. Le scelte tecniche sono in fondo. Il nome del sito è ancora da decidere.
+Confermati il 25 dicembre 2026. Dal 26 dicembre la scheda di un anno mostra solo quell'anno, senza confronti automatici. Questo documento dice che cosa fa il sito e con quali regole. Le scelte tecniche sono in fondo. Il nome del sito è ancora da decidere.
 
 ## Scopo
 
@@ -14,9 +14,9 @@ Un sito open source che mostra agli italiani i dati economici del Paese, anno pe
 
 ### 1. Scegliere un anno (uso principale)
 
-Il sito si apre sull'ultimo anno completo. Da lì si sceglie un altro anno e si vedono, in quest'ordine:
+Il sito si apre sull'ultimo anno completo. Da lì si sceglie un altro anno e si vedono solo i suoi dati, in quest'ordine:
 
-1. **Sei numeri**, con accanto gli stessi valori dell'ultimo anno completo:
+1. **Sei numeri:**
    - casa di 90 m², in stipendi
    - monolocale di 30 m², in stipendi
    - auto più venduta dell'anno, in stipendi
@@ -26,7 +26,7 @@ Il sito si apre sull'ultimo anno completo. Da lì si sceglie un altro anno e si 
 2. **La paga del mestiere scelto**, lorda e netta.
 3. **Gli altri dati dell'anno:** prezzi, conti dello Stato, lavoro, popolazione, immigrazione, pensioni, governo in carica e al massimo tre fatti dell'anno.
 
-La scheda dell'ultimo anno completo ha una sola colonna.
+Nessun confronto parte da solo: per mettere due anni uno accanto all'altro si va nella sezione apposita.
 
 ### 2. Confrontare due anni
 

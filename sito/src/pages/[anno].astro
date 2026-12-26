@@ -10,5 +10,5 @@ const anno = Number(Astro.params.anno);
 
 <Base titolo={titoloAnno(anno)} descrizione={descrizioneAnno(anno)} {anno} sezione="anno" canonico={anno === ULTIMO_ANNO ? '/' : `/${anno}/`} conScelte
   anteprima={{ indirizzo: `/anteprime/${anno}.png`, testo: descrizioneAnno(anno) }}>
-  <Scheda client:load modo="anno" primo={anno} secondo={ULTIMO_ANNO} />
+  <Scheda client:load modo="anno" primo={anno} />
 </Base>

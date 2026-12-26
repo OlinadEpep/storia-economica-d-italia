@@ -31,9 +31,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./.github/immagini/un-anno.png" width="100%" alt="Una casa di 90 m² nel 1965 e nel 2025: 92 e 86 stipendi, disegnati come due muri di mattoncini. Sono stime.">
+      <img src="./.github/immagini/un-anno.png" width="100%" alt="Una casa di 90 m² nel 1965: 92 stipendi, disegnati come un muro di mattoncini. È una stima.">
       <h3>Scegliere un anno</h3>
-      <p>Sei numeri accanto a quelli dell'ultimo anno: casa, monolocale, auto, inflazione, disoccupati e debito pubblico. Sotto trovi la paga e tutti gli altri dati.</p>
+      <p>Vedi solo i dati di quell'anno. In cima sei numeri: casa, monolocale, auto, inflazione, disoccupati e debito pubblico. Sotto, la paga e tutto il resto.</p>
     </td>
     <td width="50%" valign="top">
       <img src="./.github/immagini/due-anni.png" width="100%" alt="Il 1985 e il 2015 a confronto: 80 e 115 stipendi per una casa di 90 m², sulla striscia di tutti gli anni. Sono stime, con la paga netta di un operaio metalmeccanico.">

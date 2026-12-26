@@ -113,7 +113,8 @@ async function testata({ nome, largo, alto, margine, passo, scala, base, titolo,
 /* Il sito in uso: la striscia degli anni percorsa dal 1950 all'ultimo anno. */
 
 async function animazione() {
-  const pagina = await browser.newPage({ viewport: { width: 900, height: 816 }, deviceScaleFactor: 1.4, ...COME_CHI_VISITA });
+  // Alta quanto basta per vedere intero anche il muro più alto, quello del 2007.
+  const pagina = await browser.newPage({ viewport: { width: 1200, height: 1060 }, deviceScaleFactor: 1.2, ...COME_CHI_VISITA });
   await pagina.goto(`${SITO}/1950/`, { waitUntil: 'networkidle' });
   // Chi trascina non vede l'anello che segue la tastiera.
   await pagina.addStyleTag({ content: '.striscia-maniglia, .striscia-maniglia::after { outline: none !important; }' });

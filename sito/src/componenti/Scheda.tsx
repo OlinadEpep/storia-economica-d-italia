@@ -1,4 +1,4 @@
-// La pagina di un anno e quella del confronto tra due anni: stessi dati, stesse righe.
+// La pagina di un anno e quella del confronto tra due anni: stesse righe, ma la prima mostra solo il suo anno.
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ANNI, PRIMO_ANNO, ULTIMO_ANNO } from '../lib/archivio.ts';
 import { inStipendi, mestiere as mestiereDa, mestiereDiPartenza, misuraComune, paga, type Mestiere, type TipoPaga } from '../lib/calcoli.ts';
@@ -19,7 +19,8 @@ import Striscia from './Striscia.tsx';
 interface Props {
   modo: 'anno' | 'confronto';
   primo: number;
-  secondo: number;
+  /** Serve solo nel confronto. */
+  secondo?: number;
 }
 
 /** «Nel 1981 un operaio metalmeccanico prendeva 518.842 lire netti al mese, cioè 1.296 € di oggi.» */
@@ -42,14 +43,14 @@ const annoDalPercorso = (): number | null => {
   return m ? leggiAnno(`?anno=${m[1]}`, 'anno') : null;
 };
 
-export default function Scheda({ modo, primo, secondo }: Props) {
+export default function Scheda({ modo, primo, secondo = primo }: Props) {
   const [scelte, cambiaScelte] = usaScelte();
   const [a, setA] = useState(primo);
   const [b, setB] = useState(secondo);
   /** Letto ad alta voce quando l'anno cambia con le frecce: gli altri comandi si leggono da soli. */
   const [annuncio, setAnnuncio] = useState('');
 
-  const anni = useMemo(() => (a === b ? [a] : [a, b]), [a, b]);
+  const anni = useMemo(() => (modo === 'anno' || a === b ? [a] : [a, b]), [modo, a, b]);
   const m = scelte.mestiere ?? mestiereDiPartenza(...anni);
   const misura = misuraComune(m, scelte.tipo, anni);
   const cerca = scriviScelte(scelte);
@@ -117,7 +118,7 @@ export default function Scheda({ modo, primo, secondo }: Props) {
   const risposta = () => {
     const [x, y] = [barre[a - PRIMO_ANNO], barre[b - PRIMO_ANNO]];
     const per = `per una casa di 90${SP}m²`;
-    if (modo === 'anno' || solo) return x === null ? `Conto non disponibile ${per}` : <><strong>{stipendi(x)}</strong> {per}</>;
+    if (solo) return x === null ? `Conto non disponibile ${per}` : <><strong>{stipendi(x)}</strong> {per}</>;
     return (
       <>
         <strong>{x === null ? 'non disponibile' : stipendi(x)}</strong> nel {a}, <strong>{y === null ? 'non disponibile' : quantita(y)}</strong> nel {b} {per}
@@ -177,7 +178,6 @@ export default function Scheda({ modo, primo, secondo }: Props) {
             <Striscia
               valori={barre}
               scelti={modo === 'anno' ? [a] : [a, b]}
-              riferimento={modo === 'anno' ? ULTIMO_ANNO : undefined}
               alCambio={vai}
               descrivi={descrivi}
               nomi={modo === 'anno' ? ['Anno, sulla linea del tempo'] : ['Primo anno, sulla linea del tempo', 'Secondo anno, sulla linea del tempo']}
@@ -193,7 +193,7 @@ export default function Scheda({ modo, primo, secondo }: Props) {
           <Comandi mestiere={m} tipo={misura.tipo} alMestiere={scegliMestiere} alTipo={(tipo) => scegli({ tipo })} />
           <p className="frase-paga">
             <FrasePaga anno={a} mestiere={m} tipo={misura.tipo} />
-            {modo === 'confronto' && !solo && (
+            {!solo && (
               <>
                 {' '}
                 <FrasePaga anno={b} mestiere={m} tipo={misura.tipo} breve />
@@ -208,7 +208,11 @@ export default function Scheda({ modo, primo, secondo }: Props) {
           {scelte.mestiere === null && anni.includes(PRIMO_ANNO) && (
             <p className="avviso">Nel {PRIMO_ANNO} la paga dell’operaio non è disponibile: qui c’è l’impiegato dei ministeri.</p>
           )}
-          {misura.ripiego && <p className="avviso">Il netto manca in uno dei due anni: entrambe le colonne usano il lordo.</p>}
+          {misura.ripiego && (
+            <p className="avviso">
+              {solo ? `Nel ${a} il netto non è disponibile: i conti usano il lordo.` : 'Il netto manca in uno dei due anni: entrambe le colonne usano il lordo.'}
+            </p>
+          )}
         </div>
       </section>
 
@@ -267,7 +271,7 @@ export default function Scheda({ modo, primo, secondo }: Props) {
           <p className="nota-fondo">«Oggi» vuol dire {ULTIMO_ANNO}, l’ultimo anno completo.</p>
           <nav className="prosegui" aria-label="Continua">
             {modo === 'anno' ? (
-              <a href={percorso('/confronto/') + scriviScelte(scelte, { da: a, a: solo ? a - 50 : ULTIMO_ANNO })}>Confronta il {a} con un altro anno</a>
+              <a href={percorso('/confronto/') + scriviScelte(scelte, { da: a, a: a === ULTIMO_ANNO ? a - 50 : ULTIMO_ANNO })}>Confronta il {a} con un altro anno</a>
             ) : (
               <a href={percorso(`/${a}/`) + cerca}>Apri la scheda del {a}</a>
             )}

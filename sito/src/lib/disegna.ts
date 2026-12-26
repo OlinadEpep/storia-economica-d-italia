@@ -153,7 +153,10 @@ export function disegnaScheda(t: Tela, { anni, mestiere: m, tipo }: Scelta, firm
   const paese = righePaese(anni);
 
   const largoNumero = solo ? 330 : 176;
-  const cella = (c: Cella, x: number, alto: number, base: number, contorno: boolean) => {
+  // Un mattoncino è sempre uno stipendio, quindi è grande uguale in tutte le righe: la misura la decide il muro più alto.
+  const muroPiuAlto = Math.max(...grandi.flatMap((r) => r.celle.map((c) => (c.muro ? altezzaMuro(c.muro) : 0))));
+  const scala = Math.min((COL - largoNumero - 14) / LARGHEZZA_MURO, (solo ? 250 : 170) / muroPiuAlto);
+  const cella = (c: Cella, x: number, base: number, contorno: boolean) => {
     if (!c.testo) {
       scrivi(t, 'non disponibile', x, base - 34, { corpo: 28, tinta: VELATO });
       return;
@@ -162,11 +165,7 @@ export function disegnaScheda(t: Tela, { anni, mestiere: m, tipo }: Scelta, firm
     scrivi(t, c.testo.valore, x - corpo * 0.03, base - (solo ? 46 : 40), { corpo, peso: 800, largo: true, entro: largoNumero });
     const l = scrivi(t, c.testo.valore === '1' ? 'stipendio' : 'stipendi', x, base, { corpo: 25 });
     if (c.etichetta === 'stima') segnoStima(t, x + l + 10, base, 18);
-    if (c.muro) {
-      const inizio = x + largoNumero + 14;
-      const scala = Math.min((x + COL - inizio) / LARGHEZZA_MURO, alto / altezzaMuro(c.muro));
-      muro(t, c.muro, inizio, base, scala, contorno);
-    }
+    if (c.muro) muro(t, c.muro, x + largoNumero + 14, base, scala, contorno);
   };
 
   for (const r of grandi) {
@@ -176,12 +175,8 @@ export function disegnaScheda(t: Tela, { anni, mestiere: m, tipo }: Scelta, firm
     if (modelli && solo) scrivi(t, r.celle[0].sopra!, M + COL, y + 42, { corpo: 28, allinea: 'right', tinta: VELATO });
     if (modelli && !solo) r.celle.forEach((c, i) => c.sopra && scrivi(t, c.sopra, colonna(i), y + 78, { corpo: 26, tinta: VELATO, entro: COL }));
     const testa = modelli && !solo ? 92 : 56;
-    // Lo spazio dei mattoncini: tutti i muri di una riga hanno la stessa scala.
-    const scala = (COL - largoNumero - 14) / LARGHEZZA_MURO;
-    const muri = Math.max(...r.celle.map((c) => (c.muro ? altezzaMuro(c.muro) * scala : 0)));
-    const alto = Math.max(solo ? 124 : 100, Math.min(muri, solo ? 250 : 170));
-    const base = y + testa + alto;
-    r.celle.forEach((c, i) => cella(c, colonna(i), alto, base, i > 0));
+    const base = y + testa + Math.max(solo ? 124 : 100, ...r.celle.map((c) => (c.muro ? altezzaMuro(c.muro) * scala : 0)));
+    r.celle.forEach((c, i) => cella(c, colonna(i), base, i > 0));
     y = base + 26;
   }
 
