@@ -1,0 +1,15 @@
+---
+import PaginaLavoro from '../../componenti/PaginaLavoro.tsx';
+import Base from '../../layouts/Base.astro';
+import { MESTIERI, mestiere } from '../../lib/mestieri.ts';
+import { descrizioneLavoro, titoloLavoro } from '../../lib/titoli.ts';
+
+export const getStaticPaths = () => MESTIERI.map((m) => ({ params: { lavoro: m.id } }));
+const id = Astro.params.lavoro!;
+const { ultimo } = mestiere(id);
+---
+
+<Base titolo={titoloLavoro(id)} descrizione={descrizioneLavoro(id)} anno={ultimo} sezione="lavori" canonico={`/lavori/${id}/`} conScelte
+  anteprima={{ indirizzo: `/anteprime/${ultimo}.png`, testo: descrizioneLavoro(id) }}>
+  <PaginaLavoro client:load lavoro={id} />
+</Base>

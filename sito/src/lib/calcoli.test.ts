@@ -2,8 +2,26 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { ANNI, NOMI_SERIE, PRIMO_ANNO, ULTIMO_ANNO, cambiTra, governiDi, voce } from './archivio.ts';
-import { CIBI, GRANDI, MESTIERI, inEuroDiOggi, inMinuti, inStipendi, mestiereDiPartenza, misuraComune, oreDiLavoro, paga, prezzo, riporta } from './calcoli.ts';
-import { data, euro, importo, leggiImporto, minuti, numero, percento, quantita, stipendi, tempoDiPaga, testoVoce } from './formato.ts';
+import {
+  CIBI,
+  CON_LE_ORE,
+  GRANDI,
+  annoConPaga,
+  ciSonoLeOre,
+  inEuroDiOggi,
+  inMinuti,
+  inQuantita,
+  inStipendi,
+  mestiereDiPartenza,
+  misuraComune,
+  oreDiLavoro,
+  paga,
+  prezzo,
+  riporta,
+  ultimaPaga,
+} from './calcoli.ts';
+import { data, euro, importo, leggiImporto, minuti, numero, percento, periodi, quantita, quantitaDiCibo, stipendi, tempoDiPaga, testoVoce } from './formato.ts';
+import { MESTIERI, mestiere } from './mestieri.ts';
 
 const sp = (s: string) => s.replaceAll('\u00a0', ' ');
 const OPERAIO = 'operaio-metalmeccanico';
@@ -26,7 +44,8 @@ test('ogni conto dà un numero positivo oppure «non disponibile»', () => {
         const conti = [
           paga(id, tipo, anno),
           ...GRANDI.map((b) => inStipendi(b, anno, id, tipo)),
-          ...CIBI.map((c) => inMinuti(c.id, anno, id, tipo)),
+          ...CIBI.map((c) => inQuantita(c.id, anno, id, tipo)),
+          ...(CON_LE_ORE.includes(id) ? CIBI.map((c) => inMinuti(c.id, anno, id, tipo)) : []),
           ...CIBI.map((c) => prezzo(c.id, anno)),
         ];
         for (const c of conti) {
@@ -36,13 +55,57 @@ test('ogni conto dà un numero positivo oppure «non disponibile»', () => {
       }
 });
 
-test('il netto non supera mai il lordo', () => {
-  for (const anno of ANNI)
-    for (const { id } of MESTIERI) {
+test('il netto non supera mai il lordo, e c’è solo se c’è il lordo', () => {
+  for (const { id, netto } of MESTIERI) {
+    let quanti = 0;
+    for (const anno of ANNI) {
       const [n, l] = [paga(id, 'netta', anno).valore, paga(id, 'lorda', anno).valore];
-      assert.equal(n === null, l === null);
-      if (n !== null && l !== null) assert.ok(n < l, `${id} ${anno}`);
+      if (n === null) continue;
+      quanti++;
+      assert.ok(l !== null && n < l, `${id} ${anno}`);
     }
+    assert.equal(quanti > 0, netto, id);
+  }
+});
+
+test('ogni lavoro ha una paga nel suo primo e nel suo ultimo anno, e nessuna fuori', () => {
+  for (const { id, primo, ultimo } of MESTIERI) {
+    const con = ANNI.filter((a) => paga(id, 'lorda', a).valore !== null);
+    assert.equal(con[0], primo, id);
+    assert.equal(con.at(-1), ultimo, id);
+    assert.ok(ultimaPaga(id, 'netta').valore > 0, id);
+    for (const a of ANNI) {
+      const vicino = annoConPaga(id, a);
+      assert.ok(con.includes(vicino), id);
+      if (con.includes(a)) assert.equal(vicino, a, id);
+    }
+  }
+});
+
+test('una paga netta porta con sé la fonte e la spiegazione di quella lorda', () => {
+  for (const { id, ultimo, netto } of MESTIERI) {
+    if (!netto || CON_LE_ORE.includes(id)) continue;
+    const [n] = paga(id, 'netta', ultimo).voci;
+    const [l] = paga(id, 'lorda', ultimo).voci;
+    if (n.valore === null) continue;
+    for (const f of l.fonti) assert.ok(n.fonti.includes(f), `${id}: manca ${f.codice}`);
+    assert.ok(n.nota.startsWith(l.nota), id);
+  }
+});
+
+test('il cibo è in minuti dove ci sono le ore del contratto, se no in chili e litri', () => {
+  assert.ok(ciSonoLeOre(OPERAIO, [1981, 2025]));
+  assert.ok(!ciSonoLeOre('infermiere', [2025]));
+  const chili = inQuantita('pane', 2025, 'infermiere', 'netta').valore!;
+  assert.ok(Math.abs(chili * prezzo('pane', 2025).valore! - paga('infermiere', 'netta', 2025).valore!) < 1e-6);
+  assert.equal(sp(quantitaDiCibo(498.2, 'un chilo')), '498 chili');
+  assert.equal(sp(quantitaDiCibo(1, 'un litro')), '1 litro');
+});
+
+test('gli anni di seguito si scrivono insieme', () => {
+  assert.equal(periodi([1946]), 'nel 1946');
+  assert.equal(periodi([1946, 1947, 1948, 1951]), 'dal 1946 al 1948 e nel 1951');
+  assert.equal(periodi([1947, 1949, 1952, 1953]), 'nel 1947, nel 1949 e dal 1952 al 1953');
 });
 
 test('un risultato è una stima se lo è uno dei suoi ingredienti', () => {
@@ -67,6 +130,9 @@ test('il mestiere di partenza cambia solo nel 1946', () => {
 test('due anni usano la stessa misura', () => {
   assert.deepEqual(misuraComune(OPERAIO, 'netta', [1981, 2025]), { tipo: 'netta', ripiego: false });
   assert.deepEqual(misuraComune(OPERAIO, 'lorda', [1981, 2025]), { tipo: 'lorda', ripiego: false });
+  // Chi ha solo il lordo usa quello, anche se si è scelto il netto.
+  for (const { id, netto, ultimo } of MESTIERI) if (!netto) assert.equal(misuraComune(id, 'netta', [ultimo]).tipo, 'lorda', id);
+  assert.equal(mestiere('mondina').netto, false);
 });
 
 test('riportare un importo avanti e indietro non lo cambia', () => {

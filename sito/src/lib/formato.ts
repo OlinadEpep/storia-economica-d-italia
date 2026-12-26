@@ -49,6 +49,10 @@ export function minuti(n: number): string {
   return plurale(ore, 'ora', 'ore') + (resto ? ` e ${plurale(resto, 'minuto', 'minuti')}` : '');
 }
 
+/** «365 chili», «1 litro»: quanto cibo si compra con la paga di un mese. */
+export const quantitaDiCibo = (n: number, unita: 'un chilo' | 'un litro'): string =>
+  `${quantita(n)}${SP}${unita === 'un chilo' ? (quantita(n) === '1' ? 'chilo' : 'chili') : quantita(n) === '1' ? 'litro' : 'litri'}`;
+
 export const euro = (n: number): string => `${Math.abs(n) < 100 ? numero(n, 2, true) : numero(n)}${SP}€`;
 export const lire = (n: number): string => `${numero(n, n < 10 ? 1 : 0)}${SP}lire`;
 
@@ -127,6 +131,17 @@ const elide = (iso: string) => ['08', '11'].includes(iso.slice(8, 10));
 export const dal = (iso: string, conAnno = true): string => (elide(iso) ? 'dall’' : 'dal ') + data(iso, conAnno);
 export const al = (iso: string, conAnno = true): string => (elide(iso) ? 'all’' : 'al ') + data(iso, conAnno);
 export const il = (iso: string, conAnno = true): string => (elide(iso) ? 'l’' : 'il ') + data(iso, conAnno);
+
+/** «nel 1946», «dal 1946 al 1955», «dal 1946 al 2004 e nel 2025». */
+export function periodi(anni: number[]): string {
+  const gruppi: [number, number][] = [];
+  for (const a of anni) {
+    const ultimo = gruppi[gruppi.length - 1];
+    if (ultimo && ultimo[1] === a - 1) ultimo[1] = a;
+    else gruppi.push([a, a]);
+  }
+  return unisci(gruppi.map(([a, b]) => (a === b ? `nel ${a}` : `dal ${a} al ${b}`)));
+}
 
 /** «a», «a e b», «a, b e c». */
 export const unisci = (voci: string[]): string =>

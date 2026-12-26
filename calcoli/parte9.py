@@ -96,7 +96,7 @@ N['stranieri-residenti']=('Stranieri residenti','Immigrazione','Quante persone c
 N['pensioni-numero']=('Pensioni pagate','Pensioni','Quante pensioni sono pagate a fine anno. Una persona può riceverne più di una.')
 N['pensione-media']=('Pensione media','Pensioni',"Importo medio di una pensione in un anno, prima delle imposte.")
 
-T={os.path.basename(p)[:-4]:list(csv.DictReader(open(p,encoding='utf-8'))) for p in sorted(glob.glob(f'{DATI}/*.csv')) if os.path.basename(p)[:-4] not in('governi','serie','fonti','cambi-di-definizione')}
+T={os.path.basename(p)[:-4]:list(csv.DictReader(open(p,encoding='utf-8'))) for p in sorted(glob.glob(f'{DATI}/*.csv')) if os.path.basename(p)[:-4] not in('governi','serie','fonti','cambi-di-definizione') and not os.path.basename(p).startswith('mestieri')}
 assert set(T)==set(N),(set(T)^set(N))
 usate=collections.Counter(c for R in T.values() for r in R if r['fonte'] for c in r['fonte'].split(';'))
 print('codici usati ma non spiegati:',sorted(set(usate)-set(F))); print('fonti non usate nelle tabelle annuali:',sorted(set(F)-set(usate)))

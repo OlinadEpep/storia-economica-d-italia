@@ -1,0 +1,748 @@
+mestiere,anno,che_cosa_cambia,solo_per_la_paga
+addetto-al-confezionamento-chimico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+addetto-al-confezionamento-chimico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+addetto-al-taglio-del-compensato,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+addetto-al-taglio-del-compensato,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+addetto-alla-contabilita-di-magazzino,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+addetto-alla-contabilita-di-magazzino,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+addetto-alla-contabilita-di-magazzino,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+addetto-alla-contabilita-di-magazzino,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+addetto-alla-pressa-del-compensato,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+addetto-alla-pressa-del-compensato,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+addetto-alle-operazioni-di-volo,2001,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+addetto-alle-operazioni-di-volo,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+addetto-alle-pulizie,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+addetto-alle-pulizie-dei-treni,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+addetto-di-autorimessa,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+addetto-di-terra-in-aeroporto,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+agente-di-assicurazioni,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+agente-di-viaggio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+agente-di-viaggio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+agente-immobiliare,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+agente-immobiliare,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+agente-penitenziario,2024,Dal 2024 la paga del 2023 è aggiornata con l'indice Istat del contratto,
+agronomo,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+agronomo,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+aiuto-contabile,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+aiuto-contabile,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+albergatore,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+albergatore,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ambasciatore,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+ambulante,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+ambulante,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+amministratore-di-condominio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+amministratore-di-condominio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+antiquario,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+antiquario,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+artigiano-dell-abbigliamento,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+artigiano-dell-abbigliamento,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+artigiano-della-pelle,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+artigiano-della-pelle,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+artigiano-delle-finiture-edili,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+artigiano-delle-finiture-edili,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+artigiano-delle-scarpe,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+artigiano-delle-scarpe,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+artista-in-proprio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+artista-in-proprio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+assemblatore-elettronico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+assemblatore-elettronico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+assistente-di-volo,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+assistente-di-volo,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+assistente-sociale,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+attrezzista-di-macchine-utensili,1985,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+attrezzista-di-macchine-utensili,1985,Fino al 1953 la paga segue quella minima al giorno degli operai di Torino; dal 1985 è quella scritta nel contratto,
+attrezzista-di-macchine-utensili,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+attrezzista-di-macchine-utensili,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+autista-di-ambulanza,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+autista-di-ambulanza,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+autista-di-autobus,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+autista-di-autobus,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+autista-di-autobus,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+autista-di-autobus,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+autista-di-autobus,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+autista-di-autobus,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+autista-di-furgone,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+autista-di-furgone,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+autista-di-furgone,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+autista-di-furgone,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+autotrasportatore,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+autotrasportatore,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+avvocato,2013,Dal 2013 la media comprende tutti gli iscritti all'albo: prima chi guadagnava poco poteva restare fuori dalla Cassa,
+barcaiolo,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+barcaiolo,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+barista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+barista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+benzinaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+benzinaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+bidello,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+bigliettaio,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+bigliettaio,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+bigliettaio-delle-ferrovie,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+bigliettaio-delle-ferrovie,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+bigliettaio-delle-ferrovie,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+bigliettaio-delle-ferrovie,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+biologo-ospedaliero,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+bracciante,1953,Fino al 1952 la paga segue l'indice Istat dei braccianti,
+bracciante,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+bracciante,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+bracciante,1995,Fino al 1985 è la paga media di tutti gli operai agricoli; dal 1995 è quella scritta nel contratto per una sola qualifica. In mezzo la cifra è ricostruita,
+bracciante,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+bracciante,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+brigadiere-dei-carabinieri,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+cameriera-ai-piani,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+cameriera-ai-piani,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+cameriere,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+cameriere,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+cameriere-di-bordo,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+cameriere-di-bordo,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+cameriere-di-bordo,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+camionista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+camionista,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+capitano-dell-esercito,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+capo-reparto-chimico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+capo-reparto-chimico,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+capo-reparto-chimico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+capo-servizio-autobus,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+capo-servizio-autobus,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+capo-squadra-dei-vigili-del-fuoco,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+capotreno,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+capotreno,2003,Dal 2003 la fonte indica per questo lavoro un'altra qualifica del contratto,
+capotreno,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+cappellano-militare,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+carabiniere,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+carpentiere-in-ferro,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+carpentiere-in-ferro,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+carpentiere-in-ferro,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+carpentiere-in-ferro,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+carpentiere-in-ferro,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+carpentiere-in-legno,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+carpentiere-in-legno,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+carpentiere-in-legno,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+carpentiere-in-legno,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+carpentiere-in-legno,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+carpentiere-in-legno,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+carpentiere-navale,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+carpentiere-navale,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+cartolaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+cartolaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+casaro,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+casaro,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+casellante,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+cassiere,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+cassiere,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+cavatore,1985,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+cavatore,1985,Fino al 1953 la paga segue quella minima al giorno degli operai di Torino; dal 1985 è quella scritta nel contratto,
+cavatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+cavatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+cementista,1985,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+cementista,1985,Fino al 1953 la paga segue quella minima al giorno degli operai di Torino; dal 1985 è quella scritta nel contratto,
+cementista,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+cementista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+cementista,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+cementista,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+centralinista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+centralinista,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+ceramista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+ceramista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+chimico-ospedaliero,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+colonnello,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+commerciante-di-bestiame,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+commerciante-di-bestiame,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+commissario-di-polizia,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+compositore-a-mano,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+compositore-a-mano,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+compositore-a-mano,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+compositore-a-mano,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+concessionario-di-auto,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+concessionario-di-auto,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+conciatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+conciatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+confezionatore-alimentare,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+confezionatore-alimentare,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+consigliere-di-stato,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+consulente-aziendale,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+consulente-aziendale,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+consulente-finanziario,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+consulente-finanziario,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+corniciaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+corniciaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+corriere,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+costruttore-di-barche,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+costruttore-di-barche,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+cucitrice-a-macchina,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+cucitrice-a-macchina,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+cucitrice-a-macchina,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+cucitrice-a-macchina,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+cuoco,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+cuoco,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+dattilografa,1985,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+dattilografa,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+dattilografa,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+dattilografa-dei-ministeri,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+dentista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+dentista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+dentista-asl,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+dentista-asl,2002,"Fino al 2001 la paga è ricavata da quella scritta nel contratto; dal 2002 è quella pagata davvero, in media",
+dentista-asl,2024,Dal 2024 la paga del 2023 è aggiornata con l'indice Istat del contratto,
+designer,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+designer,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+dipendente-di-clinica-privata,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+diplomatico,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+direttore-di-macchina,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+direttore-di-macchina,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+direttore-generale-asl,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+direttore-generale-ministero,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+dirigente-amministrativo-asl,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+dirigente-comunale,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+dirigente-di-ricerca,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+dirigente-ministeri,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+disegnatore-elettronico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+disegnatore-elettronico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+disegnatore-tecnico,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+disegnatore-tecnico,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ebanista,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+ebanista,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+ebanista,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+ebanista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+ebanista,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+edicolante,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+edicolante,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+educatrice-di-asilo-nido,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+elettricista,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+elettricista,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+elettricista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+elettricista,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+elettricista,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+erborista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+erborista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+estetista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+estetista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+fabbro,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+fabbro,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+facchino-d-aeroporto,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+facchino-d-aeroporto,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+falegname,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+falegname,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+farmacista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+farmacista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+farmacista-ospedaliero,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+fattore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+fattore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+ferramenta,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+ferramenta,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+filatore,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+filatore,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+filatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+filatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+finanziere,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+fioraio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+fioraio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+fisico-sanitario,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+fisioterapista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+fisioterapista,2003,"Fino al 2002 la paga è ricavata da quella scritta nel contratto; dal 2003 è quella pagata davvero, in media",
+fisioterapista,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+fonditore,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+fonditore,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+fonditore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+fonditore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+formatore-di-fonderia,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+formatore-di-fonderia,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+formatore-di-fonderia,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+formatore-di-fonderia,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+formatore-di-fonderia,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+fornaciaio,2005,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+fornaciaio,2005,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+fornaciaio,2005,Fino al 1953 la paga segue quella minima al giorno degli operai di Torino; dal 2005 è la media di tutti gli operai del contratto,
+fornaciaio,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+fotografo,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+fotografo,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+frantoiano,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+frantoiano,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+funzionario-agenzia-entrate,2024,Dal 2024 la paga del 2023 è aggiornata con l'indice Istat del contratto,
+funzionario-comunale,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+funzionario-di-banca,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+funzionario-di-banca,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+funzionario-inps,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+funzionario-universita,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+fuochista,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+fuochista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+garzone-di-fattoria,1960,"Dal 1960 la paga è quella di Frosinone, Macerata e Teramo: prima era quella di Pisa, Roma, Viterbo",
+generale,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+geologo,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+geologo,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+geometra,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+geometra,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+gestore-di-agriturismo,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+gestore-di-campeggio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+gestore-di-campeggio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+gestore-di-casa-di-riposo,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+gestore-di-discoteca,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+gestore-di-discoteca,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+gestore-di-distributori-automatici,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+gestore-di-distributori-automatici,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+gestore-di-impianto-sportivo,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+gestore-di-impianto-sportivo,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+gestore-di-sala-giochi,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+gestore-di-sala-giochi,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+gestore-di-stabilimento-balneare,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+gestore-di-stabilimento-balneare,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+giardiniere,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+giardiniere,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+giornalista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+giornalista,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+gommista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+gommista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+graduato-dell-aeronautica,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+graduato-dell-esercito,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+graduato-della-guardia-costiera,2024,Dal 2024 la paga del 2023 è aggiornata con l'indice Istat del contratto,
+graduato-della-marina,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+grossista-alimentare,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+grossista-alimentare,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+guardia-giurata,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+guida-turistica,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+guida-turistica,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+hostess-di-terra,2001,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+hostess-di-terra,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+idraulico,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+idraulico,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+idraulico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+idraulico,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+idraulico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+imbianchino,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+imbianchino,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+imbianchino,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+imbianchino,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+imbianchino,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+impiegato-agenzia-entrate,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+impiegato-comunale,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+impiegato-delle-telecomunicazioni,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+impiegato-di-assicurazioni,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+impiegato-di-banca,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+impiegato-di-banca,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+impiegato-inps,2024,Dal 2024 la paga del 2023 è aggiornata con l'indice Istat del contratto,
+impiegato-ospedaliero,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+impiegato-postale,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+impiegato-postale,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+impiegato-universita,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+impresario-edile,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+impresario-edile,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+impresario-funebre,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+impresario-funebre,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+infermiere,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+infermiere,2001,"Fino al 2000 la paga è ricavata da quella scritta nel contratto; dal 2001 è quella pagata davvero, in media",
+infermiere,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+infermiere-di-fabbrica,1995,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+infermiere-di-fabbrica,1995,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+infermiere-di-fabbrica,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+infermiere-di-fabbrica,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+infermiere-generico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+infermiere-generico,2001,"Fino al 2000 la paga è ricavata da quella scritta nel contratto; dal 2001 è quella pagata davvero, in media",
+informatico-libero-professionista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+informatico-libero-professionista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ingegnere-chimico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+ingegnere-chimico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+ingegnere-elettrotecnico,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+ingegnere-elettrotecnico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+ingegnere-elettrotecnico,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+ingegnere-elettrotecnico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+ingegnere-minerario,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+ingegnere-minerario,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+ingegnere-petrolifero,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+ingegnere-petrolifero,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+insegnante-di-religione,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+insegnante-di-scuola-privata,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+insegnante-di-scuola-religiosa,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+insegnante-di-sostegno,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+insegnante-in-proprio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+insegnante-tecnico-pratico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+insegnante-tecnico-pratico,2001,"Fino al 2000 la paga è ricavata da quella scritta nel contratto; dal 2001 è quella pagata davvero, in media",
+insegnante-tecnico-pratico,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+installatore-di-impianti,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+installatore-di-impianti,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+intonacatore,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+intonacatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+intonacatore,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+intonacatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+ispettore-di-polizia,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+istruttore-di-guida,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+istruttore-di-guida,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+laminatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+laminatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+lavandaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+lavandaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+libraio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+libraio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+linotipista,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+linotipista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+lucidatore-di-mobili,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+lucidatore-di-mobili,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+lucidatore-di-mobili,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+lucidatore-di-mobili,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+lucidatore-di-mobili,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+macchinista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+macchinista,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+macchinista,2003,Dal 2003 la fonte indica per questo lavoro un'altra qualifica del contratto,
+macchinista,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+macellaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+macellaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+macellaio-di-stabilimento,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+macellaio-di-stabilimento,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+maestro-scuola-dell-infanzia,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+maestro-scuola-dell-infanzia,2001,"Fino al 2000 la paga è ricavata da quella scritta nel contratto; dal 2001 è quella pagata davvero, in media",
+maestro-scuola-dell-infanzia,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+maestro-scuola-primaria,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+maestro-scuola-primaria,2003,"Fino al 2002 la paga è ricavata da quella scritta nel contratto; dal 2003 è quella pagata davvero, in media",
+maestro-scuola-primaria,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+magazziniere-della-logistica,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+magistrato,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+magistrato-della-corte-dei-conti,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+manovale-chimico,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+manovale-chimico,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+manovale-chimico,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+manovale-chimico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+manovale-chimico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+manovale-dell-energia-elettrica,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+manovale-dell-energia-elettrica,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+manovale-dell-energia-elettrica,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+manovale-dell-energia-elettrica,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+manovale-dell-energia-elettrica,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+manovale-di-fonderia,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+manovale-di-fonderia,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+manovale-di-fonderia,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+manovale-di-fonderia,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+manovale-di-fonderia,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+manovale-di-miniera,1981,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+manovale-di-miniera,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+manovale-di-miniera,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+manovale-di-miniera,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+manovale-di-tipografia,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+manovale-di-tipografia,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+manovale-di-tipografia,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+manovale-di-tipografia,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+manovale-edile,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+manovale-edile,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+manovale-edile,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+manovale-edile,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+manovale-edile,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+manovale-edile,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+manovale-ferroviario,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+manovale-ferroviario,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+manovale-ferroviario,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+manovale-ferroviario,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+manovale-ferroviario,2005,Dal 2005 la fonte indica per questo lavoro un'altra qualifica del contratto,
+manovale-ferroviario,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+manovale-metalmeccanico,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+manovale-metalmeccanico,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+manovale-metalmeccanico,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+manovale-metalmeccanico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+manovale-metalmeccanico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+maresciallo-dei-carabinieri,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+maresciallo-dell-esercito,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+maresciallo-della-guardia-di-finanza,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+margaro,1960,Dal 1960 la paga è quella di Cuneo: prima era quella di Torino,
+marinaio,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+marinaio,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+marinaio,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+marinaio,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+marmista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+marmista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+meccanico-d-auto,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+meccanico-d-auto,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+meccanico-d-auto-dipendente,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+meccanico-d-auto-dipendente,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+meccanico-di-aerei,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+meccanico-di-aerei,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+meccanico-di-autobus,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+meccanico-di-autobus,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+medico-ospedaliero,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+medico-ospedaliero,2001,"Fino al 2000 la paga è ricavata da quella scritta nel contratto; dal 2001 è quella pagata davvero, in media",
+medico-ospedaliero,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+medico-privato,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+medico-privato,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+merciaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+merciaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+minatore,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Genova,
+minatore,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+minatore,1985,Fino al 1984 è la paga media di un minatore; dal 1985 è quella scritta nel contratto,
+minatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+minatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+modellista-in-legno,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+montatore-di-scarpe,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+montatore-di-scarpe,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+montatore-elettronico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+montatore-elettronico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+montatore-meccanico,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+montatore-meccanico,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+montatore-meccanico,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+montatore-meccanico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+montatore-meccanico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+mugnaio,1985,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+mugnaio,1985,Fino al 1953 la paga segue quella minima al giorno degli operai di Torino; dal 1985 è quella scritta nel contratto,
+mugnaio,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+mugnaio,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+muratore,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+muratore,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+muratore,1995,Fino al 1985 è la paga media di un muratore; dal 1995 è quella scritta nel contratto. In mezzo la cifra è ricostruita con l'indice Istat,
+muratore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+muratore,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+muratore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+negoziante-di-abbigliamento,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+negoziante-di-abbigliamento,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+negoziante-di-alimentari,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+negoziante-di-alimentari,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+negoziante-di-animali,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+negoziante-di-animali,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+negoziante-di-computer,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+negoziante-di-computer,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+negoziante-di-elettrodomestici,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+negoziante-di-elettrodomestici,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+negoziante-di-giocattoli,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+negoziante-di-giocattoli,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+negoziante-di-mobili,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+negoziante-di-mobili,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+noleggiatore-di-auto,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+noleggiatore-di-auto,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+notaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+notaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+odontotecnico,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+odontotecnico,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+operaio-agricolo,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operaio-agricolo,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operaio-cartotecnico,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-chimico,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+operaio-chimico,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+operaio-chimico,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+operaio-chimico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operaio-chimico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operaio-comunale,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+operaio-dei-binari,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+operaio-del-cemento,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-del-gas-e-dell-acqua,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-del-vetro,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-dell-auto,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-della-ceramica,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-della-gomma,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-della-pasta-di-legno,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operaio-della-pasta-di-legno,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operaio-delle-linee-elettriche,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+operaio-delle-linee-elettriche,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+operaio-delle-linee-elettriche,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+operaio-delle-linee-elettriche,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operaio-delle-linee-elettriche,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operaio-di-altoforno,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operaio-di-altoforno,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operaio-di-cartiera,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operaio-di-cartiera,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operaio-di-lavanderia,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-di-oleificio,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-di-segheria,1985,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+operaio-di-segheria,1985,Fino al 1953 la paga segue quella minima al giorno degli operai di Torino; dal 1985 è quella scritta nel contratto,
+operaio-di-segheria,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operaio-di-segheria,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operaio-siderurgico,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operaio-tessile,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+operaio-tessile,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+operaio-tessile,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+operaio-tessile,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operaio-tessile,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operatore-di-centrale-elettrica,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operatore-di-centrale-elettrica,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operatore-di-macchine-contabili,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+operatore-di-raffineria,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operatore-di-raffineria,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+operatore-ecologico,2005,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+operatore-ecologico,2005,Fino al 1994 è la paga scritta nel contratto per una qualifica; dal 2005 è la media di tutti gli operai,
+operatore-ecologico,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+operatore-socio-sanitario,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+orafo,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+orafo,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+orlatrice,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+orlatrice,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+orologiaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+orologiaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ostetrica,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+ottico,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+ottico,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+panettiere,1981,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+panettiere,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+panettiere,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+panettiere,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+parrucchiere,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+parrucchiere,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+pastaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+pastaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+pastore,1960,Dal 1960 la paga è quella di Sassari: prima era quella di Foggia,
+pellettiere,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+pellettiere,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+pellicciaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+pellicciaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+perforatore-di-pozzi,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+perforatore-di-pozzi,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+perforatore-di-pozzi,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+perforatrice-dei-ministeri,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+perforatrice-di-schede,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+perito-agrario,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+perito-agrario,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+perito-chimico,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+perito-chimico,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+perito-chimico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+perito-chimico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+perito-industriale,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+perito-industriale,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+pilota-di-aereo,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+pilota-di-aereo,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+pilota-di-aereo,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+poligrafico-di-quotidiano,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+poliziotto,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+portiere-d-albergo,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+portiere-d-albergo,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+portiere-d-albergo,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+postino,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+postino,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+preside,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+primario,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+primo-ricercatore,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+produttore-cinematografico,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+produttore-cinematografico,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+produttore-di-bevande,2020,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+produttore-di-occhiali,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+produttore-di-occhiali,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+produttore-di-salumi,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+produttore-di-salumi,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+professore-associato,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+professore-di-conservatorio,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+professore-ordinario,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+professore-ordinario,2001,"Fino al 2000 la paga è ricavata da quella scritta nel contratto; dal 2001 è quella pagata davvero, in media",
+professore-ordinario,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+professore-scuola-media,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+professore-scuola-media,2001,"Fino al 2000 la paga è ricavata da quella scritta nel contratto; dal 2001 è quella pagata davvero, in media",
+professore-scuola-media,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+professore-scuola-superiore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+professore-scuola-superiore,2001,"Fino al 2000 la paga è ricavata da quella scritta nel contratto; dal 2001 è quella pagata davvero, in media",
+professore-scuola-superiore,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+profumiere,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+profumiere,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+programmatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+programmatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+programmatore-dei-ministeri,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+programmatore-dei-ministeri,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+psicologo-asl,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+pubblicitario,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+pubblicitario,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+rappresentante-di-commercio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+rappresentante-di-commercio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+responsabile-di-stazione,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+responsabile-di-stazione,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+responsabile-di-stazione,2001,Dal 2001 la fonte indica per questo lavoro un'altra qualifica del contratto,
+responsabile-di-stazione,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+restauratore,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+restauratore,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+revisore-contabile,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+revisore-contabile,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ricambista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+ricambista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ricercatore,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+ricercatore-di-mercato,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+ricercatore-di-mercato,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ricercatore-in-proprio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ricercatore-universitario,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+rifinitore-di-cemento,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+rifinitore-di-cemento,1995,Fino al 1994 la paga è ricavata da quella di un muratore; dal 1995 è quella scritta nel contratto,
+rifinitore-di-cemento,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+rifinitore-di-cemento,2001,"Dal 2001 la fonte dà la paga all'ora, qui portata al mese",
+rifinitore-di-cemento,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+rilegatore,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+rilegatore,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+rilegatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+rilegatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+riparatore-di-elettrodomestici,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+riparatore-di-elettrodomestici,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+riparatore-di-macchine-industriali,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+riparatore-di-macchine-industriali,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+riparatore-di-oggetti,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+riparatore-di-oggetti,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+ristoratore,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+ristoratore,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+rottamaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+rottamaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+saldatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+saldatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+scambista,1995,Dal 1995 la fonte indica per questo lavoro un'altra qualifica del contratto,
+scambista,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+scambista,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+scaricatore-di-porto,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+segretaria-di-studio,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+segretario-comunale,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+segretario-scolastico,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+sergente,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+spedizioniere,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+spedizioniere,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+stampatore,1953,Fino al 1952 la paga segue quella minima al giorno degli operai di Torino,
+stampatore,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+stampatore,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+stampatore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+stampatore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+tabaccaio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+tabaccaio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+tagliatore-di-abiti,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+tagliatore-di-abiti,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+tagliatore-di-scarpe,1985,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+tagliatore-di-scarpe,1985,Fino al 1953 la paga segue quella minima al giorno degli operai di Torino; dal 1985 è quella scritta nel contratto,
+tagliatore-di-scarpe,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+tagliatore-di-scarpe,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+tappezziere,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+tappezziere,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+tappezziere,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+tappezziere,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+tassista,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+tassista,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+tecnico-dei-telai,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+tecnico-dei-telai,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+tecnico-dei-telai,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+tecnico-dei-telai,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+tecnico-della-prevenzione,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+tecnico-di-ricerca,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+tecnico-elettronico,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+tecnico-elettronico,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+tecnico-petrolifero,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+tecnico-petrolifero,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+tecnico-radio-tv,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto,
+tecnico-sanitario,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+tecnico-sanitario,2002,"Fino al 2001 la paga è ricavata da quella scritta nel contratto; dal 2002 è quella pagata davvero, in media",
+tecnico-sanitario,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+tecnologo,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+terapista-in-proprio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+terapista-in-proprio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+tessitore,1974,Dal 1974 le trattenute sono calcolate con gli scaglioni dell'Irpef,netta
+tessitore,1985,Fino al 1984 la paga è ricavata da quella di un operaio metalmeccanico; dal 1985 è quella scritta nel contratto,
+tessitore,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+tessitore,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+tipografo-in-proprio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+tipografo-in-proprio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+titolare-di-caseificio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+titolare-di-caseificio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+titolare-di-catering,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+titolare-di-catering,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+titolare-di-panificio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+titolare-di-panificio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+titolare-di-software-house,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+titolare-di-software-house,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+torrefattore,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+torrefattore,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+traduttore,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+traduttore,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+usciere-comunale,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+venditore-all-ingrosso,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat,netta
+venditore-all-ingrosso,2007,Dal 2007 la paga del 2005 e del 2006 è aggiornata con l'indice Istat del contratto,
+venditore-di-legna-e-bombole,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+venditore-di-legna-e-bombole,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+venditore-online,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+veterinario,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+veterinario,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+veterinario-asl,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+vetraio,2018,Dal 2018 il Ministero dell'economia usa gli indici di affidabilità (Isa) al posto degli studi di settore: cambia il gruppo di chi è contato,
+vetraio,2019,Dal 2019 molti piccoli autonomi passano al regime forfettario ed escono dai conti: il reddito medio di chi resta è più alto,
+viceprefetto,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+vigile-del-fuoco,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+vigile-urbano,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,
+volontario-in-ferma,2025,Dal 2025 la paga del 2024 è aggiornata con l'indice Istat del contratto,

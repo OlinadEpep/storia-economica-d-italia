@@ -1,16 +1,19 @@
 // Un solo bene in tutti gli anni: grafico, lettura di un anno, tabella e spiegazioni.
 import { useMemo, useState } from 'react';
 import { PRIMO_ANNO, ULTIMO_ANNO } from '../lib/archivio.ts';
-import { eGrande, mestiere as mestiereDa, seriePrezzo, type Bene } from '../lib/calcoli.ts';
+import { seriePrezzo, type Bene } from '../lib/calcoli.ts';
 import { ALTEZZA_MASSIMA, LARGHEZZA, disegnaAndamento } from '../lib/disegna.ts';
+import { mestiere as mestiereDa } from '../lib/mestieri.ts';
 import { firma } from '../lib/scarica.ts';
+import { avvisoPaga } from '../lib/schede.ts';
 import { BENI, NOME_SITO, percorso } from '../lib/sito.ts';
 import { scriviScelte, usaCollegamenti, usaPrimaDelDisegno, usaScelte, type Scelte } from '../lib/stato.ts';
-import { andamento, type Misura } from '../lib/tempo.ts';
-import { Elenco, Interruttore, VOCI_MESTIERI, VOCI_PAGA } from './Comandi.tsx';
+import { andamento, contoDi, nomeMisura, type Misura } from '../lib/tempo.ts';
+import { Interruttore, ScegliPaga } from './Comandi.tsx';
 import Condividi from './Condividi.tsx';
 import Fonti from './Fonti.tsx';
 import Grafico from './Grafico.tsx';
+import ScegliLavoro from './ScegliLavoro.tsx';
 
 export default function NelTempo({ bene }: { bene: Bene }) {
   const [scelte, cambiaScelte] = usaScelte();
@@ -25,9 +28,10 @@ export default function NelTempo({ bene }: { bene: Bene }) {
   }, []);
 
   const { titolo } = BENI.find((b) => b.id === bene)!;
-  const grande = eGrande(bene);
   const m = scelte.mestiere ?? 'operaio-metalmeccanico';
-  const dati = useMemo(() => andamento(bene, m, scelte.tipo, misura), [bene, m, scelte.tipo, misura]);
+  const { a, dell, netto } = mestiereDa(m);
+  const tipo = netto ? scelte.tipo : 'lorda';
+  const dati = useMemo(() => andamento(bene, m, tipo, misura), [bene, m, tipo, misura]);
   const cerca = (s: Scelte = scelte, mis: Misura = misura) => scriviScelte(s, mis === 'euro' ? { misura: 'euro' } : {});
   const indirizzo = (s?: Scelte, mis?: Misura) => percorso(`/nel-tempo/${bene}/`) + cerca(s, mis);
   const scegli = (s: Partial<Scelte>) => {
@@ -35,8 +39,15 @@ export default function NelTempo({ bene }: { bene: Bene }) {
     history.replaceState(null, '', indirizzo({ ...scelte, ...s }));
   };
   const p = dati.punti[anno - PRIMO_ANNO];
-  const inLavoro = grande ? 'in stipendi' : 'in lavoro';
-  const colonna = misura === 'euro' ? 'In euro di oggi' : grande ? 'Stipendi' : 'Lavoro';
+  const conto = contoDi(bene, m, misura);
+  const colonna = { stipendi: 'Stipendi', minuti: 'Lavoro', quantita: 'Con uno stipendio', euro: 'In euro di oggi' }[conto];
+  /** Che cosa mostra il grafico, sotto al grafico e nell'immagine da scaricare. */
+  const [didascalia, sotto] = {
+    stipendi: [`Quanti stipendi servivano, con la paga ${tipo} ${dell}.`, `Quanti stipendi ${tipo === 'netta' ? 'netti' : 'lordi'} servivano ${a}`],
+    minuti: [`Quanto lavoro serviva, con la paga ${tipo} ${dell}.`, `Quanto lavoro costava ${a}, con la paga ${tipo}`],
+    quantita: [`Quanto se ne comprava con la paga ${tipo} di un mese ${dell}.`, `Quanto se ne comprava con la paga ${tipo} di un mese ${dell}`],
+    euro: ['Il prezzo di ogni anno, riportato a oggi con l’aumento medio dei prezzi.', 'Il prezzo di ogni anno, riportato a oggi'],
+  }[conto];
 
   return (
     <>
@@ -61,7 +72,7 @@ export default function NelTempo({ bene }: { bene: Bene }) {
               nome="Misura"
               valore={misura}
               voci={[
-                { id: 'lavoro', testo: inLavoro },
+                { id: 'lavoro', testo: nomeMisura(bene, m) },
                 { id: 'euro', testo: 'in euro di oggi' },
               ]}
               alCambio={(x) => {
@@ -71,8 +82,8 @@ export default function NelTempo({ bene }: { bene: Bene }) {
             />
             {misura === 'lavoro' && (
               <>
-                <Elenco nome="Mestiere" valore={m} voci={VOCI_MESTIERI} alCambio={(x) => scegli({ mestiere: x === 'operaio-metalmeccanico' ? null : x })} />
-                <Interruttore nome="Paga" valore={scelte.tipo} voci={VOCI_PAGA} alCambio={(tipo) => scegli({ tipo })} />
+                <ScegliLavoro valore={m} alCambio={(x) => scegli({ mestiere: x === 'operaio-metalmeccanico' ? null : x })} />
+                <ScegliPaga mestiere={m} valore={tipo} alCambio={(t) => scegli({ tipo: t })} />
               </>
             )}
           </div>
@@ -93,18 +104,16 @@ export default function NelTempo({ bene }: { bene: Bene }) {
               </p>
             </div>
           </div>
-          <Grafico dati={dati} anno={anno} alCambio={setAnno} nome={`${titolo}, ${misura === 'euro' ? 'prezzo in euro di oggi' : grande ? 'stipendi che servono' : 'lavoro che serve'}`} />
+          <Grafico dati={dati} anno={anno} alCambio={setAnno} nome={`${titolo}, ${{ stipendi: 'stipendi che servono', minuti: 'lavoro che serve', quantita: 'quanto se ne compra con uno stipendio', euro: 'prezzo in euro di oggi' }[conto]}`} />
           <p className="didascalia">
-            {misura === 'euro'
-              ? 'Il prezzo di ogni anno, riportato a oggi con l’aumento medio dei prezzi.'
-              : `${grande ? 'Quanti stipendi servivano' : 'Quanto lavoro serviva'}, con la paga ${scelte.tipo} ${mestiereDa(m).dell}.`}{' '}
+            {didascalia} {misura === 'lavoro' && avvisoPaga(m, [])}{' '}
             {dati.stime === 'tutte' ? 'Tutti i numeri sono stime.' : dati.stime === 'alcune' ? 'Dove la linea è tratteggiata il numero è una stima.' : ''} {dati.mancanze.join(' ')}
           </p>
           <Condividi
             indirizzo={indirizzo()}
             nomeFile={`quanti-stipendi-${bene}${misura === 'euro' ? '-in-euro' : ''}.png`}
             misure={[LARGHEZZA, ALTEZZA_MASSIMA]}
-            disegna={(t) => disegnaAndamento(t, { titolo, dati, misura, mestiere: m, tipo: scelte.tipo, grande }, firma(NOME_SITO))}
+            disegna={(t) => disegnaAndamento(t, { titolo, sotto, dati, mensilita: conto === 'stipendi' || conto === 'quantita' }, firma(NOME_SITO))}
           />
         </div>
       </section>

@@ -1,11 +1,12 @@
 import { useId } from 'react';
-import { MESTIERI, type Mestiere, type TipoPaga } from '../lib/calcoli.ts';
-import { Giu } from './Icone.tsx';
+import type { TipoPaga } from '../lib/calcoli.ts';
+import { mestiere as mestiereDa, type Mestiere } from '../lib/mestieri.ts';
+import ScegliLavoro from './ScegliLavoro.tsx';
 
 interface Voci<T extends string> {
   nome: string;
   valore: T;
-  voci: readonly { id: T; testo: string }[];
+  voci: readonly { id: T; testo: string; spenta?: boolean }[];
   alCambio: (v: T) => void;
 }
 
@@ -23,7 +24,7 @@ export function Interruttore<T extends string>({ nome, valore, voci, alCambio }:
       <span className="interruttore">
         {voci.map((v) => (
           <label key={v.id}>
-            <input type="radio" autoComplete="off" name={id} value={v.id} checked={valore === v.id} onChange={() => alCambio(v.id)} />
+            <input type="radio" autoComplete="off" name={id} value={v.id} checked={valore === v.id} disabled={v.spenta} onChange={() => alCambio(v.id)} />
             <span>{v.testo}</span>
           </label>
         ))}
@@ -32,45 +33,33 @@ export function Interruttore<T extends string>({ nome, valore, voci, alCambio }:
   );
 }
 
-export const VOCI_PAGA = [
-  { id: 'netta', testo: 'netta' },
-  { id: 'lorda', testo: 'lorda' },
-] as const;
-
-/** Un elenco a discesa con l'etichetta. */
-export function Elenco<T extends string>({ nome, valore, voci, alCambio }: Voci<T>) {
-  return (
-    <label className="menu">
-      <span className="menu-nome">{nome}</span>
-      <span className="menu-scelta">
-        <select autoComplete="off" value={valore} onChange={(e) => alCambio(e.target.value as T)}>
-          {voci.map((v) => (
-            <option key={v.id} value={v.id}>
-              {v.testo}
-            </option>
-          ))}
-        </select>
-        <Giu />
-      </span>
-    </label>
-  );
-}
-
-export const VOCI_MESTIERI = MESTIERI.map((m) => ({ id: m.id, testo: m.nome }));
+/** Netta o lorda. Per i lavori che hanno solo il lordo, il netto non si può scegliere. */
+export const ScegliPaga = ({ mestiere: m, valore, alCambio }: { mestiere: Mestiere; valore: TipoPaga; alCambio: (t: TipoPaga) => void }) => (
+  <Interruttore
+    nome="Paga"
+    valore={valore}
+    voci={[
+      { id: 'netta', testo: 'netta', spenta: !mestiereDa(m).netto },
+      { id: 'lorda', testo: 'lorda' },
+    ]}
+    alCambio={alCambio}
+  />
+);
 
 interface Props {
   mestiere: Mestiere;
   tipo: TipoPaga;
+  anni?: number[];
   alMestiere: (m: Mestiere) => void;
   alTipo: (t: TipoPaga) => void;
 }
 
-/** Il mestiere e il tipo di paga: cambiano tutti i conti della pagina. */
-export default function Comandi({ mestiere, tipo, alMestiere, alTipo }: Props) {
+/** Il lavoro e il tipo di paga: cambiano tutti i conti della pagina. */
+export default function Comandi({ mestiere, tipo, anni, alMestiere, alTipo }: Props) {
   return (
     <div className="comandi">
-      <Elenco nome="Mestiere" valore={mestiere} voci={VOCI_MESTIERI} alCambio={alMestiere} />
-      <Interruttore nome="Paga" valore={tipo} voci={VOCI_PAGA} alCambio={alTipo} />
+      <ScegliLavoro valore={mestiere} anni={anni} alCambio={alMestiere} />
+      <ScegliPaga mestiere={mestiere} valore={tipo} alCambio={alTipo} />
     </div>
   );
 }

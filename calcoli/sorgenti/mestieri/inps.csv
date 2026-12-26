@@ -1,0 +1,420 @@
+osservatorio,voce,anno,persone,importo_dell_anno_euro,media_euro
+a chiamata,Impiegati,2014,46346,142793065,3081.02
+a chiamata,Impiegati,2015,45433,139055185,3060.66
+a chiamata,Impiegati,2016,44095,139193441,3156.67
+a chiamata,Impiegati,2017,57883,169009398,2919.85
+a chiamata,Impiegati,2018,66760,200164260,2998.27
+a chiamata,Impiegati,2019,69933,224950400,3216.66
+a chiamata,Impiegati,2020,53394,135030423,2528.94
+a chiamata,Impiegati,2021,56897,184285491,3238.93
+a chiamata,Impiegati,2022,73329,254141241,3465.77
+a chiamata,Impiegati,2023,77060,278443022,3613.33
+a chiamata,Impiegati,2024,80429,291671603,3626.45
+a chiamata,Operai,2014,298849,716362291,2397.07
+a chiamata,Operai,2015,265998,669848113,2518.24
+a chiamata,Operai,2016,251496,635150349,2525.49
+a chiamata,Operai,2017,477680,944444189,1977.15
+a chiamata,Operai,2018,549546,1133755034,2063.08
+a chiamata,Operai,2019,599890,1285740888,2143.29
+a chiamata,Operai,2020,489571,880326440,1798.16
+a chiamata,Operai,2021,531885,1139102914,2141.63
+a chiamata,Operai,2022,621932,1459049432,2346.0
+a chiamata,Operai,2023,646384,1588491870,2457.5
+a chiamata,Operai,2024,678270,1717729013,2532.52
+a chiamata,Totale,2014,345195,859155356,2488.9
+a chiamata,Totale,2015,311431,808903298,2597.38
+a chiamata,Totale,2016,295591,774343790,2619.65
+a chiamata,Totale,2017,535563,1113453587,2079.03
+a chiamata,Totale,2018,616306,1333919294,2164.38
+a chiamata,Totale,2019,669823,1510691288,2255.36
+a chiamata,Totale,2020,542965,1015356863,1870.02
+a chiamata,Totale,2021,588782,1323388405,2247.67
+a chiamata,Totale,2022,695261,1713190673,2464.1
+a chiamata,Totale,2023,723444,1866934892,2580.62
+a chiamata,Totale,2024,758699,2009400616,2648.48
+collaboratori,Altre collaborazioni,2015,19717,352438432,17874.85
+collaboratori,Altre collaborazioni,2016,12376,236395854,19101.15
+collaboratori,Altre collaborazioni,2017,9126,173748093,19038.8
+collaboratori,Altre collaborazioni,2018,7820,155794110,19922.52
+collaboratori,Altre collaborazioni,2019,6919,137806234,19917.07
+collaboratori,Altre collaborazioni,2020,6074,117388046,19326.32
+collaboratori,Altre collaborazioni,2021,5657,118660268,20975.83
+collaboratori,Altre collaborazioni,2022,6993,147433257,21082.98
+collaboratori,Altre collaborazioni,2023,5870,134308475,22880.49
+collaboratori,Altre collaborazioni,2024,1859,50524913,27178.54
+collaboratori,Altre collaborazioni,2025,2170,40533152,18678.87
+collaboratori,"Amministratore, sindaco di societa', ecc",2015,503186,16195590964,32186.09
+collaboratori,"Amministratore, sindaco di societa', ecc",2016,504611,16509668302,32717.61
+collaboratori,"Amministratore, sindaco di societa', ecc",2017,512695,16904728969,32972.29
+collaboratori,"Amministratore, sindaco di societa', ecc",2018,523340,17469126048,33380.07
+collaboratori,"Amministratore, sindaco di societa', ecc",2019,533573,17983574417,33704.06
+collaboratori,"Amministratore, sindaco di societa', ecc",2020,536954,17768477555,33091.25
+collaboratori,"Amministratore, sindaco di societa', ecc",2021,561095,19502781703,34758.43
+collaboratori,"Amministratore, sindaco di societa', ecc",2022,586846,20993926446,35774.17
+collaboratori,"Amministratore, sindaco di societa', ecc",2023,601173,22660546542,37693.89
+collaboratori,"Amministratore, sindaco di societa', ecc",2024,614501,23689678331,38551.08
+collaboratori,"Amministratore, sindaco di societa', ecc",2025,627130,24234697895,38643.82
+collaboratori,Associato in partecipazione,2015,29895,251246373,8404.29
+collaboratori,Associato in partecipazione,2016,12617,100711739,7982.23
+collaboratori,Associato in partecipazione,2017,6172,60609939,9820.15
+collaboratori,Associato in partecipazione,2018,4229,44418708,10503.36
+collaboratori,Associato in partecipazione,2019,3305,36219460,10958.99
+collaboratori,Associato in partecipazione,2020,2472,27233265,11016.69
+collaboratori,Associato in partecipazione,2021,1930,24694613,12795.14
+collaboratori,Associato in partecipazione,2022,1661,22151413,13336.19
+collaboratori,Associato in partecipazione,2023,1355,20712928,15286.29
+collaboratori,Associato in partecipazione,2024,1117,16848742,15083.92
+collaboratori,Associato in partecipazione,2025,968,15483532,15995.38
+collaboratori,Autonomo occasionale,2015,9053,57331731,6332.9
+collaboratori,Autonomo occasionale,2016,8422,55057849,6537.38
+collaboratori,Autonomo occasionale,2017,9144,59663771,6524.91
+collaboratori,Autonomo occasionale,2018,10375,70515391,6796.66
+collaboratori,Autonomo occasionale,2019,10179,70320064,6908.35
+collaboratori,Autonomo occasionale,2020,9661,64857783,6713.36
+collaboratori,Autonomo occasionale,2021,10875,77472772,7123.93
+collaboratori,Autonomo occasionale,2022,12018,98094994,8162.34
+collaboratori,Autonomo occasionale,2023,13188,89554997,6790.64
+collaboratori,Autonomo occasionale,2024,15160,110183397,7268.03
+collaboratori,Autonomo occasionale,2025,17196,124168865,7220.8
+collaboratori,Collaboratore a progetto,2015,376774,3913563973,10387.03
+collaboratori,Collaboratore a progetto,2016,173801,1786142761,10276.94
+collaboratori,Collaboratore a progetto,2017,151280,1502424089,9931.41
+collaboratori,Collaboratore a progetto,2018,141995,1386891763,9767.19
+collaboratori,Collaboratore a progetto,2019,130552,1327133720,10165.56
+collaboratori,Collaboratore a progetto,2020,121286,1213203642,10002.83
+collaboratori,Collaboratore a progetto,2021,122839,1313494958,10692.82
+collaboratori,Collaboratore a progetto,2022,125774,1368862482,10883.51
+collaboratori,Collaboratore a progetto,2023,121414,1380372904,11369.14
+collaboratori,Collaboratore a progetto,2024,121526,1437713468,11830.5
+collaboratori,Collaboratore a progetto,2025,118613,1455500034,12271.0
+collaboratori,"Collaboratore di giornali, riviste, ecc",2015,1122,14398315,12832.72
+collaboratori,"Collaboratore di giornali, riviste, ecc",2016,886,11554494,13041.19
+collaboratori,"Collaboratore di giornali, riviste, ecc",2017,852,10549476,12382.01
+collaboratori,"Collaboratore di giornali, riviste, ecc",2018,833,10138893,12171.54
+collaboratori,"Collaboratore di giornali, riviste, ecc",2019,781,10560816,13522.17
+collaboratori,"Collaboratore di giornali, riviste, ecc",2020,1107,10526919,9509.41
+collaboratori,"Collaboratore di giornali, riviste, ecc",2021,1266,11819810,9336.34
+collaboratori,"Collaboratore di giornali, riviste, ecc",2022,1289,12611692,9784.09
+collaboratori,"Collaboratore di giornali, riviste, ecc",2023,1216,11629625,9563.84
+collaboratori,"Collaboratore di giornali, riviste, ecc",2024,1300,12918028,9936.94
+collaboratori,"Collaboratore di giornali, riviste, ecc",2025,1382,12421889,8988.34
+collaboratori,Collaboratore occasionale,2015,19091,66308204,3473.27
+collaboratori,Collaboratore occasionale,2016,7776,48366249,6219.94
+collaboratori,Collaboratore occasionale,2017,5540,36845564,6650.82
+collaboratori,Collaboratore occasionale,2018,4923,32808896,6664.41
+collaboratori,Collaboratore occasionale,2019,4985,29160121,5849.57
+collaboratori,Collaboratore occasionale,2020,853,3978656,4664.31
+collaboratori,Collaboratore presso la PA,2015,39016,382477321,9803.09
+collaboratori,Collaboratore presso la PA,2016,34464,330630477,9593.5
+collaboratori,Collaboratore presso la PA,2017,33736,331296254,9820.26
+collaboratori,Collaboratore presso la PA,2018,32873,316533479,9628.98
+collaboratori,Collaboratore presso la PA,2019,29478,287366250,9748.5
+collaboratori,Collaboratore presso la PA,2020,26180,226420613,8648.61
+collaboratori,Collaboratore presso la PA,2021,28171,288328117,10234.93
+collaboratori,Collaboratore presso la PA,2022,26713,254727422,9535.71
+collaboratori,Collaboratore presso la PA,2023,24612,205640923,8355.31
+collaboratori,Collaboratore presso la PA,2024,22030,188910942,8575.17
+collaboratori,Collaboratore presso la PA,2025,23267,204510048,8789.7
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2016,48700,372044258,7639.51
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2017,80494,617641228,7673.13
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2018,98402,779826314,7924.9
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2019,110697,907285787,8196.12
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2020,111705,946401091,8472.33
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2021,122502,1086760738,8871.37
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2022,136183,1170234354,8593.1
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2023,136009,1225982058,9013.98
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2024,144910,1426101916,9841.29
+collaboratori,Collaborazioni coordinate e continuative D Lgs 81/2015,2025,152375,1581278703,10377.55
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2015,52314,688404218,13159.08
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2016,51628,660564477,12794.69
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2017,52392,652105389,12446.66
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2018,52010,687435783,13217.38
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2019,53522,720042909,13453.21
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2020,56032,770673502,13754.17
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2021,62307,841639832,13507.95
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2022,68495,912474968,13321.77
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2023,77218,1044463697,13526.17
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2024,86739,1263214747,14563.4
+collaboratori,"Dottorato di ricerca, assegno, borsa studio erogata da MUIR",2025,84021,1305961734,15543.28
+collaboratori,Enti locali (DM 25.05.2001),2015,761,7640606,10040.22
+collaboratori,Enti locali (DM 25.05.2001),2016,711,7071491,9945.84
+collaboratori,Enti locali (DM 25.05.2001),2017,564,5716166,10135.05
+collaboratori,Enti locali (DM 25.05.2001),2018,464,5527343,11912.38
+collaboratori,Enti locali (DM 25.05.2001),2019,407,5198807,12773.48
+collaboratori,Enti locali (DM 25.05.2001),2020,418,4969451,11888.64
+collaboratori,Enti locali (DM 25.05.2001),2021,404,4530301,11213.62
+collaboratori,Enti locali (DM 25.05.2001),2022,358,5021827,14027.45
+collaboratori,Enti locali (DM 25.05.2001),2023,394,4787072,12149.93
+collaboratori,Enti locali (DM 25.05.2001),2024,438,7180970,16394.91
+collaboratori,Enti locali (DM 25.05.2001),2025,431,6897764,16004.09
+collaboratori,Lavoratori dello sport,2023,16264,67823304,4170.15
+collaboratori,Lavoratori dello sport,2024,79220,467408064,5900.13
+collaboratori,Lavoratori dello sport,2025,91111,550917126,6046.66
+collaboratori,Medici in formazione spec,2015,33393,562259677,16837.65
+collaboratori,Medici in formazione spec,2016,34374,574352038,16708.91
+collaboratori,Medici in formazione spec,2017,28291,561629740,19851.89
+collaboratori,Medici in formazione spec,2018,34652,595710799,17191.24
+collaboratori,Medici in formazione spec,2019,36714,638295851,17385.63
+collaboratori,Medici in formazione spec,2020,32074,648526532,20219.7
+collaboratori,Medici in formazione spec,2021,51019,788853145,15461.95
+collaboratori,Medici in formazione spec,2022,56529,979616065,17329.44
+collaboratori,Medici in formazione spec,2023,58535,1034441323,17672.18
+collaboratori,Medici in formazione spec,2024,59327,1065977503,17967.83
+collaboratori,Medici in formazione spec,2025,62447,1027974317,16461.55
+collaboratori,Partecipante a collegi e commissioni,2015,11888,102788027,8646.37
+collaboratori,Partecipante a collegi e commissioni,2016,11601,105222744,9070.14
+collaboratori,Partecipante a collegi e commissioni,2017,11402,97665605,8565.66
+collaboratori,Partecipante a collegi e commissioni,2018,11372,98019080,8619.34
+collaboratori,Partecipante a collegi e commissioni,2019,10918,100976149,9248.59
+collaboratori,Partecipante a collegi e commissioni,2020,11098,99441117,8960.27
+collaboratori,Partecipante a collegi e commissioni,2021,11021,104960145,9523.65
+collaboratori,Partecipante a collegi e commissioni,2022,11742,145647686,12403.99
+collaboratori,Partecipante a collegi e commissioni,2023,10847,112400179,10362.33
+collaboratori,Partecipante a collegi e commissioni,2024,11129,122686552,11024.04
+collaboratori,Partecipante a collegi e commissioni,2025,11417,123709947,10835.59
+collaboratori,Totale,2015,1111684,22761233451,20474.55
+collaboratori,Totale,2016,917888,20972445173,22848.59
+collaboratori,Totale,2017,918965,21220455930,23091.69
+collaboratori,Totale,2018,941029,21875052672,23245.89
+collaboratori,Totale,2019,948184,22462520079,23690.04
+collaboratori,Totale,2020,932310,22114342743,23719.95
+collaboratori,Totale,2021,995978,24408846030,24507.41
+collaboratori,Totale,2022,1050257,26350463520,25089.54
+collaboratori,Totale,2023,1083109,28229762965,26063.64
+collaboratori,Totale,2024,1174403,30106621069,25635.68
+collaboratori,Totale,2025,1207681,30932578856,25613.2
+collaboratori,Venditore porta a porta,2015,15474,166785610,10778.44
+collaboratori,Venditore porta a porta,2016,15921,174662439,10970.57
+collaboratori,Venditore porta a porta,2017,17277,205831649,11913.62
+collaboratori,Venditore porta a porta,2018,17741,222306066,12530.64
+collaboratori,Venditore porta a porta,2019,16154,208579494,12911.94
+collaboratori,Venditore porta a porta,2020,16396,212244571,12944.9
+collaboratori,Venditore porta a porta,2021,16892,244849629,14495.01
+collaboratori,Venditore porta a porta,2022,15656,239660916,15307.93
+collaboratori,Venditore porta a porta,2023,15014,237098935,15791.86
+collaboratori,Venditore porta a porta,2024,15147,247273496,16324.92
+collaboratori,Venditore porta a porta,2025,15153,248523849,16400.97
+interinali,Altro,2012,4399,15121944,3437.59
+interinali,Altro,2013,5219,16237520,3111.23
+interinali,Altro,2014,5791,20793506,3590.66
+interinali,Altro,2015,7182,25186410,3506.88
+interinali,Altro,2016,7971,29057511,3645.4
+interinali,Altro,2017,9326,33051534,3544.02
+interinali,Altro,2018,9860,35701390,3620.83
+interinali,Altro,2019,10599,40025962,3776.39
+interinali,Altro,2020,10866,50818246,4676.81
+interinali,Altro,2021,12742,54724839,4294.84
+interinali,Altro,2022,13303,56417147,4240.93
+interinali,Altro,2023,13088,63195597,4828.51
+interinali,Altro,2024,13295,69677626,5240.89
+interinali,Altro,2025,13756,72742340,5288.04
+interinali,Apprendisti,2012,674,4096413,6077.76
+interinali,Apprendisti,2013,1536,20384921,13271.43
+interinali,Apprendisti,2014,2390,32811601,13728.7
+interinali,Apprendisti,2015,2550,40797549,15999.04
+interinali,Apprendisti,2016,2277,33953023,14911.3
+interinali,Apprendisti,2017,3447,48425986,14048.73
+interinali,Apprendisti,2018,5020,72998659,14541.57
+interinali,Apprendisti,2019,6733,98875626,14685.23
+interinali,Apprendisti,2020,6427,103753665,16143.41
+interinali,Apprendisti,2021,6654,98721526,14836.42
+interinali,Apprendisti,2022,7983,113951326,14274.25
+interinali,Apprendisti,2023,8921,134554455,15082.89
+interinali,Apprendisti,2024,9025,134401843,14892.17
+interinali,Apprendisti,2025,8737,120188280,13756.24
+interinali,Dirigenti,2012,35,4312037,123201.06
+interinali,Dirigenti,2013,34,4580126,134709.59
+interinali,Dirigenti,2014,42,5189127,123550.64
+interinali,Dirigenti,2015,33,3530388,106981.45
+interinali,Dirigenti,2016,43,5071625,117944.77
+interinali,Dirigenti,2017,51,5751647,112777.39
+interinali,Dirigenti,2018,45,4186448,93032.18
+interinali,Dirigenti,2019,57,7049716,123679.23
+interinali,Dirigenti,2020,46,5384842,117061.78
+interinali,Dirigenti,2021,4121,110083959,26712.92
+interinali,Dirigenti,2022,2842,75795540,26669.79
+interinali,Dirigenti,2023,37,3515360,95009.73
+interinali,Dirigenti,2024,39,4065388,104240.72
+interinali,Dirigenti,2025,67,7917244,118167.82
+interinali,Impiegati,2012,138684,1089156924,7853.52
+interinali,Impiegati,2013,130910,1101184276,8411.77
+interinali,Impiegati,2014,134456,1160642189,8632.13
+interinali,Impiegati,2015,152918,1321721505,8643.34
+interinali,Impiegati,2016,155546,1375447463,8842.71
+interinali,Impiegati,2017,187010,1584089758,8470.62
+interinali,Impiegati,2018,188975,1700893964,9000.63
+interinali,Impiegati,2019,182407,1692229791,9277.22
+interinali,Impiegati,2020,152312,1595346417,10474.2
+interinali,Impiegati,2021,176847,1847095275,10444.59
+interinali,Impiegati,2022,188783,1928084409,10213.23
+interinali,Impiegati,2023,179920,1897898616,10548.57
+interinali,Impiegati,2024,174229,1943788891,11156.52
+interinali,Impiegati,2025,165441,1930551647,11669.12
+interinali,Operai,2012,342017,2390955056,6990.75
+interinali,Operai,2013,345278,2540131619,7356.77
+interinali,Operai,2014,373593,2890767787,7737.75
+interinali,Operai,2015,436924,3521081481,8058.8
+interinali,Operai,2016,458581,3772630240,8226.75
+interinali,Operai,2017,582135,4829217396,8295.7
+interinali,Operai,2018,650411,5519032672,8485.45
+interinali,Operai,2019,616566,5324459912,8635.67
+interinali,Operai,2020,566130,5048152561,8916.95
+interinali,Operai,2021,703416,6543853279,9302.96
+interinali,Operai,2022,761295,7271376284,9551.33
+interinali,Operai,2023,736128,7350432883,9985.26
+interinali,Operai,2024,718071,7501527517,10446.78
+interinali,Operai,2025,706653,7635378183,10804.99
+interinali,Quadri,2012,236,8680795,36783.03
+interinali,Quadri,2013,217,8650071,39862.08
+interinali,Quadri,2014,185,8398512,45397.36
+interinali,Quadri,2015,232,8182945,35271.31
+interinali,Quadri,2016,300,10427947,34759.82
+interinali,Quadri,2017,260,10488705,40341.17
+interinali,Quadri,2018,245,9842921,40175.19
+interinali,Quadri,2019,268,11374337,42441.56
+interinali,Quadri,2020,261,11775123,45115.41
+interinali,Quadri,2021,303,15289076,50459.0
+interinali,Quadri,2022,338,17090641,50564.03
+interinali,Quadri,2023,368,21931189,59595.62
+interinali,Quadri,2024,403,26295229,65248.71
+interinali,Quadri,2025,517,35178833,68044.16
+interinali,Totale,2012,486045,3512323169,7226.33
+interinali,Totale,2013,483194,3691168533,7639.1
+interinali,Totale,2014,516457,4118602722,7974.73
+interinali,Totale,2015,599839,4920500278,8203.03
+interinali,Totale,2016,624718,5226587809,8366.32
+interinali,Totale,2017,782229,6511025026,8323.68
+interinali,Totale,2018,854556,7342656054,8592.36
+interinali,Totale,2019,816630,7174015344,8784.9
+interinali,Totale,2020,736042,6815230854,9259.3
+interinali,Totale,2021,904083,8669767954,9589.57
+interinali,Totale,2022,974544,9462715347,9709.89
+interinali,Totale,2023,938462,9471528100,10092.61
+interinali,Totale,2024,915062,9679756494,10578.25
+interinali,Totale,2025,895171,9801956527,10949.81
+qualifica,Altro,2008,30398,1506498342,49559.13
+qualifica,Altro,2009,30378,1387710300,45681.42
+qualifica,Altro,2010,30990,1407832028,45428.59
+qualifica,Altro,2011,37984,1495463819,39370.89
+qualifica,Altro,2012,38513,1473819087,38268.09
+qualifica,Altro,2013,37705,1407145770,37319.87
+qualifica,Altro,2014,38071,1253030191,32912.98
+qualifica,Altro,2015,39917,1242525437,31127.73
+qualifica,Altro,2016,40971,1235767225,30162.0
+qualifica,Altro,2017,42239,1237775469,29304.09
+qualifica,Altro,2018,41957,1411136447,33632.92
+qualifica,Altro,2019,42990,1421012990,33054.5
+qualifica,Altro,2020,42812,1272715884,29728.02
+qualifica,Altro,2021,43574,1251509899,28721.48
+qualifica,Altro,2022,44335,1385477688,31250.2
+qualifica,Altro,2023,45035,1519400025,33738.2
+qualifica,Altro,2024,46025,1568068221,34069.92
+qualifica,Altro,2025,46562,1583803126,34014.93
+qualifica,Apprendisti,2008,758478,8191990160,10800.56
+qualifica,Apprendisti,2009,678783,7739595854,11402.17
+qualifica,Apprendisti,2010,616553,7002509665,11357.51
+qualifica,Apprendisti,2011,574087,6591405980,11481.55
+qualifica,Apprendisti,2012,554875,6500316538,11714.92
+qualifica,Apprendisti,2013,534140,6484549857,12140.17
+qualifica,Apprendisti,2014,527751,6463745590,12247.72
+qualifica,Apprendisti,2015,454023,5739952204,12642.43
+qualifica,Apprendisti,2016,463121,5418808113,11700.63
+qualifica,Apprendisti,2017,520556,6088800188,11696.72
+qualifica,Apprendisti,2018,598912,7347025570,12267.29
+qualifica,Apprendisti,2019,662425,8443272658,12746.01
+qualifica,Apprendisti,2020,628036,7370528815,11735.84
+qualifica,Apprendisti,2021,637067,7918389443,12429.45
+qualifica,Apprendisti,2022,655080,8664408230,13226.49
+qualifica,Apprendisti,2023,665045,9379120400,14102.99
+qualifica,Apprendisti,2024,649396,9487536723,14609.79
+qualifica,Apprendisti,2025,618329,9166090589,14823.97
+qualifica,Dirigenti,2008,127489,16302413608,127873.1
+qualifica,Dirigenti,2009,126796,15760336175,124296.79
+qualifica,Dirigenti,2010,123862,15632467167,126208.74
+qualifica,Dirigenti,2011,123478,15901392136,128779.15
+qualifica,Dirigenti,2012,123545,16347389203,132319.31
+qualifica,Dirigenti,2013,121090,16145882667,133337.87
+qualifica,Dirigenti,2014,119024,16270493973,136699.27
+qualifica,Dirigenti,2015,119622,16572950745,138544.34
+qualifica,Dirigenti,2016,119918,16971573798,141526.49
+qualifica,Dirigenti,2017,120104,17136141944,142677.53
+qualifica,Dirigenti,2018,121363,17688318734,145747.21
+qualifica,Dirigenti,2019,122881,18156436718,147756.26
+qualifica,Dirigenti,2020,123586,18211968256,147362.71
+qualifica,Dirigenti,2021,131903,19199129584,145554.91
+qualifica,Dirigenti,2022,136069,21012784908,154427.42
+qualifica,Dirigenti,2023,138139,22093325966,159935.47
+qualifica,Dirigenti,2024,141718,23191217381,163643.41
+qualifica,Dirigenti,2025,145720,24126934235,165570.51
+qualifica,Impiegati,2008,5291436,120913385675,22850.77
+qualifica,Impiegati,2009,5362463,123939446068,23112.41
+qualifica,Impiegati,2010,5330786,125960329782,23628.85
+qualifica,Impiegati,2011,5351855,127759172766,23871.94
+qualifica,Impiegati,2012,5278573,127307917615,24117.87
+qualifica,Impiegati,2013,5242758,127455815282,24310.83
+qualifica,Impiegati,2014,5240925,127534407037,24334.33
+qualifica,Impiegati,2015,5456777,131278104071,24057.81
+qualifica,Impiegati,2016,5556496,136997593554,24655.39
+qualifica,Impiegati,2017,5652930,140176665559,24797.17
+qualifica,Impiegati,2018,5753862,144445049014,25104.02
+qualifica,Impiegati,2019,5825625,147578156133,25332.59
+qualifica,Impiegati,2020,5851691,138805015407,23720.5
+qualifica,Impiegati,2021,6083344,151869323249,24964.78
+qualifica,Impiegati,2022,6271256,161977294701,25828.53
+qualifica,Impiegati,2023,6376566,171537318300,26901.21
+qualifica,Impiegati,2024,6490467,180412448289,27796.53
+qualifica,Impiegati,2025,6612043,188227990801,28467.45
+qualifica,Operai,2008,8243225,126808928867,15383.41
+qualifica,Operai,2009,8042753,120029966023,14923.99
+qualifica,Operai,2010,8086954,122960879204,15204.84
+qualifica,Operai,2011,8152733,125814209486,15432.15
+qualifica,Operai,2012,8079867,123353762621,15266.81
+qualifica,Operai,2013,7768005,120967541220,15572.54
+qualifica,Operai,2014,7681516,121369179680,15800.16
+qualifica,Operai,2015,7940200,126046106848,15874.42
+qualifica,Operai,2016,8063901,131243914905,16275.49
+qualifica,Operai,2017,8511805,136151200890,15995.57
+qualifica,Operai,2018,8728912,140553833115,16102.1
+qualifica,Operai,2019,8860310,144282388372,16284.12
+qualifica,Operai,2020,8554367,126656805146,14806.1
+qualifica,Operai,2021,8882676,144096097764,16222.15
+qualifica,Operai,2022,9363834,160445878464,17134.64
+qualifica,Operai,2023,9633145,169955358061,17642.77
+qualifica,Operai,2024,9850462,179539574107,18226.51
+qualifica,Operai,2025,10004996,188173194842,18807.92
+qualifica,Quadri,2008,401879,23423422273,58284.76
+qualifica,Quadri,2009,423170,24214630778,57221.99
+qualifica,Quadri,2010,430202,25076857755,58290.89
+qualifica,Quadri,2011,437833,25888765984,59129.32
+qualifica,Quadri,2012,443367,26354555615,59441.85
+qualifica,Quadri,2013,442535,26504604498,59892.67
+qualifica,Quadri,2014,445060,27061837104,60804.92
+qualifica,Quadri,2015,451789,27883420705,61717.79
+qualifica,Quadri,2016,455907,28594092215,62719.13
+qualifica,Quadri,2017,463115,29131289385,62902.93
+qualifica,Quadri,2018,469084,29946096199,63839.52
+qualifica,Quadri,2019,482822,31177961245,64574.44
+qualifica,Quadri,2020,484624,31005957316,63979.41
+qualifica,Quadri,2021,496113,32548308145,65606.64
+qualifica,Quadri,2022,513588,34741322888,67644.34
+qualifica,Quadri,2023,530516,37107603791,69946.25
+qualifica,Quadri,2024,552934,39965531321,72279.03
+qualifica,Quadri,2025,566660,41741279996,73661.95
+qualifica,Totale,2008,14852905,297146638925,20005.96
+qualifica,Totale,2009,14664343,293071685198,19985.33
+qualifica,Totale,2010,14619347,298040875601,20386.74
+qualifica,Totale,2011,14677970,303450410171,20673.87
+qualifica,Totale,2012,14518740,301337760679,20755.09
+qualifica,Totale,2013,14146233,298965539294,21133.93
+qualifica,Totale,2014,14052347,299952693575,21345.38
+qualifica,Totale,2015,14462328,308763060010,21349.47
+qualifica,Totale,2016,14700314,320461749810,21799.65
+qualifica,Totale,2017,15310749,329921873435,21548.38
+qualifica,Totale,2018,15714090,341391459079,21725.18
+qualifica,Totale,2019,15997053,351059228116,21945.24
+qualifica,Totale,2020,15685116,323322990824,20613.36
+qualifica,Totale,2021,16274677,356882758084,21928.72
+qualifica,Totale,2022,16984162,388227166879,22858.19
+qualifica,Totale,2023,17388446,411592126543,23670.44
+qualifica,Totale,2024,17731002,434164376042,24486.17
+qualifica,Totale,2025,17994310,453019293589,25175.7

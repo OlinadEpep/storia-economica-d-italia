@@ -1,6 +1,6 @@
 # Il sito
 
-Mostra i dati della cartella `../dati`: quante paghe servivano per una casa, un monolocale, un'auto o un chilo di pane, anno per anno dal 1946. «Quanti stipendi» è un nome provvisorio. Che cosa deve fare il sito, e con quali regole, è scritto in `../casi-d-uso.md`.
+Mostra i dati della cartella `../dati`: quante paghe servivano per una casa, un monolocale, un'auto o un chilo di pane, anno per anno dal 1946, per 488 lavori. «Quanti stipendi» è un nome provvisorio. Che cosa deve fare il sito, e con quali regole, è scritto in `../casi-d-uso.md`.
 
 Le pagine vengono preparate tutte prima, e chi le apre le riceve già pronte. È fatto con Astro, React e TypeScript.
 
@@ -84,7 +84,7 @@ Nel servizio si aggiunge la riga `Environment=OSPITI=nome.del.server` sotto `[Se
 | `npm run dev` | Accende il sito mentre lo si modifica: ogni cambiamento si vede subito |
 | `npm run build` | Prepara le pagine nella cartella `dist` |
 | `npm run preview` | Accende il sito con le pagine già preparate |
-| `npm test` | Controlla i conti, le schede di ogni anno e mestiere, i confronti e i grafici |
+| `npm test` | Controlla i conti, le schede, i confronti, i grafici di ogni lavoro e la ricerca |
 | `npm run check` | Cerca errori nel codice |
 | `npm run dati` | Rilegge le tabelle. Gli altri comandi lo fanno da soli, tranne `preview` e `check` |
 
@@ -97,10 +97,13 @@ Per aggiungere un anno:
 1. Aggiungere la riga del nuovo anno a **tutte** le tabelle dell'elenco `../dati/serie.csv`. Dove il numero non c'è si lascia vuoto il valore e si scrive `non disponibile`.
 2. Ricalcolare tutta la tabella `valore-della-moneta.csv`: l'ultimo anno vale 1 e gli altri cambiano di conseguenza.
 3. Aggiungere le nuove fonti a `../dati/fonti.csv` e gli eventuali cambi di definizione a `../dati/cambi-di-definizione.csv`.
-4. Aggiornare i testi scritti a mano in `src/pages/dati/index.astro` («Dati e stime», «Che cosa manca», la data della raccolta) e in `../dati/LEGGIMI.md`.
-5. Rifare le immagini del README, come spiegato qui sotto, e aggiornare i numeri nel suo testo.
+4. Aggiungere le paghe del nuovo anno a `../dati/mestieri-paghe.csv` e aggiornare `../dati/mestieri.csv`: conviene rilanciare i programmi, come spiegato in `../calcoli/LEGGIMI.md`. Un lavoro senza la paga del nuovo anno si ferma all'ultimo che ha.
+5. Aggiornare i testi scritti a mano in `src/pages/dati/index.astro` («Dati e stime», «Che cosa manca», la data della raccolta) e in `../dati/LEGGIMI.md`.
+6. Rifare le immagini del README, come spiegato qui sotto, e aggiornare i numeri nel suo testo.
 
 Il sito si apre da solo sul nuovo anno.
+
+Per aggiungere un lavoro si scrive una riga in `../calcoli/lavori.txt` e si rilancia `parte10.py`: la sua pagina e la ricerca si aggiornano da sole.
 
 ### Rifare le immagini del README
 
@@ -125,13 +128,14 @@ Le immagini vanno in `../.github/immagini`. Per rifarne solo una parte si aggiun
 | `scripts/prepara-dati.ts` | Legge le tabelle, le controlla e ne fa un file solo per il sito |
 | `scripts/immagini-readme.ts` | Fotografa il sito per le immagini del README |
 | `src/lib/calcoli.ts` | I conti: stipendi, minuti di lavoro, euro di oggi |
+| `src/lib/mestieri.ts` | I lavori: nomi, articoli, gruppi e ricerca |
 | `src/lib/schede.ts` | Che cosa compare in ogni riga delle schede |
-| `src/lib/tempo.ts` | I grafici di «Nel tempo» |
+| `src/lib/tempo.ts` | I grafici di «Nel tempo» e delle pagine dei lavori |
 | `src/lib/formato.ts` | Come si scrivono numeri, importi e date |
 | `src/lib/disegna.ts` | Le immagini da scaricare e le anteprime dei link |
 | `src/lib/sito.ts` | Nome del sito e indirizzo del progetto |
 | `src/lib/colori.ts` | Il colore di ogni decennio |
-| `src/componenti` | Le parti con cui si interagisce: schede, striscia degli anni, grafico, stipendio |
+| `src/componenti` | Le parti con cui si interagisce: schede, striscia degli anni, grafico, stipendio, ricerca dei lavori |
 | `src/pages` | Le pagine e le tabelle da scaricare |
 | `src/stili` | L'aspetto |
 
@@ -139,7 +143,7 @@ Le immagini vanno in `../.github/immagini`. Per rifarne solo una parte si aggiun
 
 ## Pubblicarlo
 
-Il sito non è pubblicato. Prima vanno chiarite le condizioni d'uso di alcune fonti e va scelto il nome: i punti aperti sono in `../casi-d-uso.md`, sotto «Scelte tecniche».
+Il sito non è pubblicato. Prima vanno chiarite le condizioni d'uso di alcune fonti e va scelto il nome: i punti aperti sono in `../casi-d-uso.md`, sotto «Scelte tecniche», e in `../dati/LEGGIMI.md`, sotto «Prima di pubblicare».
 
 Quando sarà il momento, `SITO` è l'indirizzo completo e `BASE` la cartella in cui si trova. Con questi due valori nascono anche gli indirizzi per i motori di ricerca e le immagini che compaiono quando si manda un link in una chat.
 

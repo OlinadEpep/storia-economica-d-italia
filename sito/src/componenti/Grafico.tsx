@@ -1,17 +1,14 @@
-// Il grafico di un bene in tutti gli anni. Passando il dito, il mouse o con le frecce si legge un anno alla volta.
+// Il grafico di un bene, o di una paga, in tutti gli anni. Passando il dito, il mouse o con le frecce si legge un anno alla volta.
 import { useRef, type CSSProperties, type KeyboardEvent, type PointerEvent } from 'react';
-import { ANNI, PRIMO_ANNO, ULTIMO_ANNO } from '../lib/archivio.ts';
-import { altoIntorno, isolati, posizioneX, posizioneY, tratti, type Andamento, type Punto } from '../lib/tempo.ts';
-
-const limita = (anno: number) => Math.min(ULTIMO_ANNO, Math.max(PRIMO_ANNO, anno));
+import { altoIntorno, anniScritti, isolati, posizioneX, posizioneY, tratti, type Andamento, type Punto } from '../lib/tempo.ts';
 
 /** Un'etichetta sul grafico, centrata sul suo punto. Vicino ai bordi si sposta quanto basta per non uscire. */
-function Segnato({ punto, cima, sotto = false }: { punto: Punto; cima: number; sotto?: boolean }) {
+function Segnato({ punto, dati, sotto = false }: { punto: Punto; dati: Andamento; sotto?: boolean }) {
   const mezza = mezzaRiga(punto.corto.length + 9);
   return (
     <span
       className={sotto ? 'segnato segnato-sotto' : 'segnato'}
-      style={{ left: `clamp(${mezza}, ${posizioneX(punto.anno).toFixed(2)}%, 100% - ${mezza})`, top: `${posizioneY(punto.valore!, cima)}%` }}
+      style={{ left: `clamp(${mezza}, ${posizioneX(punto.anno, dati.anni).toFixed(2)}%, 100% - ${mezza})`, top: `${posizioneY(punto.valore!, dati.cima)}%` }}
     >
       <strong>{punto.corto}</strong> nel {punto.anno}
     </span>
@@ -30,7 +27,7 @@ function SegnatoFondo({ punto, dati }: { punto: Punto; dati: Andamento }) {
   const riga = punto.corto.length + 9;
   const righe = Math.max(punto.corto.length, 8);
   const stile = {
-    '--x': `${posizioneX(punto.anno).toFixed(2)}%`,
+    '--x': `${posizioneX(punto.anno, dati.anni).toFixed(2)}%`,
     '--mezza': mezzaRiga(righe),
     '--y': alta(righe * 7.5, 250),
     '--mezza-pc': mezzaRiga(riga),
@@ -53,13 +50,16 @@ interface Props {
 export default function Grafico({ dati, anno, alCambio, nome }: Props) {
   const area = useRef<HTMLDivElement>(null);
   const gesto = useRef<{ x: number; mosso: boolean } | null>(null);
-  const { cima, massimo, minimo, tacche, unita } = dati;
+  const { anni, cima, massimo, minimo, tacche, unita } = dati;
+  const [primo, ultimo] = [anni[0], anni[anni.length - 1]];
+  const limita = (x: number) => Math.min(ultimo, Math.max(primo, x));
+  const posto = (x: number) => posizioneX(x, anni);
   const piuLunga = tacche.reduce((l, t) => (t.testo.length > l.length ? t.testo : l), '');
-  const scelto = dati.punti[anno - PRIMO_ANNO];
+  const scelto = dati.punti[anno - primo];
 
   const annoSotto = (x: number) => {
     const r = area.current!.getBoundingClientRect();
-    return limita(PRIMO_ANNO + Math.floor(((x - r.left) / r.width) * ANNI.length));
+    return limita(primo + Math.floor(((x - r.left) / r.width) * anni.length));
   };
   const premi = (e: PointerEvent<HTMLDivElement>) => {
     if (e.button !== 0) return;
@@ -80,13 +80,23 @@ export default function Grafico({ dati, anno, alCambio, nome }: Props) {
   };
   const tasto = (e: KeyboardEvent) => {
     const passo: Record<string, number> = { ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1, PageDown: -10, PageUp: 10 };
-    const nuovo = e.key === 'Home' ? PRIMO_ANNO : e.key === 'End' ? ULTIMO_ANNO : e.key in passo ? limita(anno + passo[e.key]) : null;
+    const nuovo = e.key === 'Home' ? primo : e.key === 'End' ? ultimo : e.key in passo ? limita(anno + passo[e.key]) : null;
     if (nuovo === null) return;
     e.preventDefault();
     alCambio(nuovo);
   };
 
-  const linea = (punti: Punto[]) => punti.map((p, i) => `${i ? 'L' : 'M'}${posizioneX(p.anno).toFixed(3)} ${posizioneY(p.valore!, cima).toFixed(3)}`).join('');
+  /** Il minimo ha la scritta sotto al punto, se lì c'è posto. */
+  const sotto = !!minimo && minimo.valore! > cima * 0.12;
+  /** La riga verticale si ferma al punto quando dall'altra parte c'è la sua scritta, per non attraversarla. */
+  const mirino =
+    scelto.valore === null || (scelto !== massimo && scelto !== minimo)
+      ? {}
+      : scelto === minimo && minimo !== massimo && sotto
+        ? { bottom: `${100 - posizioneY(scelto.valore, cima)}%` }
+        : { top: `${posizioneY(scelto.valore, cima)}%` };
+
+  const linea = (punti: Punto[]) => punti.map((p, i) => `${i ? 'L' : 'M'}${posto(p.anno).toFixed(3)} ${posizioneY(p.valore!, cima).toFixed(3)}`).join('');
 
   return (
     <div className="grafico">
@@ -113,38 +123,38 @@ export default function Grafico({ dati, anno, alCambio, nome }: Props) {
         {tacche.map((t) => (
           <div key={t.valore} className={t.valore === 0 ? 'tacca tacca-zero' : 'tacca'} style={{ top: `${posizioneY(t.valore, cima)}%` }} aria-hidden="true" />
         ))}
-        <div className="mirino" style={{ left: `${posizioneX(anno)}%` }} aria-hidden="true" />
+        <div className="mirino" style={{ left: `${posto(anno)}%`, ...mirino }} aria-hidden="true" />
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
           {tratti(dati).map((t, i) => (
             <path key={i} d={linea(t.punti)} className={t.stima ? 'linea-dati linea-stima' : 'linea-dati'} vectorEffect="non-scaling-stroke" />
           ))}
         </svg>
         {isolati(dati).map((p) => (
-          <span key={p.anno} className="punto punto-piccolo" style={{ left: `${posizioneX(p.anno)}%`, top: `${posizioneY(p.valore!, cima)}%` }} aria-hidden="true" />
+          <span key={p.anno} className="punto punto-piccolo" style={{ left: `${posto(p.anno)}%`, top: `${posizioneY(p.valore!, cima)}%` }} aria-hidden="true" />
         ))}
         <div aria-hidden="true">
-          {massimo && <Segnato punto={massimo} cima={cima} />}
-          {minimo && minimo !== massimo && (minimo.valore! > cima * 0.12 ? <Segnato punto={minimo} cima={cima} sotto /> : <SegnatoFondo punto={minimo} dati={dati} />)}
+          {massimo && <Segnato punto={massimo} dati={dati} />}
+          {minimo && minimo !== massimo && (sotto ? <Segnato punto={minimo} dati={dati} sotto /> : <SegnatoFondo punto={minimo} dati={dati} />)}
         </div>
         {scelto.valore !== null && (
-          <span className="punto" style={{ left: `${posizioneX(anno)}%`, top: `${posizioneY(scelto.valore, cima)}%` }} aria-hidden="true" />
+          <span className="punto" style={{ left: `${posto(anno)}%`, top: `${posizioneY(scelto.valore, cima)}%` }} aria-hidden="true" />
         )}
         <div
           className="grafico-maniglia"
-          style={{ left: `${posizioneX(anno)}%` }}
+          style={{ left: `${posto(anno)}%` }}
           role="slider"
           tabIndex={0}
           aria-label={`${nome}: anno`}
-          aria-valuemin={PRIMO_ANNO}
-          aria-valuemax={ULTIMO_ANNO}
+          aria-valuemin={primo}
+          aria-valuemax={ultimo}
           aria-valuenow={anno}
           aria-valuetext={`${anno}: ${scelto.testo}`}
           onKeyDown={tasto}
         />
       </div>
       <div className="striscia-anni" aria-hidden="true">
-        {ANNI.filter((a) => a % 10 === 0).map((a) => (
-          <span key={a} style={{ left: `${posizioneX(a)}%` }}>
+        {anniScritti(anni).map((a) => (
+          <span key={a} style={{ left: `${posto(a)}%` }}>
             {a}
           </span>
         ))}

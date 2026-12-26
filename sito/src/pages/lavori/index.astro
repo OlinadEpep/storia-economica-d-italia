@@ -1,0 +1,14 @@
+---
+import CercaLavoro from '../../componenti/CercaLavoro.tsx';
+import Base from '../../layouts/Base.astro';
+import { ULTIMO_ANNO } from '../../lib/archivio.ts';
+import { MESTIERI } from '../../lib/mestieri.ts';
+import { NOME_SITO } from '../../lib/sito.ts';
+
+const descrizione = `${MESTIERI.length} lavori con la loro paga anno per anno: dal muratore al medico, dalla mondina a chi scrive programmi.`;
+---
+
+<Base titolo={`Cerca un lavoro e la sua paga | ${NOME_SITO}`} {descrizione} sezione="lavori" canonico="/lavori/" conScelte
+  anteprima={{ indirizzo: `/anteprime/${ULTIMO_ANNO}.png`, testo: descrizione }}>
+  <CercaLavoro client:load />
+</Base>

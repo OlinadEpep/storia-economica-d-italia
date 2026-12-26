@@ -1,0 +1,83 @@
+lavoro,anni,importo,unita,fonte,nota
+sindaco-di-un-piccolo-comune,1986,400000,lire/mese x12,legge-816-1985,Fino a 3.000 abitanti
+sindaco-di-un-piccolo-comune,2001,2800000,lire/mese x12,dm-119-2000,Da 1.001 a 3.000 abitanti
+sindaco-di-un-piccolo-comune,2002-2005,1446.08,euro/mese x12,camera-indennita-sindaci,Da 1.001 a 3.000 abitanti
+sindaco-di-un-piccolo-comune,2006-2019,1301.47,euro/mese x12,camera-indennita-sindaci,Da 1.001 a 3.000 abitanti. Importo ridotto del 10% dalla legge 266/2005
+sindaco-di-un-piccolo-comune,2020-2021,1659.38,euro/mese x12,camera-indennita-sindaci,Fino a 3.000 abitanti
+sindaco-di-un-piccolo-comune,2022,1906.26,euro/mese x12,anci-indennita-2022,Fino a 3.000 abitanti. Primo passo dell'aumento della legge 234/2021: 45%
+sindaco-di-un-piccolo-comune,2023,2032.44,euro/mese x12,anci-indennita-2022,Fino a 3.000 abitanti. Secondo passo dell'aumento della legge 234/2021: 68%
+sindaco-di-un-piccolo-comune,2024-2025,2208,euro/mese x12,anci-indennita-2022;limbeccata-sindaci,Fino a 3.000 abitanti: il 16% di quanto spetta a un presidente di regione
+sindaco-di-una-cittadina,1986,800000,lire/mese x12,legge-816-1985,Da 5.001 a 30.000 abitanti
+sindaco-di-una-cittadina,2001,6000000,lire/mese x12,dm-119-2000,Da 10.001 a 30.000 abitanti
+sindaco-di-una-cittadina,2002-2005,3098.74,euro/mese x12,camera-indennita-sindaci,Da 10.001 a 30.000 abitanti
+sindaco-di-una-cittadina,2006-2021,2788.87,euro/mese x12,camera-indennita-sindaci,Da 10.001 a 30.000 abitanti. Importo ridotto del 10% dalla legge 266/2005
+sindaco-di-una-cittadina,2022,3396.88,euro/mese x12,anci-indennita-2022,Da 10.001 a 30.000 abitanti. Primo passo dell'aumento della legge 234/2021: 45%
+sindaco-di-una-cittadina,2023,3707.64,euro/mese x12,anci-indennita-2022,Da 10.001 a 30.000 abitanti. Secondo passo dell'aumento della legge 234/2021: 68%
+sindaco-di-una-cittadina,2024-2025,4140,euro/mese x12,anci-indennita-2022;limbeccata-sindaci,Da 10.001 a 30.000 abitanti: il 30% di quanto spetta a un presidente di regione
+sindaco-di-una-grande-citta,1986,2000000,lire/mese x12,legge-816-1985,Oltre 500.000 abitanti
+sindaco-di-una-grande-citta,2001,15100000,lire/mese x12,dm-119-2000,Oltre 500.000 abitanti
+sindaco-di-una-grande-citta,2002-2005,7798.50,euro/mese x12,camera-indennita-sindaci,Oltre 500.000 abitanti
+sindaco-di-una-grande-citta,2006-2021,7018.65,euro/mese x12,camera-indennita-sindaci,Oltre 500.000 abitanti. Importo ridotto del 10% dalla legge 266/2005
+sindaco-di-una-grande-citta,2022,10070.26,euro/mese x12,anci-indennita-2022,Città metropolitane. Primo passo dell'aumento della legge 234/2021: 45%
+sindaco-di-una-grande-citta,2023,11629.97,euro/mese x12,anci-indennita-2022,Città metropolitane. Secondo passo dell'aumento della legge 234/2021: 68%
+sindaco-di-una-grande-citta,2024-2025,13800,euro/mese x12,anci-indennita-2022;limbeccata-sindaci,Città metropolitane: quanto spetta a un presidente di regione
+presidente-di-regione,2022-2025,13800,euro/mese x12,anci-indennita-2022,Importo massimo
+deputato,1946,25000,lire/mese x12,la-lumia-indennita,Dal 27 giugno 1946
+deputato,1949-1963,65000,lire/mese x12,la-lumia-indennita,"Senza la diaria, cioè il rimborso delle spese, che alla fine del 1963 era di 435.000 lire al mese"
+deputato,2005,12434.32,euro/mese x12,camera-trattamento-economico,Senza diaria e rimborsi
+deputato,2006-2010,11703.64,euro/mese x12,camera-trattamento-economico,Senza diaria e rimborsi
+deputato,2011,11283.28,euro/mese x12,camera-trattamento-economico,Senza diaria e rimborsi
+deputato,2012-2025,10435,euro/mese x12,camera-trattamento-economico,"Senza diaria e rimborsi. Netti sono circa 5.000 euro per 12 mesi, secondo la Camera"
+europarlamentare,2005,12434.32,euro/mese x12,camera-dossier-indennita;camera-trattamento-economico,Fino al 2009 la paga era quella di un deputato italiano
+europarlamentare,2006-2008,11703.64,euro/mese x12,camera-dossier-indennita;camera-trattamento-economico,Fino al 2009 la paga era quella di un deputato italiano
+europarlamentare,2019,8757.70,euro/mese x12,euronews-europarlamentari,In vigore dal luglio 2018. Senza rimborsi
+europarlamentare,2024,10075,euro/mese x12,open-europarlamentari,In vigore dal luglio 2023. Senza rimborsi
+presidente-della-repubblica,1966-1984,30000000,lire/anno,legge-372-1985,Assegno personale fissato dalla legge 616/1965
+presidente-della-repubblica,1986,200000000,lire/anno,legge-372-1985,Assegno personale fissato dalla legge 372/1985
+dottorando,2000-2001,20450000,lire/anno,mur-borse-dottorato-2008,La borsa non paga l'Irpef
+dottorando,2002-2007,10561.55,euro/anno,mur-borse-dottorato-2008,La borsa non paga l'Irpef
+dottorando,2008-2017,13638.47,euro/anno,mur-borse-dottorato-2008,La borsa non paga l'Irpef
+dottorando,2018-2021,15343.28,euro/anno,mur-borse-dottorato-2022,La borsa non paga l'Irpef
+dottorando,2022,15793.14,euro/anno,mur-borse-dottorato-2022,"La borsa non paga l'Irpef. Aumento da luglio: 15.343,28 euro fino a giugno, 16.243 dopo"
+dottorando,2023-2025,16243,euro/anno,mur-borse-dottorato-2022,La borsa non paga l'Irpef
+medico-specializzando,2007-2025,25000,euro/anno,mur-specializzandi-2024,Primi due anni di corso. Dal terzo anno sono 26.000 euro. La somma non paga l'Irpef
+volontario-del-servizio-civile,2022,444.30,euro/mese x12,ticonsiglio-servizio-civile,
+volontario-del-servizio-civile,2023,486.30,euro/mese x12,ticonsiglio-servizio-civile,"Media dell'anno: 444,30 euro fino ad aprile, 507,30 da maggio"
+volontario-del-servizio-civile,2024,507.30,euro/mese x12,ticonsiglio-servizio-civile,
+soldato-di-leva,1987,3000,lire/giorno x365,wikipedia-leva,Paga del soldato semplice. Vitto e alloggio erano a parte
+soldato-di-leva,2004,3.24,euro/giorno x365,wikipedia-leva,Paga del soldato semplice. Vitto e alloggio erano a parte. Il servizio di leva è sospeso dal 2005
+sacerdote,2021,988.80,euro/mese x12,avvenire-clero-2022,"80 punti da 12,36 euro: la misura di partenza"
+sacerdote,2022,1008.80,euro/mese x12,avvenire-clero-2022,"80 punti da 12,61 euro: la misura di partenza"
+sacerdote,2024,1049.60,euro/mese x12,avvenire-clero-2024,"80 punti da 13,12 euro: la misura di partenza"
+colf,2017,5.68,euro/ora x173,fiscoetasse-colf-2017,Livello B
+colf,2018,5.72,euro/ora x173,ispettorato-colf-2018,Livello B
+colf,2019,5.78,euro/ora x173,fiscoetasse-colf-2019,Livello B
+colf,2020,5.78,euro/ora x173,fiscoetasse-colf-2020,Livello B
+colf,2021,5.86,euro/ora x173,fiscoetasse-colf-2020,Livello B
+colf,2022,6.03,euro/ora x173,leggioggi-colf-2022,Livello B
+colf,2023,6.58,euro/ora x173,fiscoetasse-colf-2023,Livello B
+colf,2024,6.62,euro/ora x173,fiscoetasse-colf-2024,Livello B
+colf,2025,6.68,euro/ora x173,fiscoetasse-colf-2025,Livello B
+baby-sitter,2017,6.02,euro/ora x173,fiscoetasse-colf-2017,Livello B super
+baby-sitter,2018,6.06,euro/ora x173,ispettorato-colf-2018,Livello B super
+baby-sitter,2019,6.13,euro/ora x173,fiscoetasse-colf-2019,Livello B super
+baby-sitter,2020,6.13,euro/ora x173,fiscoetasse-colf-2020,Livello B super
+baby-sitter,2021,6.22,euro/ora x173,fiscoetasse-colf-2020,Livello B super
+baby-sitter,2022,6.40,euro/ora x173,leggioggi-colf-2022,Livello B super
+baby-sitter,2023,6.99,euro/ora x173,fiscoetasse-colf-2023,Livello B super
+baby-sitter,2024,7.03,euro/ora x173,fiscoetasse-colf-2024,Livello B super
+baby-sitter,2025,7.10,euro/ora x173,fiscoetasse-colf-2025,Livello B super
+badante,2017,966.15,euro/mese x13,fiscoetasse-colf-2017,"Livello C super, convivente. Vitto e alloggio sono a parte"
+badante,2018,972.33,euro/mese x13,ispettorato-colf-2018,"Livello C super, convivente. Vitto e alloggio sono a parte"
+badante,2019,983.22,euro/mese x13,fiscoetasse-colf-2019,"Livello C super, convivente. Vitto e alloggio sono a parte"
+badante,2020,984.01,euro/mese x13,fiscoetasse-colf-2020,"Livello C super, convivente. Vitto e alloggio sono a parte"
+badante,2021,997.61,euro/mese x13,fiscoetasse-colf-2020,"Livello C super, convivente. Vitto e alloggio sono a parte"
+badante,2022,1026.34,euro/mese x13,leggioggi-colf-2022,"Livello C super, convivente. Vitto e alloggio sono a parte"
+badante,2023,1120.76,euro/mese x13,fiscoetasse-colf-2023,"Livello C super, convivente. Vitto e alloggio sono a parte"
+badante,2024,1127.04,euro/mese x13,fiscoetasse-colf-2024,"Livello C super, convivente. Vitto e alloggio sono a parte"
+badante,2025,1137.86,euro/mese x13,fiscoetasse-colf-2025,"Livello C super, convivente. Vitto e alloggio sono a parte"
+mondina,1946,320,lire/giorno x285,noidonne-mondine,Più un chilo di riso al giorno
+mondina,1948,1000,lire/giorno x285,istorbive-mondine-2004,Più un chilo di riso al giorno
+mondina,1950,1000,lire/giorno x285,istorbive-mondine-2004,Più un chilo di riso al giorno
+mondina,1951,1050,lire/giorno x285,istorbive-mondine-1982,Paga delle lavoratrici del posto. Più un chilo di riso al giorno
+mondina,1962,2170,lire/giorno x285,crosio-leghe,Più un chilo di riso al giorno

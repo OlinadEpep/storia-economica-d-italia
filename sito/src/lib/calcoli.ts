@@ -1,5 +1,7 @@
 // Tutti i conti del sito stanno qui. Li usano le pagine, il browser e le immagini.
 import {
+  ANNI,
+  NOMI_SERIE,
   ULTIMO_ANNO_LIRE,
   PRIMO_ANNO,
   cambiTra,
@@ -9,24 +11,17 @@ import {
   type Etichetta,
   type Fonte,
   type NomeSerie,
+  type Serie,
   type Voce,
 } from './archivio.ts';
+import { mestiere, type Mestiere } from './mestieri.ts';
 
 /** Una mensilità è la paga di un anno divisa per 13. */
 export const MENSILITA = 13;
 const LIRE_PER_EURO = 1936.27;
 
-export const MESTIERI = [
-  { id: 'operaio-metalmeccanico', nome: 'Operaio metalmeccanico', un: 'un operaio metalmeccanico', dell: 'dell’operaio metalmeccanico' },
-  { id: 'impiegato-industria', nome: 'Impiegato dell’industria', un: 'un impiegato dell’industria', dell: 'dell’impiegato dell’industria' },
-  { id: 'commesso', nome: 'Commesso', un: 'un commesso', dell: 'del commesso' },
-  { id: 'conducente-tram', nome: 'Conducente di tram', un: 'un conducente di tram', dell: 'del conducente di tram' },
-  { id: 'impiegato-ministeri', nome: 'Impiegato dei ministeri', un: 'un impiegato dei ministeri', dell: 'dell’impiegato dei ministeri' },
-  { id: 'funzionario-ministeri', nome: 'Funzionario dei ministeri', un: 'un funzionario dei ministeri', dell: 'del funzionario dei ministeri' },
-] as const;
-export type Mestiere = (typeof MESTIERI)[number]['id'];
-export const mestiere = (id: Mestiere) => MESTIERI.find((m) => m.id === id)!;
-export const eMestiere = (x: unknown): x is Mestiere => MESTIERI.some((m) => m.id === x);
+/** I lavori di cui ci sono anche le ore previste dal contratto: solo per questi si calcolano i minuti di lavoro. */
+export const CON_LE_ORE: readonly Mestiere[] = NOMI_SERIE.filter((s) => s.startsWith('ore-')).map((s) => s.slice('ore-'.length));
 
 export type TipoPaga = 'netta' | 'lorda';
 export const eTipoPaga = (x: unknown): x is TipoPaga => x === 'netta' || x === 'lorda';
@@ -39,7 +34,7 @@ export const CIBI = [
   { id: 'olio', nome: 'Olio d’oliva', quanto: 'un litro', serie: 'prezzo-olio' },
   { id: 'zucchero', nome: 'Zucchero', quanto: 'un chilo', serie: 'prezzo-zucchero' },
   { id: 'caffe', nome: 'Caffè', quanto: 'un chilo', serie: 'prezzo-caffe' },
-] as const satisfies readonly { id: string; nome: string; quanto: string; serie: NomeSerie }[];
+] as const satisfies readonly { id: string; nome: string; quanto: 'un chilo' | 'un litro'; serie: NomeSerie }[];
 export type Cibo = (typeof CIBI)[number]['id'];
 
 export const GRANDI = ['casa', 'monolocale', 'auto'] as const;
@@ -67,7 +62,7 @@ export function calcola(voci: Voce[], conto: (...valori: number[]) => number): N
 
 export const inLire = (anno: number): boolean => anno <= ULTIMO_ANNO_LIRE;
 
-const seriePaga = (m: Mestiere, tipo: TipoPaga) => `paga-${m}-${tipo}` as NomeSerie;
+export const seriePaga = (m: Mestiere, tipo: TipoPaga): Serie => `paga-${m}-${tipo}`;
 const serieOre = (m: Mestiere) => `ore-${m}` as NomeSerie;
 export const seriePrezzo = (b: Bene): NomeSerie =>
   b === 'auto' ? 'auto-piu-venduta' : b === 'casa' || b === 'monolocale' ? 'casa-prezzo-al-metro' : CIBI.find((c) => c.id === b)!.serie;
@@ -83,6 +78,19 @@ export const riporta = (importo: number, da: number, a: number): number =>
 export const paga = (m: Mestiere, tipo: TipoPaga, anno: number): Numero => calcola([voce(seriePaga(m, tipo), anno)], (p) => p);
 
 export const oreDiLavoro = (m: Mestiere, anno: number): Numero => calcola([voce(serieOre(m), anno)], (o) => o);
+/** Vero se in tutti questi anni si sa quante ore si lavorava. */
+export const ciSonoLeOre = (m: Mestiere, anni: number[]): boolean => CON_LE_ORE.includes(m) && anni.every((a) => oreDiLavoro(m, a).valore !== null);
+
+/** L'anno più vicino in cui c'è la paga di un lavoro. */
+export const annoConPaga = (m: Mestiere, anno: number): number =>
+  ANNI.filter((a) => paga(m, 'lorda', a).valore !== null).reduce((meglio, a) => (Math.abs(a - anno) < Math.abs(meglio - anno) ? a : meglio));
+
+/** L'ultima paga che c'è: netta se si può, se no lorda. */
+export function ultimaPaga(m: Mestiere, tipo: TipoPaga): { anno: number; tipo: TipoPaga; valore: number } {
+  const anno = mestiere(m).ultimo;
+  const netta = tipo === 'netta' && mestiere(m).netto ? paga(m, 'netta', anno).valore : null;
+  return netta === null ? { anno, tipo: 'lorda', valore: paga(m, 'lorda', anno).valore! } : { anno, tipo: 'netta', valore: netta };
+}
 
 /** Il prezzo di un bene nella moneta dell'epoca: la casa intera, l'auto, un chilo o un litro. */
 export function prezzo(b: Bene, anno: number): Numero {
@@ -102,6 +110,11 @@ export function inMinuti(b: Cibo, anno: number, m: Mestiere, tipo: TipoPaga): Nu
   );
 }
 
+/** Quanti chili, o litri, si comprano con la paga di un mese. */
+export function inQuantita(b: Cibo, anno: number, m: Mestiere, tipo: TipoPaga): Numero {
+  return calcola([voce(seriePrezzo(b), anno), voce(seriePaga(m, tipo), anno)], (p, s) => s / p);
+}
+
 /** Quanti stipendi di un importo qualsiasi servono per un bene. */
 export const inStipendiDi = (b: Grande, anno: number, importo: number): Numero => {
   const p = prezzo(b, anno);
@@ -118,14 +131,15 @@ export const mestiereDiPartenza = (...anni: number[]): Mestiere =>
 
 export interface Misura {
   tipo: TipoPaga;
-  /** Vero se è stato chiesto il netto ma in uno degli anni c'è solo il lordo. */
+  /** Vero se è stato chiesto il netto ma si usa il lordo. */
   ripiego: boolean;
 }
 
-/** Due anni si confrontano sempre con la stessa misura: se il netto manca in uno, vale il lordo per entrambi. */
+/** Più anni si confrontano sempre con la stessa misura: se il netto manca dove c'è il lordo, vale il lordo per tutti. */
 export function misuraComune(m: Mestiere, tipo: TipoPaga, anni: number[]): Misura {
-  const ci = (t: TipoPaga) => anni.every((a) => paga(m, t, a).valore !== null);
-  return tipo === 'netta' && !ci('netta') && ci('lorda') ? { tipo: 'lorda', ripiego: true } : { tipo, ripiego: false };
+  if (tipo === 'lorda') return { tipo, ripiego: false };
+  const quanti = (t: TipoPaga) => anni.filter((a) => paga(m, t, a).valore !== null).length;
+  return mestiere(m).netto && quanti('netta') >= quanti('lorda') ? { tipo, ripiego: false } : { tipo: 'lorda', ripiego: true };
 }
 
 /** Le fonti di più numeri, senza ripetizioni. */

@@ -3,6 +3,7 @@
 import '../stili/sito.css';
 import '../stili/pezzi.css';
 import carattere from '@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2?url';
+import { Lente } from '../componenti/Icone.tsx';
 import { ANNI, ULTIMO_ANNO } from '../lib/archivio.ts';
 import { INDIRIZZO_PROGETTO, NOME_SITO, colore, decennio, percorso } from '../lib/sito.ts';
 
@@ -12,7 +13,7 @@ interface Props {
   /** L'anno che dà il colore alla pagina. */
   anno?: number;
   /** La voce del menu da segnare come attuale. */
-  sezione?: 'anno' | 'confronto' | 'stipendio' | 'tempo' | 'dati';
+  sezione?: 'lavori' | 'anno' | 'confronto' | 'stipendio' | 'tempo' | 'dati';
   /** L'immagine che compare quando si manda il link in una chat. */
   anteprima?: { indirizzo: string; testo: string };
   /** L'indirizzo principale, se la stessa pagina si apre da più indirizzi. */
@@ -79,6 +80,11 @@ const decenni = [...new Set(ANNI.map(decennio))].map((d) => ANNI.filter((a) => d
     <header class="campo testata">
       <div class="contenuto testata-riga">
         <a class="nome-sito" href={percorso('/')} data-porta translate="no">{NOME_SITO}</a>
+        <a class="cerca-lavoro" href={percorso('/lavori/')} data-porta aria-current={sezione === 'lavori' ? 'page' : undefined}>
+          <Lente />
+          <span class="solo-largo">Cerca un lavoro</span>
+          <span class="solo-stretto">Lavori</span>
+        </a>
         <nav aria-label="Sezioni">
           <ul>
             {
@@ -115,8 +121,8 @@ const decenni = [...new Set(ANNI.map(decennio))].map((d) => ANNI.filter((a) => d
           </ul>
         </nav>
         <p>
-          I dati vengono da Istat, Eurostat, Banca d’Italia, Fondo monetario, Banca dei regolamenti internazionali e Agenzia delle Entrate. I
-          prezzi delle auto vengono da listini, riviste e siti del settore. <a href={percorso('/dati/')} data-porta>Tutte le fonti, i conti e le tabelle da scaricare</a>.
+          I dati vengono da Istat, Eurostat, Banca d’Italia, Inps, ministero dell’Economia, Ragioneria dello Stato, Fondo monetario, Banca dei
+          regolamenti internazionali, Agenzia delle Entrate e da altre fonti. I prezzi delle auto vengono da listini, riviste e siti del settore. <a href={percorso('/dati/')} data-porta>Tutte le fonti, i conti e le tabelle da scaricare</a>.
         </p>
         <p>
           Questo sito non usa cookie, non raccoglie statistiche e non chiede registrazione.
@@ -137,7 +143,7 @@ const decenni = [...new Set(ANNI.map(decennio))].map((d) => ANNI.filter((a) => d
         var scelte = new URLSearchParams(location.search);
         ['mestiere', 'paga'].forEach(function (nome) {
           var valore = scelte.get(nome);
-          if (!valore || !/^[a-z-]+$/.test(valore)) return;
+          if (!valore || !/^[a-z0-9-]+$/.test(valore)) return;
           document.querySelectorAll('a[data-porta]').forEach(function (a) {
             var u = new URL(a.href);
             u.searchParams.set(nome, valore);

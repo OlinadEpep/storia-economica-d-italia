@@ -1,10 +1,11 @@
 // La pagina di un anno e quella del confronto tra due anni: stesse righe, ma la prima mostra solo il suo anno.
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ANNI, PRIMO_ANNO, ULTIMO_ANNO } from '../lib/archivio.ts';
-import { inStipendi, mestiere as mestiereDa, mestiereDiPartenza, misuraComune, paga, type Mestiere, type TipoPaga } from '../lib/calcoli.ts';
-import { SP, diOggi, importo, quantita, stipendi } from '../lib/formato.ts';
-import { altriDati, righeGrandi, righePaese, righePaga } from '../lib/schede.ts';
+import { annoConPaga, inStipendi, mestiereDiPartenza, misuraComune, paga, type TipoPaga } from '../lib/calcoli.ts';
 import { ALTEZZA_MASSIMA, LARGHEZZA, disegnaScheda } from '../lib/disegna.ts';
+import { SP, diOggi, importo, quantita, stipendi } from '../lib/formato.ts';
+import { mestiere as mestiereDa, type Mestiere } from '../lib/mestieri.ts';
+import { altriDati, avvisoPaga, gruppoPaga, righeGrandi, righePaese } from '../lib/schede.ts';
 import { firma } from '../lib/scarica.ts';
 import { NOME_SITO, colore, decennio, percorso, senzaBase } from '../lib/sito.ts';
 import { leggiAnno, scriviScelte, usaCollegamenti, usaPrimaDelDisegno, usaScelte } from '../lib/stato.ts';
@@ -38,6 +39,9 @@ function FrasePaga({ anno, mestiere: m, tipo, breve = false }: { anno: number; m
   );
 }
 
+/** «Ci sono quelle dal 2018 al 2025.» */
+const paghePresenti = ({ primo, ultimo }: { primo: number; ultimo: number }) => (primo === ultimo ? `C’è solo quella del ${primo}.` : `Ci sono quelle dal ${primo} al ${ultimo}.`);
+
 const annoDalPercorso = (): number | null => {
   const m = senzaBase(location.pathname).match(/^\/(\d{4})\/?$/);
   return m ? leggiAnno(`?anno=${m[1]}`, 'anno') : null;
@@ -52,6 +56,7 @@ export default function Scheda({ modo, primo, secondo = primo }: Props) {
 
   const anni = useMemo(() => (modo === 'anno' || a === b ? [a] : [a, b]), [modo, a, b]);
   const m = scelte.mestiere ?? mestiereDiPartenza(...anni);
+  const lavoro = mestiereDa(m);
   const misura = misuraComune(m, scelte.tipo, anni);
   const cerca = scriviScelte(scelte);
 
@@ -98,18 +103,20 @@ export default function Scheda({ modo, primo, secondo = primo }: Props) {
     document.title = modo === 'confronto' ? titoloConfronto(a, b) : titoloAnno(a);
   }, [a, b, modo]);
 
-  const { grandi, paese, paghe, gruppi, barre } = useMemo(
+  const { grandi, paese, gruppi, barre } = useMemo(
     () => ({
       grandi: righeGrandi(anni, m, misura.tipo),
       paese: righePaese(anni),
-      paghe: righePaga(anni, m),
-      gruppi: altriDati(anni, m, misura.tipo),
+      gruppi: [gruppoPaga(anni, m), ...altriDati(anni, m, misura.tipo)],
       barre: ANNI.map((x) => inStipendi('casa', x, m, misura.tipo).valore),
     }),
     [anni, m, misura.tipo],
   );
 
   const solo = anni.length === 1;
+  /** Gli anni della pagina in cui questo lavoro non ha una paga. */
+  const senzaPaga = anni.filter((x) => paga(m, 'lorda', x).valore === null);
+  const avviso = avvisoPaga(m, anni);
   const descrivi = (anno: number) => {
     const n = barre[anno - PRIMO_ANNO];
     return n === null ? 'paga non disponibile' : `${stipendi(n)} per una casa`;
@@ -190,7 +197,7 @@ export default function Scheda({ modo, primo, secondo = primo }: Props) {
           </div>
         </div>
         <div className="contenuto apertura-paga">
-          <Comandi mestiere={m} tipo={misura.tipo} alMestiere={scegliMestiere} alTipo={(tipo) => scegli({ tipo })} />
+          <Comandi mestiere={m} tipo={misura.tipo} anni={anni} alMestiere={scegliMestiere} alTipo={(tipo) => scegli({ tipo })} />
           <p className="frase-paga">
             <FrasePaga anno={a} mestiere={m} tipo={misura.tipo} />
             {!solo && (
@@ -199,16 +206,18 @@ export default function Scheda({ modo, primo, secondo = primo }: Props) {
                 <FrasePaga anno={b} mestiere={m} tipo={misura.tipo} breve />
               </>
             )}{' '}
-            {scelte.mestiere === 'operaio-metalmeccanico' && anni.includes(PRIMO_ANNO) && (
-              <button type="button" className="come-collegamento" onClick={() => scegli({ mestiere: null })}>
-                Usa quella dell’impiegato dei ministeri.
+            {senzaPaga.some((x) => x < lavoro.primo || x > lavoro.ultimo) && paghePresenti(lavoro)}{' '}
+            {senzaPaga.map((x) => (
+              <button key={x} type="button" className="come-collegamento" onClick={() => vai(anni.indexOf(x), annoConPaga(m, x))}>
+                Vai al {annoConPaga(m, x)}
               </button>
-            )}
+            ))}
           </p>
           {scelte.mestiere === null && anni.includes(PRIMO_ANNO) && (
             <p className="avviso">Nel {PRIMO_ANNO} la paga dell’operaio non è disponibile: qui c’è l’impiegato dei ministeri.</p>
           )}
-          {misura.ripiego && (
+          {avviso && <p className="avviso">{avviso}</p>}
+          {lavoro.netto && misura.ripiego && (
             <p className="avviso">
               {solo ? `Nel ${a} il netto non è disponibile: i conti usano il lordo.` : 'Il netto manca in uno dei due anni: entrambe le colonne usano il lordo.'}
             </p>
@@ -220,7 +229,7 @@ export default function Scheda({ modo, primo, secondo = primo }: Props) {
         <div className="campo in-alto">
           <div className="contenuto in-alto-griglia">
             <p className="in-alto-paga">
-              {mestiereDa(m).nome}, paga {misura.tipo}
+              {lavoro.nome}, paga {misura.tipo}
             </p>
             <p className="in-alto-anno">
               <span className="segno" aria-hidden="true" />
@@ -257,15 +266,16 @@ export default function Scheda({ modo, primo, secondo = primo }: Props) {
         </section>
 
         <div className="contenuto altri">
-          <section aria-labelledby="paga">
-            <h2 id="paga">La paga {mestiereDa(m).dell}</h2>
-            {paghe.map(riga('piccola'))}
-          </section>
           {gruppi.map((g) => (
             <section key={g.id} aria-labelledby={g.id}>
               <h2 id={g.id}>{g.titolo}</h2>
               {g.premessa && <p className="premessa">{g.premessa}</p>}
               {g.righe.map(riga('piccola'))}
+              {g.id === 'paga' && (
+                <p className="dopo-righe">
+                  <a href={percorso(`/lavori/${m}/`) + scriviScelte({ mestiere: null, tipo: scelte.tipo })}>Guarda la paga {lavoro.dell} in tutti gli anni</a>
+                </p>
+              )}
             </section>
           ))}
           <p className="nota-fondo">«Oggi» vuol dire {ULTIMO_ANNO}, l’ultimo anno completo.</p>
@@ -275,6 +285,7 @@ export default function Scheda({ modo, primo, secondo = primo }: Props) {
             ) : (
               <a href={percorso(`/${a}/`) + cerca}>Apri la scheda del {a}</a>
             )}
+            <a href={percorso('/lavori/')}>Cerca un altro lavoro</a>
             <a href={percorso('/il-tuo-stipendio/') + cerca}>Confronta il tuo stipendio</a>
             <a href={percorso('/nel-tempo/casa/') + cerca}>Segui un prezzo anno per anno</a>
           </nav>

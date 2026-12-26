@@ -1,0 +1,154 @@
+fondo,gruppo,anno,persone,giornate,paga_al_giorno,paga_annua
+spettacolo,canto,2010,10205,59.2,180.03,10658
+spettacolo,canto,2011,10041,57.2,179.39,10261
+spettacolo,canto,2012,9686,59.2,170.74,10108
+spettacolo,canto,2013,8953,61.5,173.52,10671
+spettacolo,canto,2019,9351,64,,11847
+spettacolo,canto,2024,10317,58.5,201.9,11815
+spettacolo,canto,2025,10620,57.7,222.77,12859
+spettacolo,attori,2010,67160,17.8,195.26,3476
+spettacolo,attori,2011,65188,17.0,192.77,3277
+spettacolo,attori,2012,59622,17.6,187.32,3297
+spettacolo,attori,2013,55866,16.5,174.79,2884
+spettacolo,attori,2019,83390,15,,2818
+spettacolo,attori,2024,83529,17.4,190.74,3321
+spettacolo,attori,2025,86511,17.5,204.59,3572
+spettacolo,conduttori e animatori,2010,21103,48.9,107.78,5270
+spettacolo,conduttori e animatori,2011,19461,48.9,120.38,5887
+spettacolo,conduttori e animatori,2012,19084,49.9,111.87,5582
+spettacolo,conduttori e animatori,2013,18024,51.8,94.38,4889
+spettacolo,conduttori e animatori,2019,22249,55,,6090
+spettacolo,conduttori e animatori,2024,23386,52.1,115.9,6037
+spettacolo,conduttori e animatori,2025,23155,52.8,125.81,6645
+spettacolo,registi e sceneggiatori,2010,6044,132.7,212.38,28183
+spettacolo,registi e sceneggiatori,2011,5981,135.6,211.26,28647
+spettacolo,registi e sceneggiatori,2012,5847,136.0,204.41,27800
+spettacolo,registi e sceneggiatori,2013,5705,130.9,187.81,24584
+spettacolo,registi e sceneggiatori,2019,7675,133,,27473
+spettacolo,registi e sceneggiatori,2024,9843,130.2,215.78,28099
+spettacolo,registi e sceneggiatori,2025,9859,130.4,216.69,28255
+spettacolo,"produzione cinematografica, di audiovisivi e di spettacolo",2010,5905,138.1,126.38,17453
+spettacolo,"produzione cinematografica, di audiovisivi e di spettacolo",2011,6077,139.2,122.81,17095
+spettacolo,"produzione cinematografica, di audiovisivi e di spettacolo",2012,6323,135.2,123.45,16690
+spettacolo,"produzione cinematografica, di audiovisivi e di spettacolo",2013,6193,129.4,121.0,15657
+spettacolo,"produzione cinematografica, di audiovisivi e di spettacolo",2019,8995,129,,17151
+spettacolo,"produzione cinematografica, di audiovisivi e di spettacolo",2024,11771,120.9,153.44,18544
+spettacolo,"produzione cinematografica, di audiovisivi e di spettacolo",2025,12693,130.2,159.38,20744
+spettacolo,direttori di scena e di doppiaggio,2010,511,116.4,166.16,19341
+spettacolo,direttori di scena e di doppiaggio,2011,530,116.7,160.31,18708
+spettacolo,direttori di scena e di doppiaggio,2012,490,118.2,164.74,19472
+spettacolo,direttori di scena e di doppiaggio,2013,460,106.7,157.82,16839
+spettacolo,direttori di scena e di doppiaggio,2019,647,126,,22609
+spettacolo,direttori di scena e di doppiaggio,2024,711,129.9,199.86,25954
+spettacolo,direttori di scena e di doppiaggio,2025,737,130.5,217.04,28333
+spettacolo,direttori e maestri di orchestra,2010,939,65.8,342.23,22519
+spettacolo,direttori e maestri di orchestra,2011,978,62.3,323.53,20156
+spettacolo,direttori e maestri di orchestra,2012,956,65.3,322.55,21063
+spettacolo,direttori e maestri di orchestra,2013,908,62.3,323.32,20143
+spettacolo,direttori e maestri di orchestra,2024,1344,63.3,287.97,18226
+spettacolo,direttori e maestri di orchestra,2025,1321,64.1,278.43,17842
+spettacolo,concertisti e orchestrali,2010,39414,38.7,121.14,4688
+spettacolo,concertisti e orchestrali,2011,36445,40.0,122.34,4894
+spettacolo,concertisti e orchestrali,2012,33093,41.9,123.18,5161
+spettacolo,concertisti e orchestrali,2013,29690,44.0,124.89,5495
+spettacolo,concertisti e orchestrali,2024,37993,37.5,145.53,5465
+spettacolo,concertisti e orchestrali,2025,39293,37.6,145.07,5448
+spettacolo,ballo figurazione e moda,2010,23931,34.9,72.26,2522
+spettacolo,ballo figurazione e moda,2011,22864,33.8,73.63,2489
+spettacolo,ballo figurazione e moda,2012,21893,33.3,74.15,2469
+spettacolo,ballo figurazione e moda,2013,19285,32.6,74.78,2438
+spettacolo,ballo figurazione e moda,2019,15522,41,,3150
+spettacolo,ballo figurazione e moda,2024,15657,41.9,88.45,3707
+spettacolo,ballo figurazione e moda,2025,15813,41.6,93.33,3883
+spettacolo,amministratori,2010,1074,158.1,94.81,14989
+spettacolo,amministratori,2011,1153,160.8,92.11,14811
+spettacolo,amministratori,2012,1216,158.4,92.15,14597
+spettacolo,amministratori,2013,1179,156.0,88.87,13864
+spettacolo,amministratori,2019,1668,181,,17247
+spettacolo,amministratori,2024,2085,180.9,101.25,18312
+spettacolo,amministratori,2025,2141,177.4,104.1,18469
+spettacolo,tecnici,2010,10105,125.4,103.52,12981
+spettacolo,tecnici,2011,10960,123.4,100.71,12428
+spettacolo,tecnici,2012,11867,116.3,102.57,11929
+spettacolo,tecnici,2013,11630,110.5,105.02,11605
+spettacolo,tecnici,2019,14584,120,,13015
+spettacolo,tecnici,2024,17373,123.5,120.46,14871
+spettacolo,tecnici,2025,19287,134.6,130.54,17566
+spettacolo,operatori e maestranze (Raggruppamento A),2010,13132,146.6,104.31,15292
+spettacolo,operatori e maestranze (Raggruppamento A),2011,13555,140.8,102.53,14436
+spettacolo,operatori e maestranze (Raggruppamento A),2012,13288,136.8,102.88,14074
+spettacolo,operatori e maestranze (Raggruppamento A),2013,12757,129.0,105.4,13597
+spettacolo,operatori e maestranze (Raggruppamento A),2024,18363,107.6,135.2,14551
+spettacolo,operatori e maestranze (Raggruppamento A),2025,18627,109.0,143.52,15645
+spettacolo,"scenografi, arredatori e costumisti",2010,3196,103.3,144.57,14934
+spettacolo,"scenografi, arredatori e costumisti",2011,3185,106.2,145.67,15470
+spettacolo,"scenografi, arredatori e costumisti",2012,3133,104.5,141.05,14740
+spettacolo,"scenografi, arredatori e costumisti",2013,3010,98.8,136.48,13484
+spettacolo,"scenografi, arredatori e costumisti",2019,4291,106,,16383
+spettacolo,"scenografi, arredatori e costumisti",2024,5665,106.4,163.47,17398
+spettacolo,"scenografi, arredatori e costumisti",2025,5880,109.2,169.7,18534
+spettacolo,truccatori e parrucchieri,2010,1460,86.0,135.42,11646
+spettacolo,truccatori e parrucchieri,2011,1570,83.2,133.24,11086
+spettacolo,truccatori e parrucchieri,2012,1602,80.1,134.03,10736
+spettacolo,truccatori e parrucchieri,2013,1494,77.9,125.98,9814
+spettacolo,truccatori e parrucchieri,2019,2301,69,,10373
+spettacolo,truccatori e parrucchieri,2024,2606,63.2,179.13,11328
+spettacolo,truccatori e parrucchieri,2025,2635,66.3,184.73,12254
+spettacolo,lavoratori autonomi esercenti attività musicali,2010,1774,22.7,133.86,3039
+spettacolo,lavoratori autonomi esercenti attività musicali,2011,2051,20.8,90.63,1885
+spettacolo,lavoratori autonomi esercenti attività musicali,2012,1752,24.3,86.5,2102
+spettacolo,lavoratori autonomi esercenti attività musicali,2013,1496,22.9,103.6,2372
+spettacolo,lavoratori autonomi esercenti attività musicali,2019,1697,32,,5267
+spettacolo,lavoratori autonomi esercenti attività musicali,2024,1883,38.9,251.23,9769
+spettacolo,lavoratori autonomi esercenti attività musicali,2025,1874,41.5,205.78,8534
+spettacolo,operatori e maestranze (Raggruppamento B),2010,8624,135.4,54.83,7424
+spettacolo,operatori e maestranze (Raggruppamento B),2011,8576,134.5,54.09,7275
+spettacolo,operatori e maestranze (Raggruppamento B),2012,8115,132.0,54.62,7210
+spettacolo,operatori e maestranze (Raggruppamento B),2013,7179,132.3,54.6,7224
+spettacolo,operatori e maestranze (Raggruppamento B),2024,10235,100.2,59.46,5959
+spettacolo,operatori e maestranze (Raggruppamento B),2025,11212,95.4,60.6,5780
+spettacolo,impiegati,2010,33404,258.4,108.33,27992
+spettacolo,impiegati,2011,33340,257.2,107.16,27562
+spettacolo,impiegati,2012,32746,255.4,108.4,27685
+spettacolo,impiegati,2013,31176,253.4,110.81,28079
+spettacolo,impiegati,2019,36029,226,,27092
+spettacolo,impiegati,2024,39804,212.5,123.19,26178
+spettacolo,impiegati,2025,38249,209.7,121.41,25461
+spettacolo,"dipendenti imprese di spettacoli viaggianti, ippodromi, scuderie, cinodromi, case da gioco, sale giochi, sale scommesse, e addetti alla ricezione delle scommesse",2010,23815,191.7,90.2,17291
+spettacolo,"dipendenti imprese di spettacoli viaggianti, ippodromi, scuderie, cinodromi, case da gioco, sale giochi, sale scommesse, e addetti alla ricezione delle scommesse",2011,24622,191.8,89.5,17166
+spettacolo,"dipendenti imprese di spettacoli viaggianti, ippodromi, scuderie, cinodromi, case da gioco, sale giochi, sale scommesse, e addetti alla ricezione delle scommesse",2012,24208,198.1,87.65,17363
+spettacolo,"dipendenti imprese di spettacoli viaggianti, ippodromi, scuderie, cinodromi, case da gioco, sale giochi, sale scommesse, e addetti alla ricezione delle scommesse",2013,22840,191.1,85.25,16291
+spettacolo,lavoratori degli impianti e circoli sportivi,2010,27240,190.6,69.48,13243
+spettacolo,lavoratori degli impianti e circoli sportivi,2011,27587,190.8,64.33,12274
+spettacolo,lavoratori degli impianti e circoli sportivi,2012,28873,192.1,64.79,12446
+spettacolo,lavoratori degli impianti e circoli sportivi,2013,27054,198.5,64.78,12859
+spettacolo,lavoratori degli impianti e circoli sportivi,2019,36713,190,,12516
+spettacolo,lavoratori degli impianti e circoli sportivi,2024,43721,183.7,75.62,13889
+spettacolo,lavoratori degli impianti e circoli sportivi,2025,45410,185.2,77.57,14366
+spettacolo,dipendenti da imprese di noleggio films,2010,475,267.5,119.67,32012
+spettacolo,dipendenti da imprese di noleggio films,2011,427,241.9,114.05,27589
+spettacolo,dipendenti da imprese di noleggio films,2012,399,261.3,118.91,31071
+spettacolo,dipendenti da imprese di noleggio films,2013,378,258.5,121.85,31498
+spettacolo,dipendenti da imprese di noleggio films,2019,399,248,,30589
+spettacolo,dipendenti da imprese di noleggio films,2024,437,224.3,132.04,29618
+spettacolo,dipendenti da imprese di noleggio films,2025,458,220.2,132.6,29202
+sport,calciatori,2010,4836,222.3,1059.81,235596
+sport,calciatori,2011,4572,225.0,1130.57,254378
+sport,calciatori,2012,4298,227.4,1107.09,251752
+sport,calciatori,2013,4071,219.1,1117.99,244952
+sport,calciatori,2014,3928,222.1,1173.26,260581
+sport,allenatori di calcio,2010,1842,203.0,364.4,73973
+sport,allenatori di calcio,2011,1935,205.6,337.84,69460
+sport,allenatori di calcio,2012,2029,213.3,347.23,74064
+sport,allenatori di calcio,2013,2086,209.3,378.75,79272
+sport,allenatori di calcio,2014,2233,211.6,435.29,92107
+sport,ciclisti,2010,87,250.9,251.2,63026
+sport,ciclisti,2011,62,265.4,265.92,70575
+sport,ciclisti,2012,80,288.4,264.27,76215
+sport,ciclisti,2013,57,301.8,328.81,99235
+sport,ciclisti,2014,67,199.0,260.84,51907
+sport,cestisti,2010,532,161.5,390.14,63008
+sport,cestisti,2011,541,156.9,383.56,60181
+sport,cestisti,2012,534,153.4,343.37,52673
+sport,cestisti,2013,445,137.6,333.67,45913
+sport,cestisti,2014,288,131.8,515.07,67886

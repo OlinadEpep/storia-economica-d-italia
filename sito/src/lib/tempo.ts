@@ -1,29 +1,43 @@
-// Un bene in tutti gli anni: i punti del grafico, la scala e le etichette.
+// Un bene, o la paga di un lavoro, in tutti gli anni: i punti del grafico, la scala e le etichette.
 import { ANNI, PRIMO_ANNO, ULTIMO_ANNO, descrizione, type Cambio, type Etichetta, type Fonte } from './archivio.ts';
 import {
   CIBI,
+  CON_LE_ORE,
   METRI,
   cambiDi,
   eGrande,
   fontiDi,
   inEuroDiOggi,
   inMinuti,
+  inQuantita,
   inStipendi,
-  mestiere as mestiereDa,
   modelloAuto,
   oreDiLavoro,
   paga,
   prezzo,
   seriePrezzo,
   type Bene,
-  type Mestiere,
   type Numero,
   type TipoPaga,
 } from './calcoli.ts';
-import { euro, importo, minuti, numero, quantita, stipendi } from './formato.ts';
+import { euro, importo, minuti, numero, periodi, quantita, quantitaDiCibo, stipendi } from './formato.ts';
+import { mestiere as mestiereDa, type Mestiere } from './mestieri.ts';
+import { misuraPaga } from './schede.ts';
 
-/** In lavoro (stipendi o minuti) oppure in euro di oggi. */
+/** In lavoro (stipendi, minuti o quanto se ne compra con uno stipendio) oppure in euro di oggi. */
 export type Misura = 'lavoro' | 'euro';
+
+/** Che cosa contano i numeri di un grafico. */
+export type Conto = 'stipendi' | 'minuti' | 'quantita' | 'euro';
+export const contoDi = (b: Bene, m: Mestiere, misura: Misura): Conto =>
+  misura === 'euro' ? 'euro' : eGrande(b) ? 'stipendi' : CON_LE_ORE.includes(m) ? 'minuti' : 'quantita';
+
+const chiliOLitri = (b: Bene): string => (CIBI.find((c) => c.id === b)?.quanto === 'un litro' ? 'litri' : 'chili');
+/** Il nome della misura in lavoro, che cambia con il bene e con il lavoro scelto. */
+export function nomeMisura(b: Bene, m: Mestiere): string {
+  const conto = contoDi(b, m, 'lavoro');
+  return conto === 'quantita' ? `in ${chiliOLitri(b)}` : conto === 'stipendi' ? 'in stipendi' : 'in lavoro';
+}
 
 export interface Punto {
   anno: number;
@@ -39,6 +53,9 @@ export interface Punto {
 }
 
 export interface Andamento {
+  /** Gli anni del grafico, da sinistra a destra: tutti, oppure solo quelli in cui un lavoro ha una paga. */
+  anni: number[];
+  /** Un punto per ogni anno del grafico. */
   punti: Punto[];
   /** Il valore in cima al grafico. */
   cima: number;
@@ -68,17 +85,56 @@ const TONDI = [-2, -1, 0, 1, 2, 3, 4, 5].flatMap((e) => [1, 2, 5].map((n) => n *
 const MINUTI = [1, 2, 5, 10, 15, 20, 30];
 const ORE = [1, 2, 3, 5, 10, 20].map((o) => o * 60);
 
-/** «dal 1946 al 1955», «nel 1946». */
-const periodo = (anni: number[]): string => (anni.length === 1 ? `nel ${anni[0]}` : `dal ${anni[0]} al ${anni[anni.length - 1]}`);
+/** La scala, il massimo e il minimo: quello che ogni grafico ricava dai suoi punti. */
+function misura(punti: Punto[], conto: Conto) {
+  const presenti = punti.filter((p): p is Punto & { valore: number } => p.valore !== null);
+  const estremo = (meglio: (x: number, y: number) => boolean) => presenti.reduce<(typeof presenti)[number] | null>((r, p) => (r === null || meglio(p.valore, r.valore) ? p : r), null);
+  const massimo = estremo((x, y) => x > y);
+  const alto = massimo?.valore ?? 1;
+  // Sopra le due ore le tacche sono in ore intere.
+  const inOre = conto === 'minuti' && alto > 120;
+  const valori = passi(alto, inOre ? ORE : conto === 'minuti' ? MINUTI : TONDI);
+  const stimati = presenti.filter((p) => p.etichetta === 'stima').length;
+  return {
+    inOre,
+    dati: {
+      anni: punti.map((p) => p.anno),
+      punti,
+      // Sopra il valore più alto resta lo spazio per la sua etichetta.
+      cima: Math.max(alto * 1.14, valori[valori.length - 1]),
+      tacche: valori.map((v) => ({ valore: v, testo: conto === 'euro' ? numero(v, 2, !Number.isInteger(v)) : numero(inOre ? v / 60 : v, 1) })),
+      massimo,
+      minimo: estremo((x, y) => x < y),
+      primo: presenti[0] ?? null,
+      ultimo: presenti[presenti.length - 1] ?? null,
+      stime: stimati === 0 ? 'nessuna' : stimati === presenti.length ? 'tutte' : 'alcune',
+    } satisfies Partial<Andamento>,
+  };
+}
 
-export function andamento(b: Bene, m: Mestiere, tipo: TipoPaga, misura: Misura): Andamento {
-  const grande = eGrande(b);
-  const conto = (anno: number): Numero => {
-    if (misura === 'lavoro') return grande ? inStipendi(b, anno, m, tipo) : inMinuti(b, anno, m, tipo);
+/** Gli anni con la paga di un lavoro: «La paga dell’attore c’è dal 2010 al 2025, tranne dal 2020 al 2023.» */
+function quandoCeLaPaga(m: Mestiere, tipo: TipoPaga): string | undefined {
+  const con = ANNI.filter((a) => paga(m, tipo, a).valore !== null);
+  if (con.length === ANNI.length) return undefined;
+  const [primo, ultimo] = [con[0], con[con.length - 1]];
+  const { dell } = mestiereDa(m);
+  if (primo === ultimo) return `La paga ${dell} c’è solo nel ${primo}.`;
+  const buchi = ANNI.filter((a) => a > primo && a < ultimo && !con.includes(a));
+  return `La paga ${dell} c’è dal ${primo} al ${ultimo}${buchi.length ? `, tranne ${periodi(buchi)}` : ''}.`;
+}
+
+export function andamento(b: Bene, m: Mestiere, tipo: TipoPaga, scelta: Misura): Andamento {
+  const conto = contoDi(b, m, scelta);
+  const cibo = CIBI.find((c) => c.id === b);
+  const calcolo = (anno: number): Numero => {
+    if (conto === 'stipendi') return inStipendi(b as Parameters<typeof inStipendi>[0], anno, m, tipo);
+    if (conto === 'minuti') return inMinuti(cibo!.id, anno, m, tipo);
+    if (conto === 'quantita') return inQuantita(cibo!.id, anno, m, tipo);
     const p = prezzo(b, anno);
     return { ...p, valore: p.valore === null ? null : inEuroDiOggi(p.valore, anno) };
   };
-  const numeri = ANNI.map(conto);
+  const testi: Record<Conto, (v: number) => string> = { stipendi, minuti, quantita: (v) => quantitaDiCibo(v, cibo!.quanto), euro };
+  const numeri = ANNI.map(calcolo);
   const punti = numeri.map((n, i): Punto => {
     const anno = ANNI[i];
     const p = prezzo(b, anno).valore;
@@ -87,77 +143,91 @@ export function andamento(b: Bene, m: Mestiere, tipo: TipoPaga, misura: Misura):
       anno,
       valore: v,
       etichetta: n.etichetta,
-      testo: v === null ? 'non disponibile' : misura === 'euro' ? euro(v) : grande ? stipendi(v) : minuti(v),
-      corto: v === null ? 'n.d.' : misura === 'euro' ? euro(v) : grande ? quantita(v) : minuti(v),
+      testo: v === null ? 'non disponibile' : testi[conto](v),
+      corto: v === null ? 'n.d.' : conto === 'stipendi' ? quantita(v) : testi[conto](v),
       prezzo: p === null ? null : importo(p, anno, true),
       oggi: p === null || anno === ULTIMO_ANNO ? null : euro(inEuroDiOggi(p, anno)),
       modello: b === 'auto' ? modelloAuto(anno).modello : undefined,
     };
   });
-
-  const presenti = punti.filter((p): p is Punto & { valore: number } => p.valore !== null);
-  const estremo = (meglio: (x: number, y: number) => boolean) => presenti.reduce<(typeof presenti)[number] | null>((r, p) => (r === null || meglio(p.valore, r.valore) ? p : r), null);
-  const massimo = estremo((x, y) => x > y);
-  const minimo = estremo((x, y) => x < y);
-  const alto = massimo?.valore ?? 1;
-  // Sopra le due ore le tacche sono in ore intere.
-  const inOre = misura === 'lavoro' && !grande && alto > 120;
-  const valori = passi(alto, inOre ? ORE : misura === 'lavoro' && !grande ? MINUTI : TONDI);
-  const tacche = valori.map((v) => ({
-    valore: v,
-    testo: misura === 'euro' ? numero(v, 2, !Number.isInteger(v)) : numero(inOre ? v / 60 : v, 1),
-  }));
-
-  const stimati = presenti.filter((p) => p.etichetta === 'stima').length;
+  const { dati, inOre } = misura(punti, conto);
   const senzaPrezzo = ANNI.filter((a) => prezzo(b, a).valore === null);
-  const senzaPaga = misura === 'lavoro' ? ANNI.filter((a) => paga(m, tipo, a).valore === null) : [];
-  const senzaOre = misura === 'lavoro' && !grande ? ANNI.filter((a) => oreDiLavoro(m, a).valore === null) : [];
+  const senzaOre = conto === 'minuti' ? ANNI.filter((a) => oreDiLavoro(m, a).valore === null) : [];
   const mancanze = [
-    senzaPrezzo.length > 0 && `Il prezzo ${periodo(senzaPrezzo)} non è disponibile.`,
-    senzaOre.length > 1
-      ? `Per ${mestiereDa(m).un} mancano le ore di lavoro previste dal contratto ${periodo(senzaOre)}.`
-      : senzaPaga.length > 0 && `La paga ${mestiereDa(m).dell} ${periodo(senzaPaga)} non è disponibile.`,
+    senzaPrezzo.length > 0 && `Il prezzo ${periodi(senzaPrezzo)} non è disponibile.`,
+    senzaOre.length > 1 ? `Per ${mestiereDa(m).un} mancano le ore di lavoro previste dal contratto ${periodi(senzaOre)}.` : conto !== 'euro' && quandoCeLaPaga(m, tipo),
   ].filter((x): x is string => !!x);
-  const nome = grande ? '' : CIBI.find((c) => c.id === b)!.nome;
-  const divisore = `la paga ${grande ? 'di un mese' : 'di un’ora'} ${mestiereDa(m).dell}`;
+  const casa = b === 'casa' || b === 'monolocale';
+  const unita = cibo?.quanto === 'un litro' ? 'di un litro' : 'di un chilo';
+  const { dell } = mestiereDa(m);
   return {
-    punti,
-    // Sopra il valore più alto resta lo spazio per la sua etichetta.
-    cima: Math.max(alto * 1.14, valori[valori.length - 1]),
-    tacche,
-    unita: misura === 'euro' ? 'euro di oggi' : grande ? 'stipendi' : inOre ? 'ore di lavoro' : 'minuti di lavoro',
-    massimo,
-    minimo,
-    primo: presenti[0] ?? null,
-    ultimo: presenti[presenti.length - 1] ?? null,
-    stime: stimati === 0 ? 'nessuna' : stimati === presenti.length ? 'tutte' : 'alcune',
+    ...dati,
+    unita: { stipendi: 'stipendi', minuti: inOre ? 'ore di lavoro' : 'minuti di lavoro', quantita: chiliOLitri(b), euro: 'euro di oggi' }[conto],
     mancanze,
     spiegazioni: [
-      b === 'casa' || b === 'monolocale' ? 'Il prezzo medio in Italia delle abitazioni vendute, nuove e usate.' : descrizione(seriePrezzo(b)).misura,
-      misura === 'euro'
-        ? 'Il conto: prezzo di allora riportato a oggi con l’aumento medio dei prezzi al consumo.'
-        : b === 'casa' || b === 'monolocale'
-          ? `Il conto: prezzo al metro quadrato per ${METRI[b]}, diviso ${divisore}.`
-          : `Il conto: prezzo${nome ? ` ${b === 'olio' || b === 'latte' ? 'di un litro' : 'di un chilo'}` : ''} diviso ${divisore}.`,
+      casa ? 'Il prezzo medio in Italia delle abitazioni vendute, nuove e usate.' : descrizione(seriePrezzo(b)).misura,
+      {
+        euro: 'Il conto: prezzo di allora riportato a oggi con l’aumento medio dei prezzi al consumo.',
+        stipendi: casa ? `Il conto: prezzo al metro quadrato per ${METRI[b]}, diviso la paga di un mese ${dell}.` : `Il conto: prezzo diviso la paga di un mese ${dell}.`,
+        minuti: `Il conto: prezzo ${unita} diviso la paga di un’ora ${dell}.`,
+        quantita: `Il conto: la paga di un mese ${dell} divisa per il prezzo ${unita}.`,
+      }[conto],
     ],
     cambi: cambiDi(numeri, PRIMO_ANNO, ULTIMO_ANNO),
     fonti: fontiDi(numeri),
   };
 }
 
-const N = ANNI.length;
+/** Sotto questa durata il grafico comprende anche degli anni vuoti, se no pochi punti sembrerebbero una lunga storia. */
+const MINIMO_ANNI = 10;
+
+/** La paga di un lavoro, in euro di oggi, negli anni in cui c'è. */
+export function andamentoPaga(m: Mestiere, tipo: TipoPaga): Andamento {
+  const { primo, ultimo } = mestiereDa(m);
+  const da = Math.max(PRIMO_ANNO, Math.min(primo, ultimo - MINIMO_ANNI + 1));
+  const anni = ANNI.filter((a) => a >= da && a <= ultimo);
+  const numeri = anni.map((a) => paga(m, tipo, a));
+  const punti = numeri.map(({ valore, etichetta }, i): Punto => {
+    const anno = anni[i];
+    const oggi = valore === null ? null : inEuroDiOggi(valore, anno);
+    return {
+      anno,
+      valore: oggi,
+      etichetta,
+      testo: oggi === null ? 'non disponibile' : `${euro(oggi)} al mese`,
+      corto: oggi === null ? 'n.d.' : euro(oggi),
+      prezzo: valore === null ? null : importo(valore, anno),
+      oggi: null,
+    };
+  });
+  return {
+    ...misura(punti, 'euro').dati,
+    unita: 'euro di oggi al mese',
+    mancanze: [quandoCeLaPaga(m, tipo)].filter((x): x is string => !!x),
+    spiegazioni: [misuraPaga(m, tipo)],
+    cambi: cambiDi(numeri, PRIMO_ANNO, ULTIMO_ANNO),
+    fonti: fontiDi(numeri),
+  };
+}
+
 /** Le posizioni nel grafico, in percentuale della larghezza e dell'altezza. */
-export const posizioneX = (anno: number): number => ((anno - PRIMO_ANNO + 0.5) / N) * 100;
+export const posizioneX = (anno: number, anni: number[]): number => ((anno - anni[0] + 0.5) / anni.length) * 100;
 export const posizioneY = (valore: number, cima: number): number => 100 - (valore / cima) * 100;
+
+/** Gli anni scritti sotto al grafico: uno ogni dieci, o più fitti se il periodo è corto. */
+export function anniScritti(anni: number[]): number[] {
+  const passo = anni.length > 30 ? 10 : anni.length > 12 ? 5 : 2;
+  return anni.filter((a) => a % passo === 0);
+}
 
 /**
  * Il valore più alto negli anni coperti da una scritta centrata su un anno e larga `larga` (in percentuale del grafico):
  * messa sopra questo valore, la scritta non copre la linea.
  */
-export function altoIntorno({ punti }: Andamento, anno: number, larga: number): number {
+export function altoIntorno({ anni, punti }: Andamento, anno: number, larga: number): number {
   const meta = larga / 2;
-  const centro = Math.min(100 - meta, Math.max(meta, posizioneX(anno)));
-  return Math.max(...punti.filter((p) => p.valore !== null && Math.abs(posizioneX(p.anno) - centro) <= meta + 1.5).map((p) => p.valore!));
+  const centro = Math.min(100 - meta, Math.max(meta, posizioneX(anno, anni)));
+  return Math.max(...punti.filter((p) => p.valore !== null && Math.abs(posizioneX(p.anno, anni) - centro) <= meta + 1.5).map((p) => p.valore!));
 }
 
 export interface Tratto {

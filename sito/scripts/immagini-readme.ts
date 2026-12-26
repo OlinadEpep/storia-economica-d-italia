@@ -26,6 +26,13 @@ async function tonda(foto: Buffer, raggio: number) {
 }
 const salva = async (foto: Buffer, nome: string, raggio: number) =>
   (await tonda(foto, raggio)).png({ compressionLevel: 9, palette: true, quality: 95, effort: 10 }).toFile(`${USCITA}/${nome}.png`);
+/** Un filo grigio dall'altezza `da` in giù: dove la foto è bianca, sulla pagina bianca non si vedrebbe dove finisce. */
+async function conBordo(foto: Buffer, da: number, raggio: number) {
+  const { width, height } = await sharp(foto).metadata();
+  const filo = `<svg width="${width}" height="${height}"><clipPath id="g"><rect y="${da}" width="${width}" height="${height - da}"/></clipPath>
+    <rect clip-path="url(#g)" x="1" y="1" width="${width - 2}" height="${height - 2}" rx="${raggio - 1}" fill="none" stroke="#c9d1d9" stroke-width="2"/></svg>`;
+  return sharp(foto).composite([{ input: Buffer.from(filo) }]).png().toBuffer();
+}
 
 /* La testata: una barra per anno, alta quanti stipendi servivano per una casa, sul colore del suo decennio. */
 
@@ -136,28 +143,30 @@ async function animazione() {
 
 /* Un ritaglio per ogni uso del sito, dalla pagina com'è sul telefono: così le scritte restano grandi. */
 
-const RITAGLIO = { largo: 390, alto: 440, densita: 2 };
+const RITAGLIO = { largo: 390, densita: 2 };
 
-/** Dalla cima di `da` al fondo di `a`, centrato sul colore della pagina. */
-async function ritaglio(nome: string, percorso: string, da: string, a: string, prima?: (pagina: any) => Promise<void>) {
-  const { largo, alto, densita } = RITAGLIO;
+/** Dalla cima di `da` al fondo di `a`, centrato sul colore della pagina. Senza `a` prende tutta l'altezza, qualunque cosa ci sia. */
+async function ritaglio(nome: string, percorso: string, da: string, a: string | null, { alto = 440, prima }: { alto?: number; prima?: (pagina: any) => Promise<void> } = {}) {
+  const { largo, densita } = RITAGLIO;
   const pagina = await browser.newPage({ viewport: { width: largo, height: 844 }, deviceScaleFactor: densita, isMobile: true, hasTouch: true, ...COME_CHI_VISITA });
   await pagina.goto(SITO + percorso, { waitUntil: 'networkidle' });
   await prima?.(pagina);
   await pagina.waitForTimeout(300);
-  const sopra = Math.ceil((await pagina.locator(da).first().boundingBox()).y);
-  const ultimo = await pagina.locator(a).first().boundingBox();
-  const sotto = Math.floor(ultimo.y + ultimo.height);
+  const sopra = Math.ceil((await pagina.locator(da).first().boundingBox()).y) - (a ? 0 : 20);
+  const ultimo = a && (await pagina.locator(a).first().boundingBox());
+  const sotto = ultimo ? Math.floor(ultimo.y + ultimo.height) : sopra + alto;
   if (sotto - sopra > alto) throw new Error(`${nome}: il ritaglio è alto ${sotto - sopra}, ce ne stanno ${alto}`);
   const foto = await pagina.screenshot({ fullPage: true, animations: 'disabled', clip: { x: 0, y: sopra, width: largo, height: sotto - sopra } });
   const sfondo = await pagina.evaluate(() => getComputedStyle(document.querySelector('.campo')!).backgroundColor);
+  const campo = await pagina.locator('.campo').last().boundingBox();
+  const fineColore = Math.round((campo.y + campo.height - sopra) * densita);
   await pagina.close();
   const cima = Math.floor(((alto - (sotto - sopra)) / 2) * densita);
   const intera = await sharp(foto)
     .extend({ top: cima, bottom: (alto - (sotto - sopra)) * densita - cima, background: sfondo })
     .png()
     .toBuffer();
-  await salva(intera, nome, 28);
+  await salva(a ? intera : await conBordo(intera, fineColore, 28), nome, 28);
 }
 
 const parti: Record<string, () => Promise<unknown>> = {
@@ -167,11 +176,15 @@ const parti: Record<string, () => Promise<unknown>> = {
     Promise.all([
       ritaglio('un-anno', '/1965/', '.in-alto .contenuto', '.riga-grande'),
       ritaglio('due-anni', '/confronto/?da=1985&a=2015', 'h1', '.comandi'),
-      ritaglio('il-tuo-stipendio', '/il-tuo-stipendio/', 'h1', '.aiuto', async (pagina) => {
-        await pagina.getByLabel('Quanto prendi al mese').fill('1500');
-        await pagina.evaluate(() => (document.activeElement as HTMLElement).blur());
+      ritaglio('il-tuo-stipendio', '/il-tuo-stipendio/', 'h1', '.aiuto', {
+        prima: async (pagina) => {
+          await pagina.getByLabel('Quanto prendi al mese').fill('1500');
+          await pagina.evaluate(() => (document.activeElement as HTMLElement).blur());
+        },
       }),
       ritaglio('nel-tempo', '/nel-tempo/pane/', '.lettura-anno', '.grafico'),
+      ritaglio('cerca-lavoro', '/lavori/?cerca=infermiere', 'h1', null, { alto: 500 }),
+      ritaglio('un-lavoro', '/lavori/muratore/', 'h1', '.grafico', { alto: 500 }),
     ]),
 };
 const scelte = process.argv.slice(2);

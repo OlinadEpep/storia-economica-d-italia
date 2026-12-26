@@ -1,0 +1,295 @@
+citta,ramo,categoria,mestieri,anno,lire_al_giorno,annuario
+Genova,cave,specializzati,"Minatori, capi cava, armatori",1947,1038,1944-48
+Genova,cave,specializzati,"Minatori, capi cava, armatori",1948,1069,1944-48
+Genova,cave,specializzati,"Minatori, capi cava, armatori",1949,1065,1949-50
+Genova,cave,specializzati,"Minatori, capi cava, armatori",1950,1261,1949-50
+Genova,cave,specializzati,"Minatori, capi cava, armatori",1951,1297,1954
+Genova,cave,specializzati,"Minatori, capi cava, armatori",1952,1346,1954
+Genova,cave,specializzati,"Minatori, capi cava, armatori",1953,1374,1954
+Genova,meccanica,qualificati,"Fabbri, aggiustatori",1947,1021,1944-48
+Genova,meccanica,qualificati,"Fabbri, aggiustatori",1948,1046,1944-48
+Genova,meccanica,qualificati,"Fabbri, aggiustatori",1949,1042,1949-50
+Genova,meccanica,qualificati,"Fabbri, aggiustatori",1950,1066,1949-50
+Genova,meccanica,qualificati,"Fabbri, aggiustatori",1951,1168,1954
+Genova,meccanica,qualificati,"Fabbri, aggiustatori",1952,1213,1954
+Genova,meccanica,qualificati,"Fabbri, aggiustatori",1953,1237,1954
+Milano,meccanica,qualificati,"Fabbri, aggiustatori",1947,984,1944-48
+Milano,meccanica,qualificati,"Fabbri, aggiustatori",1948,1054,1944-48
+Milano,meccanica,qualificati,"Fabbri, aggiustatori",1949,1048,1949-50
+Milano,meccanica,qualificati,"Fabbri, aggiustatori",1950,1108,1949-50
+Milano,meccanica,qualificati,"Fabbri, aggiustatori",1951,1211,1954
+Milano,meccanica,qualificati,"Fabbri, aggiustatori",1952,1256,1954
+Milano,meccanica,qualificati,"Fabbri, aggiustatori",1953,1281,1954
+Milano,poligrafica,manovali,Mettifoglio,1947,941,1944-48
+Milano,poligrafica,manovali,Mettifoglio,1948,1057,1944-48
+Milano,poligrafica,manovali,Mettifoglio,1949,1051,1949-50
+Milano,poligrafica,manovali,Mettifoglio,1950,1041,1949-50
+Milano,poligrafica,manovali,Mettifoglio,1951,1145,1954
+Milano,poligrafica,manovali,Mettifoglio,1952,1200,1954
+Milano,poligrafica,manovali,Mettifoglio,1953,1253,1954
+Torino,cave,comuni,Arganisti,1947,951,1944-48
+Torino,cave,comuni,Arganisti,1948,1007,1944-48
+Torino,cave,comuni,Arganisti,1949,1008,1949-50
+Torino,cave,comuni,Arganisti,1950,1008,1949-50
+Torino,cave,comuni,Arganisti,1951,1085,1954
+Torino,cave,comuni,Arganisti,1952,1128,1954
+Torino,cave,comuni,Arganisti,1953,1151,1954
+Torino,cave,manovali,Addetti carico e scarico,1947,925,1944-48
+Torino,cave,manovali,Addetti carico e scarico,1948,982,1944-48
+Torino,cave,manovali,Addetti carico e scarico,1949,971,1949-50
+Torino,cave,manovali,Addetti carico e scarico,1950,971,1949-50
+Torino,cave,manovali,Addetti carico e scarico,1951,1023,1954
+Torino,cave,manovali,Addetti carico e scarico,1952,1063,1954
+Torino,cave,manovali,Addetti carico e scarico,1953,1084,1954
+Torino,cave,qualificati,"Cavatori, tagliatori, scalpellini",1947,971,1944-48
+Torino,cave,qualificati,"Cavatori, tagliatori, scalpellini",1948,1027,1944-48
+Torino,cave,qualificati,"Cavatori, tagliatori, scalpellini",1949,1040,1949-50
+Torino,cave,qualificati,"Cavatori, tagliatori, scalpellini",1950,1040,1949-50
+Torino,cave,qualificati,"Cavatori, tagliatori, scalpellini",1951,1143,1954
+Torino,cave,qualificati,"Cavatori, tagliatori, scalpellini",1952,1187,1954
+Torino,cave,qualificati,"Cavatori, tagliatori, scalpellini",1953,1212,1954
+Torino,chimica,manovali,Manovali,1947,946,1944-48
+Torino,chimica,manovali,Manovali,1948,990,1944-48
+Torino,chimica,manovali,Manovali,1949,979,1949-50
+Torino,chimica,manovali,Manovali,1950,979,1949-50
+Torino,chimica,manovali,Manovali,1951,1031,1954
+Torino,chimica,manovali,Manovali,1952,1071,1954
+Torino,chimica,manovali,Manovali,1953,1092,1954
+Torino,chimica,qualificati,Artieri di 2ª categoria,1947,992,1944-48
+Torino,chimica,qualificati,Artieri di 2ª categoria,1948,1037,1944-48
+Torino,chimica,qualificati,Artieri di 2ª categoria,1949,1050,1949-50
+Torino,chimica,qualificati,Artieri di 2ª categoria,1950,1050,1949-50
+Torino,chimica,qualificati,Artieri di 2ª categoria,1951,1152,1954
+Torino,chimica,qualificati,Artieri di 2ª categoria,1952,1196,1954
+Torino,chimica,qualificati,Artieri di 2ª categoria,1953,1221,1954
+Torino,cuoio e scarpe,comuni,Ribattitori,1947,965,1944-48
+Torino,cuoio e scarpe,comuni,Ribattitori,1948,1021,1944-48
+Torino,cuoio e scarpe,comuni,Ribattitori,1949,1022,1949-50
+Torino,cuoio e scarpe,comuni,Ribattitori,1950,1022,1949-50
+Torino,cuoio e scarpe,comuni,Ribattitori,1951,1099,1954
+Torino,cuoio e scarpe,comuni,Ribattitori,1952,1142,1954
+Torino,cuoio e scarpe,comuni,Ribattitori,1953,1165,1954
+Torino,cuoio e scarpe,qualificati,"Segnatori, tranciatori",1947,979,1944-48
+Torino,cuoio e scarpe,qualificati,"Segnatori, tranciatori",1948,1046,1944-48
+Torino,cuoio e scarpe,qualificati,"Segnatori, tranciatori",1949,1059,1949-50
+Torino,cuoio e scarpe,qualificati,"Segnatori, tranciatori",1950,1059,1949-50
+Torino,cuoio e scarpe,qualificati,"Segnatori, tranciatori",1951,1161,1954
+Torino,cuoio e scarpe,qualificati,"Segnatori, tranciatori",1952,1205,1954
+Torino,cuoio e scarpe,qualificati,"Segnatori, tranciatori",1953,1230,1954
+Torino,cuoio e scarpe,specializzati,"Capi operai, tagliatori",1947,1016,1944-48
+Torino,cuoio e scarpe,specializzati,"Capi operai, tagliatori",1948,1082,1944-48
+Torino,cuoio e scarpe,specializzati,"Capi operai, tagliatori",1949,1127,1949-50
+Torino,cuoio e scarpe,specializzati,"Capi operai, tagliatori",1950,1127,1949-50
+Torino,cuoio e scarpe,specializzati,"Capi operai, tagliatori",1951,1282,1954
+Torino,cuoio e scarpe,specializzati,"Capi operai, tagliatori",1952,1332,1954
+Torino,cuoio e scarpe,specializzati,"Capi operai, tagliatori",1953,1360,1954
+Torino,edilizia,manovali,Manovali,1947,940,1944-48
+Torino,edilizia,manovali,Manovali,1948,990,1944-48
+Torino,edilizia,manovali,Manovali,1949,978,1949-50
+Torino,edilizia,manovali,Manovali,1950,1034,1949-50
+Torino,edilizia,manovali,Manovali,1951,1080,1954
+Torino,edilizia,manovali,Manovali,1952,1122,1954
+Torino,edilizia,manovali,Manovali,1953,1187,1954
+Torino,edilizia,qualificati,"Carpentieri, cementisti",1947,986,1944-48
+Torino,edilizia,qualificati,"Carpentieri, cementisti",1948,1037,1944-48
+Torino,edilizia,qualificati,"Carpentieri, cementisti",1949,1050,1949-50
+Torino,edilizia,qualificati,"Carpentieri, cementisti",1950,1091,1949-50
+Torino,edilizia,qualificati,"Carpentieri, cementisti",1951,1224,1954
+Torino,edilizia,qualificati,"Carpentieri, cementisti",1952,1270,1954
+Torino,edilizia,qualificati,"Carpentieri, cementisti",1953,1334,1954
+Torino,edilizia,specializzati,"Muratori, carpentieri",1947,1025,1944-48
+Torino,edilizia,specializzati,"Muratori, carpentieri",1948,1075,1944-48
+Torino,edilizia,specializzati,"Muratori, carpentieri",1949,1120,1949-50
+Torino,edilizia,specializzati,"Muratori, carpentieri",1950,1132,1949-50
+Torino,edilizia,specializzati,"Muratori, carpentieri",1951,1336,1954
+Torino,edilizia,specializzati,"Muratori, carpentieri",1952,1388,1954
+Torino,edilizia,specializzati,"Muratori, carpentieri",1953,1471,1954
+Torino,elettricità,comuni,Guardiani,1947,1126,1944-48
+Torino,elettricità,comuni,Guardiani,1948,1231,1944-48
+Torino,elettricità,comuni,Guardiani,1949,1220,1949-50
+Torino,elettricità,comuni,Guardiani,1950,1294,1949-50
+Torino,elettricità,comuni,Guardiani,1951,1357,1954
+Torino,elettricità,comuni,Guardiani,1952,1400,1954
+Torino,elettricità,comuni,Guardiani,1953,1491,1954
+Torino,elettricità,manovali,Pulitori,1947,1082,1944-48
+Torino,elettricità,manovali,Pulitori,1948,1165,1944-48
+Torino,elettricità,manovali,Pulitori,1949,1155,1949-50
+Torino,elettricità,manovali,Pulitori,1950,1254,1949-50
+Torino,elettricità,manovali,Pulitori,1951,1297,1954
+Torino,elettricità,manovali,Pulitori,1952,1329,1954
+Torino,elettricità,manovali,Pulitori,1953,1413,1954
+Torino,elettricità,qualificati,Elettricisti,1947,1188,1944-48
+Torino,elettricità,qualificati,Elettricisti,1948,1337,1944-48
+Torino,elettricità,qualificati,Elettricisti,1949,1326,1949-50
+Torino,elettricità,qualificati,Elettricisti,1950,1418,1949-50
+Torino,elettricità,qualificati,Elettricisti,1951,1486,1954
+Torino,elettricità,qualificati,Elettricisti,1952,1533,1954
+Torino,elettricità,qualificati,Elettricisti,1953,1645,1954
+Torino,fornaci,comuni,Essiccatori,1947,950,1944-48
+Torino,fornaci,comuni,Essiccatori,1948,1001,1944-48
+Torino,fornaci,comuni,Essiccatori,1949,1002,1949-50
+Torino,fornaci,comuni,Essiccatori,1950,1024,1949-50
+Torino,fornaci,comuni,Essiccatori,1951,1101,1954
+Torino,fornaci,comuni,Essiccatori,1952,1143,1954
+Torino,fornaci,comuni,Essiccatori,1953,1166,1954
+Torino,fornaci,manovali,Facchini,1947,924,1944-48
+Torino,fornaci,manovali,Facchini,1948,975,1944-48
+Torino,fornaci,manovali,Facchini,1949,964,1949-50
+Torino,fornaci,manovali,Facchini,1950,986,1949-50
+Torino,fornaci,manovali,Facchini,1951,1038,1954
+Torino,fornaci,manovali,Facchini,1952,1078,1954
+Torino,fornaci,manovali,Facchini,1953,1099,1954
+Torino,fornaci,qualificati,"Sfornaciatori, fuochisti",1947,970,1944-48
+Torino,fornaci,qualificati,"Sfornaciatori, fuochisti",1948,1021,1944-48
+Torino,fornaci,qualificati,"Sfornaciatori, fuochisti",1949,1034,1949-50
+Torino,fornaci,qualificati,"Sfornaciatori, fuochisti",1950,1056,1949-50
+Torino,fornaci,qualificati,"Sfornaciatori, fuochisti",1951,1158,1954
+Torino,fornaci,qualificati,"Sfornaciatori, fuochisti",1952,1202,1954
+Torino,fornaci,qualificati,"Sfornaciatori, fuochisti",1953,1227,1954
+Torino,fornaci,specializzati,"Capi forni, mugnai, fornaciai",1947,1008,1944-48
+Torino,fornaci,specializzati,"Capi forni, mugnai, fornaciai",1948,1059,1944-48
+Torino,fornaci,specializzati,"Capi forni, mugnai, fornaciai",1949,1104,1949-50
+Torino,fornaci,specializzati,"Capi forni, mugnai, fornaciai",1950,1126,1949-50
+Torino,fornaci,specializzati,"Capi forni, mugnai, fornaciai",1951,1281,1954
+Torino,fornaci,specializzati,"Capi forni, mugnai, fornaciai",1952,1330,1954
+Torino,fornaci,specializzati,"Capi forni, mugnai, fornaciai",1953,1358,1954
+Torino,legno,comuni,"Segantini, ebanisti di 3ª categoria",1947,933,1944-48
+Torino,legno,comuni,"Segantini, ebanisti di 3ª categoria",1948,978,1944-48
+Torino,legno,comuni,"Segantini, ebanisti di 3ª categoria",1949,979,1949-50
+Torino,legno,comuni,"Segantini, ebanisti di 3ª categoria",1950,979,1949-50
+Torino,legno,comuni,"Segantini, ebanisti di 3ª categoria",1951,1069,1954
+Torino,legno,comuni,"Segantini, ebanisti di 3ª categoria",1952,1115,1954
+Torino,legno,comuni,"Segantini, ebanisti di 3ª categoria",1953,1139,1954
+Torino,legno,qualificati,"Lucidatori, ebanisti di 2ª categoria",1947,970,1944-48
+Torino,legno,qualificati,"Lucidatori, ebanisti di 2ª categoria",1948,1015,1944-48
+Torino,legno,qualificati,"Lucidatori, ebanisti di 2ª categoria",1949,1028,1949-50
+Torino,legno,qualificati,"Lucidatori, ebanisti di 2ª categoria",1950,1028,1949-50
+Torino,legno,qualificati,"Lucidatori, ebanisti di 2ª categoria",1951,1144,1954
+Torino,legno,qualificati,"Lucidatori, ebanisti di 2ª categoria",1952,1193,1954
+Torino,legno,qualificati,"Lucidatori, ebanisti di 2ª categoria",1953,1218,1954
+Torino,legno,specializzati,Ebanisti di 1ª categoria,1947,1015,1944-48
+Torino,legno,specializzati,Ebanisti di 1ª categoria,1948,1059,1944-48
+Torino,legno,specializzati,Ebanisti di 1ª categoria,1949,1104,1949-50
+Torino,legno,specializzati,Ebanisti di 1ª categoria,1950,1104,1949-50
+Torino,legno,specializzati,Ebanisti di 1ª categoria,1951,1275,1954
+Torino,legno,specializzati,Ebanisti di 1ª categoria,1952,1330,1954
+Torino,legno,specializzati,Ebanisti di 1ª categoria,1953,1358,1954
+Torino,meccanica,comuni,Aiutanti,1947,950,1944-48
+Torino,meccanica,comuni,Aiutanti,1948,1024,1944-48
+Torino,meccanica,comuni,Aiutanti,1949,1025,1949-50
+Torino,meccanica,comuni,Aiutanti,1950,1025,1949-50
+Torino,meccanica,comuni,Aiutanti,1951,1106,1954
+Torino,meccanica,comuni,Aiutanti,1952,1149,1954
+Torino,meccanica,comuni,Aiutanti,1953,1172,1954
+Torino,meccanica,manovali,Manovali,1947,924,1944-48
+Torino,meccanica,manovali,Manovali,1948,999,1944-48
+Torino,meccanica,manovali,Manovali,1949,988,1949-50
+Torino,meccanica,manovali,Manovali,1950,988,1949-50
+Torino,meccanica,manovali,Manovali,1951,1040,1954
+Torino,meccanica,manovali,Manovali,1952,1080,1954
+Torino,meccanica,manovali,Manovali,1953,1101,1954
+Torino,meccanica,qualificati,"Fabbri, aggiustatori",1947,970,1944-48
+Torino,meccanica,qualificati,"Fabbri, aggiustatori",1948,1051,1944-48
+Torino,meccanica,qualificati,"Fabbri, aggiustatori",1949,1064,1949-50
+Torino,meccanica,qualificati,"Fabbri, aggiustatori",1950,1064,1949-50
+Torino,meccanica,qualificati,"Fabbri, aggiustatori",1951,1166,1954
+Torino,meccanica,qualificati,"Fabbri, aggiustatori",1952,1210,1954
+Torino,meccanica,qualificati,"Fabbri, aggiustatori",1953,1235,1954
+Torino,meccanica,specializzati,"Attrezzisti, tornitori",1947,1009,1944-48
+Torino,meccanica,specializzati,"Attrezzisti, tornitori",1948,1092,1944-48
+Torino,meccanica,specializzati,"Attrezzisti, tornitori",1949,1137,1949-50
+Torino,meccanica,specializzati,"Attrezzisti, tornitori",1950,1138,1949-50
+Torino,meccanica,specializzati,"Attrezzisti, tornitori",1951,1293,1954
+Torino,meccanica,specializzati,"Attrezzisti, tornitori",1952,1342,1954
+Torino,meccanica,specializzati,"Attrezzisti, tornitori",1953,1370,1954
+Torino,metallurgia,comuni,"Imboccatori, sbavatori",1947,958,1944-48
+Torino,metallurgia,comuni,"Imboccatori, sbavatori",1948,1049,1944-48
+Torino,metallurgia,comuni,"Imboccatori, sbavatori",1949,1050,1949-50
+Torino,metallurgia,comuni,"Imboccatori, sbavatori",1950,1016,1949-50
+Torino,metallurgia,comuni,"Imboccatori, sbavatori",1951,1106,1954
+Torino,metallurgia,comuni,"Imboccatori, sbavatori",1952,1149,1954
+Torino,metallurgia,comuni,"Imboccatori, sbavatori",1953,1172,1954
+Torino,metallurgia,manovali,Manovali,1947,932,1944-48
+Torino,metallurgia,manovali,Manovali,1948,1019,1944-48
+Torino,metallurgia,manovali,Manovali,1949,1008,1949-50
+Torino,metallurgia,manovali,Manovali,1950,977,1949-50
+Torino,metallurgia,manovali,Manovali,1951,1040,1954
+Torino,metallurgia,manovali,Manovali,1952,1080,1954
+Torino,metallurgia,manovali,Manovali,1953,1101,1954
+Torino,metallurgia,qualificati,"Formatori, aggiustatori",1947,978,1944-48
+Torino,metallurgia,qualificati,"Formatori, aggiustatori",1948,1071,1944-48
+Torino,metallurgia,qualificati,"Formatori, aggiustatori",1949,1084,1949-50
+Torino,metallurgia,qualificati,"Formatori, aggiustatori",1950,1048,1949-50
+Torino,metallurgia,qualificati,"Formatori, aggiustatori",1951,1166,1954
+Torino,metallurgia,qualificati,"Formatori, aggiustatori",1952,1210,1954
+Torino,metallurgia,qualificati,"Formatori, aggiustatori",1953,1235,1954
+Torino,metallurgia,specializzati,"Capi turno, formatori",1947,1017,1944-48
+Torino,metallurgia,specializzati,"Capi turno, formatori",1948,1112,1944-48
+Torino,metallurgia,specializzati,"Capi turno, formatori",1949,1157,1949-50
+Torino,metallurgia,specializzati,"Capi turno, formatori",1950,1118,1949-50
+Torino,metallurgia,specializzati,"Capi turno, formatori",1951,1293,1954
+Torino,metallurgia,specializzati,"Capi turno, formatori",1952,1342,1954
+Torino,metallurgia,specializzati,"Capi turno, formatori",1953,1370,1954
+Torino,mulini e pastifici,comuni,"Insaccatori, gramolisti",1947,956,1944-48
+Torino,mulini e pastifici,comuni,"Insaccatori, gramolisti",1948,1001,1944-48
+Torino,mulini e pastifici,comuni,"Insaccatori, gramolisti",1949,1002,1949-50
+Torino,mulini e pastifici,comuni,"Insaccatori, gramolisti",1950,1002,1949-50
+Torino,mulini e pastifici,comuni,"Insaccatori, gramolisti",1951,1079,1954
+Torino,mulini e pastifici,comuni,"Insaccatori, gramolisti",1952,1122,1954
+Torino,mulini e pastifici,comuni,"Insaccatori, gramolisti",1953,1145,1954
+Torino,mulini e pastifici,qualificati,"Cilindristi, spanditori",1947,977,1944-48
+Torino,mulini e pastifici,qualificati,"Cilindristi, spanditori",1948,1021,1944-48
+Torino,mulini e pastifici,qualificati,"Cilindristi, spanditori",1949,1034,1949-50
+Torino,mulini e pastifici,qualificati,"Cilindristi, spanditori",1950,1034,1949-50
+Torino,mulini e pastifici,qualificati,"Cilindristi, spanditori",1951,1136,1954
+Torino,mulini e pastifici,qualificati,"Cilindristi, spanditori",1952,1181,1954
+Torino,mulini e pastifici,qualificati,"Cilindristi, spanditori",1953,1206,1954
+Torino,mulini e pastifici,specializzati,"Capi mugnai, capi squadra",1947,1016,1944-48
+Torino,mulini e pastifici,specializzati,"Capi mugnai, capi squadra",1948,1061,1944-48
+Torino,mulini e pastifici,specializzati,"Capi mugnai, capi squadra",1949,1106,1949-50
+Torino,mulini e pastifici,specializzati,"Capi mugnai, capi squadra",1950,1106,1949-50
+Torino,mulini e pastifici,specializzati,"Capi mugnai, capi squadra",1951,1261,1954
+Torino,mulini e pastifici,specializzati,"Capi mugnai, capi squadra",1952,1311,1954
+Torino,mulini e pastifici,specializzati,"Capi mugnai, capi squadra",1953,1339,1954
+Torino,poligrafica,qualificati,"Compositori di 2ª categoria, impressori",1947,1121,1944-48
+Torino,poligrafica,qualificati,"Compositori di 2ª categoria, impressori",1948,1169,1944-48
+Torino,poligrafica,qualificati,"Compositori di 2ª categoria, impressori",1949,1176,1949-50
+Torino,poligrafica,qualificati,"Compositori di 2ª categoria, impressori",1950,1183,1949-50
+Torino,poligrafica,qualificati,"Compositori di 2ª categoria, impressori",1951,1280,1954
+Torino,poligrafica,qualificati,"Compositori di 2ª categoria, impressori",1952,1361,1954
+Torino,poligrafica,qualificati,"Compositori di 2ª categoria, impressori",1953,1451,1954
+Torino,poligrafica,specializzati,Compositori di 1ª categoria,1947,1154,1944-48
+Torino,poligrafica,specializzati,Compositori di 1ª categoria,1948,1294,1944-48
+Torino,poligrafica,specializzati,Compositori di 1ª categoria,1949,1332,1949-50
+Torino,poligrafica,specializzati,Compositori di 1ª categoria,1950,1345,1949-50
+Torino,poligrafica,specializzati,Compositori di 1ª categoria,1951,1503,1954
+Torino,poligrafica,specializzati,Compositori di 1ª categoria,1952,1611,1954
+Torino,poligrafica,specializzati,Compositori di 1ª categoria,1953,1729,1954
+Torino,tessile,comuni,"Carica telai, cilindratori",1947,950,1944-48
+Torino,tessile,comuni,"Carica telai, cilindratori",1948,1000,1944-48
+Torino,tessile,comuni,"Carica telai, cilindratori",1949,1001,1949-50
+Torino,tessile,comuni,"Carica telai, cilindratori",1950,1001,1949-50
+Torino,tessile,comuni,"Carica telai, cilindratori",1951,1078,1954
+Torino,tessile,comuni,"Carica telai, cilindratori",1952,1121,1954
+Torino,tessile,comuni,"Carica telai, cilindratori",1953,1144,1954
+Torino,tessile,manovali,Manovali,1947,929,1944-48
+Torino,tessile,manovali,Manovali,1948,980,1944-48
+Torino,tessile,manovali,Manovali,1949,969,1949-50
+Torino,tessile,manovali,Manovali,1950,969,1949-50
+Torino,tessile,manovali,Manovali,1951,1021,1954
+Torino,tessile,manovali,Manovali,1952,1061,1954
+Torino,tessile,manovali,Manovali,1953,1082,1954
+Torino,tessile,qualificati,"Confezionatori, piegatori",1947,972,1944-48
+Torino,tessile,qualificati,"Confezionatori, piegatori",1948,1023,1944-48
+Torino,tessile,qualificati,"Confezionatori, piegatori",1949,1036,1949-50
+Torino,tessile,qualificati,"Confezionatori, piegatori",1950,1036,1949-50
+Torino,tessile,qualificati,"Confezionatori, piegatori",1951,1138,1954
+Torino,tessile,qualificati,"Confezionatori, piegatori",1952,1182,1954
+Torino,tessile,qualificati,"Confezionatori, piegatori",1953,1207,1954
+Torino,tessile,specializzati,"Coloristi, sceglitori",1947,1013,1944-48
+Torino,tessile,specializzati,"Coloristi, sceglitori",1948,1064,1944-48
+Torino,tessile,specializzati,"Coloristi, sceglitori",1949,1109,1949-50
+Torino,tessile,specializzati,"Coloristi, sceglitori",1950,1109,1949-50
+Torino,tessile,specializzati,"Coloristi, sceglitori",1951,1264,1954
+Torino,tessile,specializzati,"Coloristi, sceglitori",1952,1304,1954
+Torino,tessile,specializzati,"Coloristi, sceglitori",1953,1331,1954

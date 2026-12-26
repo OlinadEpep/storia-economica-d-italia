@@ -1,10 +1,11 @@
 // Il proprio stipendio negli altri anni. L'importo resta solo in questa pagina: non finisce nei link,
 // nelle immagini o nella memoria del browser.
 import { useEffect, useId, useMemo, useState } from 'react';
-import { ANNI, ULTIMO_ANNO } from '../lib/archivio.ts';
-import { MESTIERI, inEuroDiOggi, inLire, inStipendiDi, paga, riporta } from '../lib/calcoli.ts';
+import { ANNI, ULTIMO_ANNO, motivoMancanza, voce } from '../lib/archivio.ts';
+import { CON_LE_ORE, inEuroDiOggi, inLire, inStipendiDi, paga, riporta, seriePaga } from '../lib/calcoli.ts';
 import { colore, decennio } from '../lib/colori.ts';
 import { SP, euro, importo, leggiImporto, numero, quantita, stipendi } from '../lib/formato.ts';
+import { mestiere as mestiereDa } from '../lib/mestieri.ts';
 import { righeStipendio } from '../lib/schede.ts';
 import { percorso } from '../lib/sito.ts';
 import { scriviScelte, usaCollegamenti, usaScelte } from '../lib/stato.ts';
@@ -12,6 +13,7 @@ import { Interruttore } from './Comandi.tsx';
 import { Giu } from './Icone.tsx';
 import RigaDato from './RigaDato.tsx';
 import ScegliAnno, { OpzioniAnni } from './ScegliAnno.tsx';
+import ScegliLavoro from './ScegliLavoro.tsx';
 import Striscia from './Striscia.tsx';
 
 const VOCI = [
@@ -74,6 +76,12 @@ export default function MioStipendio() {
 
   const esempio = inLire(anno) ? 500_000 : 1500;
   const cerca = scriviScelte(scelte);
+  const scegli = (s: Partial<typeof scelte>) => {
+    cambiaScelte(s);
+    history.replaceState(null, '', percorso('/il-tuo-stipendio/') + scriviScelte({ ...scelte, ...s }));
+  };
+  /** Il lavoro scelto, se non è già tra i sei, sta in cima alla tabella. */
+  const lavori = [...new Set([...(scelte.mestiere ? [scelte.mestiere] : []), ...CON_LE_ORE])].map(mestiereDa);
 
   return (
     <div className={conti && conti.anni.length === 1 ? 'scheda scheda-sola' : 'scheda'}>
@@ -118,10 +126,7 @@ export default function MioStipendio() {
                   nome="Importo"
                   valore={scelte.tipo}
                   voci={VOCI}
-                  alCambio={(tipo) => {
-                    cambiaScelte({ tipo });
-                    history.replaceState(null, '', percorso('/il-tuo-stipendio/') + scriviScelte({ ...scelte, tipo }));
-                  }}
+                  alCambio={(tipo) => scegli({ tipo })}
                 />
               </div>
               <p className="aiuto" id={idAiuto}>
@@ -217,23 +222,31 @@ export default function MioStipendio() {
 
           <div className="contenuto altri">
             <section aria-labelledby="altre-paghe">
-              <h2 id="altre-paghe">Sei paghe del {anno}</h2>
+              <h2 id="altre-paghe">Altre paghe del {anno}</h2>
+              <p className="premessa">Scegli un lavoro per metterlo in cima alla tabella.</p>
+              <div className="comandi comandi-soli">
+                <ScegliLavoro valore={lavori[0].id} anni={[anno]} alCambio={(m) => scegli({ mestiere: m })} />
+              </div>
               <table className="tabella">
                 <thead>
                   <tr>
-                    <th scope="col">Mestiere</th>
+                    <th scope="col">Lavoro</th>
                     <th scope="col">{scelte.tipo === 'netta' ? 'Netti' : 'Lordi'} al mese</th>
                     <th scope="col">Il tuo rispetto a questa</th>
                   </tr>
                 </thead>
                 <tbody>
-                  {MESTIERI.map((m) => {
+                  {lavori.map((m) => {
                     const p = paga(m.id, scelte.tipo, anno);
+                    const lorda = paga(m.id, 'lorda', anno).valore;
                     return (
                       <tr key={m.id}>
-                        <th scope="row">{m.nome}</th>
+                        <th scope="row">
+                          <a href={percorso(`/lavori/${m.id}/`) + scriviScelte({ mestiere: null, tipo: scelte.tipo })}>{m.nome}</a>
+                        </th>
                         <td>
-                          {p.valore === null ? 'non disponibile' : importo(p.valore, anno)} {p.etichetta === 'stima' && <span className="stima">stima</span>}
+                          {p.valore !== null ? importo(p.valore, anno) : lorda !== null ? `solo il lordo: ${importo(lorda, anno)}` : motivoMancanza(voce(seriePaga(m.id, 'lorda'), anno))}{' '}
+                          {p.etichetta === 'stima' && <span className="stima">stima</span>}
                         </td>
                         <td>{p.valore === null ? '' : differenza(mio, p.valore)}</td>
                       </tr>

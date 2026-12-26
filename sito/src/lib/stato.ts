@@ -2,7 +2,8 @@
 // così un link apre esattamente quello che si vede. Niente cookie e niente memoria nel browser.
 import { useEffect, useLayoutEffect, useState } from 'react';
 import { annoValido } from './archivio.ts';
-import { eMestiere, eTipoPaga, type Mestiere, type TipoPaga } from './calcoli.ts';
+import { eTipoPaga, type TipoPaga } from './calcoli.ts';
+import { eMestiere, type Mestiere } from './mestieri.ts';
 
 export interface Scelte {
   /** Nullo finché non si sceglie: allora vale il mestiere di partenza. */

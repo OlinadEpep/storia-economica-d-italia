@@ -8,6 +8,7 @@ type Riga = Record<string, string>;
 
 const CARTELLA = resolve(process.cwd(), process.env.DATI ?? '../dati');
 const USCITA = resolve(process.cwd(), 'src/generati');
+const ULTIMO_ANNO_LIRE = 2001;
 const ETICHETTE: Record<string, string> = { dato: 'd', stima: 's', 'non disponibile': 'n' };
 
 const errori: string[] = [];
@@ -90,6 +91,89 @@ for (const c of leggi('cambi-di-definizione')) {
   (cambi[c.serie] ??= []).push([Number(c.anno), testo(c.che_cosa_cambia)]);
 }
 
+// I lavori della pagina «Lavori». I sei che hanno le loro serie qui hanno solo la scheda.
+/** [che cosa, quante volte, che cosa, quante volte…]: una paga ha spesso la stessa fonte per molti anni di seguito. */
+const inFila = (voci: number[]): number[] => {
+  const uscita: number[] = [];
+  for (const x of voci) {
+    if (uscita.length && uscita[uscita.length - 2] === x) uscita[uscita.length - 1]++;
+    else uscita.push(x, 1);
+  }
+  return uscita;
+};
+const perMestiere = (righe: Riga[]) => {
+  const m = new Map<string, Riga[]>();
+  for (const r of righe) m.set(r.mestiere, [...(m.get(r.mestiere) ?? []), r]);
+  return m;
+};
+const settori = leggi('mestieri-settori');
+const misure = leggi('mestieri-misure');
+const gruppi = elenco<string>();
+const paghe = perMestiere(leggi('mestieri-paghe'));
+const cambiPaghe = perMestiere(leggi('mestieri-cambi'));
+const mestieri: Record<string, unknown> = {};
+
+for (const m of leggi('mestieri')) {
+  const id = m.mestiere;
+  const settore = settori.findIndex((s) => s.settore === m.settore);
+  const misura = misure.findIndex((x) => x.misura === m.misura);
+  if (mestieri[id]) errori.push(`mestieri: «${id}» c'è due volte`);
+  if (settore < 0) errori.push(`mestieri ${id}: settore sconosciuto «${m.settore}»`);
+  if (misura < 0) errori.push(`mestieri ${id}: misura sconosciuta «${m.misura}»`);
+  if (!/^[a-z0-9-]+$/.test(id)) errori.push(`mestieri: il codice «${id}» non va bene in un indirizzo`);
+  const scheda = {
+    nome: testo(m.nome),
+    genere: m.genere,
+    settore,
+    misura,
+    altri: testo(m.altri_nomi),
+    gruppo: m.gruppo ? gruppi.posizione(testo(m.gruppo)) : undefined,
+    nota: testo(m.nota) || undefined,
+  };
+  const righe = new Map((paghe.get(id) ?? []).map((r) => [Number(r.anno), r]));
+  if (righe.size === 0) {
+    if (!serie[`paga-${id}-lorda`]) errori.push(`mestieri ${id}: non ha nessuna paga`);
+    mestieri[id] = scheda;
+    continue;
+  }
+  const [primo, ultimo] = [Number(m.primo_anno), Number(m.ultimo_anno)];
+  if (Math.min(...righe.keys()) !== primo || Math.max(...righe.keys()) !== ultimo) errori.push(`mestieri ${id}: gli anni non sono quelli delle sue paghe`);
+  const [l, n]: (number | null)[][] = [[], []];
+  let e = '';
+  const [fl, dl, fn, dn]: number[][] = [[], [], [], []];
+  const fontiDi = (dove: string, codici: string): number => {
+    const elencate = codici ? codici.split(';') : [];
+    for (const c of elencate) if (!posizioneFonte.has(c)) errori.push(`${dove}: la fonte «${c}» non è in fonti.csv`);
+    return gruppiFonti.posizione(elencate.map((c) => posizioneFonte.get(c) ?? -1));
+  };
+  for (let anno = primo; anno <= ultimo; anno++) {
+    const r = righe.get(anno);
+    const dove = `mestieri-paghe ${id} ${anno}`;
+    const [lorda, netta] = [r?.lorda, r?.netta].map((x) => (x ? Number(x) : null));
+    if (r && (lorda === null || !(lorda > 0) || (netta !== null && !(netta > 0)))) errori.push(`${dove}: «${r.lorda}» o «${r.netta}» non va bene come paga`);
+    if (r && !['dato', 'stima'].includes(r.etichetta_lorda)) errori.push(`${dove}: etichetta sconosciuta «${r.etichetta_lorda}»`);
+    if (r && r.unita !== (anno <= ULTIMO_ANNO_LIRE ? 'lire al mese' : 'euro al mese')) errori.push(`${dove}: unità sbagliata «${r.unita}»`);
+    if (r && !r.fonte) errori.push(`${dove}: manca la fonte`);
+    l.push(lorda);
+    n.push(netta);
+    e += r ? ETICHETTE[r.etichetta_lorda] : 'n';
+    fl.push(fontiDi(dove, r?.fonte ?? ''));
+    dl.push(note.posizione(testo(r?.nota ?? '')));
+    fn.push(fontiDi(dove, r?.fonte_netta ?? ''));
+    dn.push(note.posizione(testo(r?.nota_netta ?? '')));
+  }
+  const netto = n.some((x) => x !== null);
+  if (netto !== (m.paga_netta === 'sì')) errori.push(`mestieri ${id}: la colonna paga_netta non va d'accordo con le sue paghe`);
+  mestieri[id] = {
+    ...scheda,
+    da: primo,
+    lorda: { v: l, e, f: inFila(fl), n: inFila(dl) },
+    netta: netto ? { v: n, f: inFila(fn), n: inFila(dn) } : undefined,
+    cambi: (cambiPaghe.get(id) ?? []).map((c) => [Number(c.anno), note.posizione(testo(c.che_cosa_cambia)), c.solo_per_la_paga ? 1 : 0]),
+  };
+}
+for (const nome of [...paghe.keys(), ...cambiPaghe.keys()]) if (!mestieri[nome]) errori.push(`«${nome}» ha delle paghe ma non è in mestieri.csv`);
+
 const governi = leggi('governi').map((g) => ({
   governo: testo(g.governo),
   presidente: testo(g.presidente),
@@ -113,6 +197,12 @@ const archivio = {
   auto,
   cambi,
   governi,
+  lavori: {
+    settori: settori.map((s) => testo(s.nome)),
+    misure: misure.map((x) => ({ id: x.misura, breve: testo(x.in_breve), misura: testo(x.che_cosa_misura), senzaNetto: testo(x.perche_manca_il_netto) })),
+    gruppi: gruppi.voci,
+    elenco: mestieri,
+  },
 };
 
 mkdirSync(USCITA, { recursive: true });
@@ -121,4 +211,4 @@ writeFileSync(
   join(USCITA, 'nomi.ts'),
   `// Scritto da scripts/prepara-dati.ts: non modificare a mano.\nexport type NomeSerie =\n${elencoSerie.map((s) => `  | '${s.serie}'`).join('\n')};\n`,
 );
-console.log(`${elencoSerie.length} serie dal ${primoAnno} al ${ultimoAnno}, ${fonti.length} fonti`);
+console.log(`${elencoSerie.length} serie dal ${primoAnno} al ${ultimoAnno}, ${Object.keys(mestieri).length} lavori, ${fonti.length} fonti`);

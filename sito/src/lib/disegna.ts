@@ -1,11 +1,12 @@
 // Le immagini da scaricare e le anteprime dei link. Lo stesso disegno serve nel browser e quando si costruisce il sito.
-import { ANNI, PRIMO_ANNO, ULTIMO_ANNO } from './archivio.ts';
-import { inStipendi, mestiere as mestiereDa, paga, type Mestiere, type TipoPaga } from './calcoli.ts';
+import { ULTIMO_ANNO } from './archivio.ts';
+import { inStipendi, paga, type TipoPaga } from './calcoli.ts';
 import { colore } from './colori.ts';
 import { SP, diOggi, importo, quantita } from './formato.ts';
+import { mestiere as mestiereDa, type Mestiere } from './mestieri.ts';
 import { LARGHEZZA_MURO, altezzaMuro, mattoncini } from './muro.ts';
 import { righeGrandi, righePaese, type Cella } from './schede.ts';
-import { isolati, posizioneX, posizioneY, tratti, type Andamento, type Misura, type Punto } from './tempo.ts';
+import { anniScritti, isolati, posizioneX, posizioneY, tratti, type Andamento, type Punto } from './tempo.ts';
 
 export interface Tela {
   ctx: CanvasRenderingContext2D;
@@ -130,7 +131,7 @@ export function disegnaScheda(t: Tela, { anni, mestiere: m, tipo }: Scelta, firm
   ctx.fillRect(0, 0, LARGHEZZA, ALTEZZA_MASSIMA);
 
   scrivi(t, `Quanti stipendi ${tipo === 'netta' ? 'netti' : 'lordi'} servivano`, M, 100, { corpo: 40, peso: 500 });
-  scrivi(t, `a ${mestiereDa(m).un}`, M, 148, { corpo: 40, peso: 500 });
+  scrivi(t, mestiereDa(m).a, M, 148, { corpo: 40, peso: 500, entro: TUTTO });
 
   // Gli anni in grande fanno da titolo alle colonne.
   const corpoAnno = solo ? 224 : 172;
@@ -213,29 +214,25 @@ export function disegnaScheda(t: Tela, { anni, mestiere: m, tipo }: Scelta, firm
 
 interface SceltaAndamento {
   titolo: string;
+  /** Che cosa contano i numeri: «Quanti stipendi netti servivano a un muratore». */
+  sotto: string;
   dati: Andamento;
-  misura: Misura;
-  mestiere: Mestiere;
-  tipo: TipoPaga;
-  /** Vero per casa, monolocale e auto, che si contano in stipendi. */
-  grande: boolean;
+  /** Vero se nel conto entra una mensilità: allora si spiega che cos'è. */
+  mensilita: boolean;
 }
 
-/** L'immagine del grafico di un bene in tutti gli anni. Restituisce l'altezza a cui tagliarla. */
-export function disegnaAndamento(t: Tela, { titolo, dati, misura, mestiere: m, tipo, grande }: SceltaAndamento, firma: string): number {
+/** L'immagine di un grafico con tutti gli anni. Restituisce l'altezza a cui tagliarla. */
+export function disegnaAndamento(t: Tela, { titolo, sotto, dati, mensilita }: SceltaAndamento, firma: string): number {
   const { ctx } = t;
   const M = 64;
   const TUTTO = LARGHEZZA - 2 * M;
-  ctx.fillStyle = colore(ULTIMO_ANNO);
+  const { anni } = dati;
+  const [primoAnno, ultimoAnno] = [anni[0], anni[anni.length - 1]];
+  const fondo = colore(ultimoAnno);
+  ctx.fillStyle = fondo;
   ctx.fillRect(0, 0, LARGHEZZA, ALTEZZA_MASSIMA);
 
   scrivi(t, titolo, M - 3, 130, { corpo: 84, peso: 800, largo: true, entro: TUTTO });
-  const sotto =
-    misura === 'euro'
-      ? 'Il prezzo di ogni anno, riportato a oggi'
-      : grande
-        ? `Quanti stipendi ${tipo === 'netta' ? 'netti' : 'lordi'} servivano a ${mestiereDa(m).un}`
-        : `Quanto lavoro costava a ${mestiereDa(m).un}, con la paga ${tipo}`;
   let y = paragrafo(t, sotto, M, 192, TUTTO, { corpo: 38, peso: 500 }, 1.25);
 
   // Il grafico
@@ -244,7 +241,7 @@ export function disegnaAndamento(t: Tela, { titolo, dati, misura, mestiere: m, t
   const alto = 680;
   t.carattere(400, 24, false);
   const scala = Math.max(...dati.tacche.map((x) => ctx.measureText(x.testo).width)) + 18;
-  const X = (anno: number) => M + scala + (posizioneX(anno) / 100) * (TUTTO - scala);
+  const X = (anno: number) => M + scala + (posizioneX(anno, anni) / 100) * (TUTTO - scala);
   const Y = (v: number) => cimaY + (posizioneY(v, dati.cima) / 100) * alto;
   for (const tacca of dati.tacche) {
     filo(t, M + scala, Y(tacca.valore), TUTTO - scala);
@@ -269,7 +266,7 @@ export function disegnaAndamento(t: Tela, { titolo, dati, misura, mestiere: m, t
     ctx.fill();
   };
   isolati(dati).forEach((p) => pallino(p, 5));
-  for (const a of ANNI.filter((x) => x % 10 === 0)) scrivi(t, String(a), X(a), cimaY + alto + 38, { corpo: 24, allinea: 'center', tinta: VELATO });
+  for (const a of anniScritti(anni)) scrivi(t, String(a), X(a), cimaY + alto + 38, { corpo: 24, allinea: 'center', tinta: VELATO });
 
   const segna = (p: Punto, sottoLinea: boolean) => {
     pallino(p, 9);
@@ -279,7 +276,7 @@ export function disegnaAndamento(t: Tela, { titolo, dati, misura, mestiere: m, t
     const x = Math.min(LARGHEZZA - M - mezzo, Math.max(M + scala + mezzo, X(p.anno)));
     // Un alone del colore di fondo stacca la scritta dalla linea.
     ctx.textAlign = 'center';
-    ctx.strokeStyle = colore(ULTIMO_ANNO);
+    ctx.strokeStyle = fondo;
     ctx.lineWidth = 10;
     // La scritta sta sopra, o sotto, a tutta la linea negli anni che copre.
     const coperti = dati.punti.filter((q) => q.valore !== null && Math.abs(X(q.anno) - x) <= mezzo + 14).map((q) => Y(q.valore!));
@@ -291,8 +288,8 @@ export function disegnaAndamento(t: Tela, { titolo, dati, misura, mestiere: m, t
   if (massimo) segna(massimo, false);
   if (minimo && minimo !== massimo) segna(minimo, minimo.valore! > dati.cima * 0.1);
   // L'ultimo valore si scrive solo se ha spazio, dalla parte opposta a quella da cui arriva la linea.
-  if (ultimo && [massimo, minimo].every((p) => !p || Math.abs(p.anno - ultimo.anno) > 16)) {
-    const prima = dati.punti[ultimo.anno - PRIMO_ANNO - 5]?.valore ?? 0;
+  if (ultimo && [massimo, minimo].every((p) => !p || Math.abs(p.anno - ultimo.anno) > anni.length / 5)) {
+    const prima = dati.punti[ultimo.anno - primoAnno - 5]?.valore ?? 0;
     segna(ultimo, prima > ultimo.valore! && ultimo.valore! > dati.cima * 0.1);
   }
 
@@ -300,7 +297,7 @@ export function disegnaAndamento(t: Tela, { titolo, dati, misura, mestiere: m, t
   filo(t, M, y - 24, TUTTO);
   y += 14;
   const note = [
-    grande && misura === 'lavoro' ? 'Una mensilità è la paga di un anno divisa per 13.' : '',
+    mensilita ? 'Una mensilità è la paga di un anno divisa per 13.' : '',
     dati.stime === 'tutte' ? 'Tutti i numeri sono stime, cioè calcolati con un’ipotesi.' : dati.stime === 'alcune' ? 'Dove la linea è tratteggiata il numero è una stima, cioè calcolato con un’ipotesi.' : '',
     ...dati.mancanze,
   ].filter(Boolean);
@@ -308,7 +305,7 @@ export function disegnaAndamento(t: Tela, { titolo, dati, misura, mestiere: m, t
   y = paragrafo(t, `Fonti: ${enti(dati.fonti.map((f) => f.ente)).join(', ')}.`, M, y, TUTTO, { corpo: 21, tinta: VELATO }, 1.32, 4) + 2;
   const altezza = Math.max(ALTEZZA_MINIMA, Math.ceil(y) + 72);
   scrivi(t, firma, M, altezza - 48, { corpo: 28, peso: 800, largo: true });
-  scrivi(t, `${PRIMO_ANNO}-${ULTIMO_ANNO}`, LARGHEZZA - M, altezza - 48, { corpo: 26, allinea: 'right', tinta: VELATO });
+  scrivi(t, `${primoAnno}-${ultimoAnno}`, LARGHEZZA - M, altezza - 48, { corpo: 26, allinea: 'right', tinta: VELATO });
   return altezza;
 }
 

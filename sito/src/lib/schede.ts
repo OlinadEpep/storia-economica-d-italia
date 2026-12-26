@@ -1,30 +1,33 @@
 // Che cosa mostra la scheda di uno o due anni. Produce testi e numeri già pronti,
 // che la pagina e l'immagine da scaricare si limitano a disegnare.
-import { ULTIMO_ANNO, descrizione, fonteDi, governiDi, motivoMancanza, voce, type Cambio, type Fonte, type NomeSerie } from './archivio.ts';
+import { ULTIMO_ANNO, descrizione, fonteDi, governiDi, motivoMancanza, voce, type Cambio, type Fonte, type NomeSerie, type Serie } from './archivio.ts';
 import {
   CIBI,
+  CON_LE_ORE,
   METRI,
   calcola,
   cambiDi,
+  ciSonoLeOre,
   fontiDi,
   inEuroDiOggi,
   inLire,
   inMinuti,
+  inQuantita,
   inStipendi,
   inStipendiDi,
-  mestiere,
   modelloAuto,
   oreDiLavoro,
   paga,
   prezzo,
   quotaStranieri,
+  seriePaga,
   type Bene,
   type Grande,
-  type Mestiere,
   type Numero,
   type TipoPaga,
 } from './calcoli.ts';
-import { SP, al, dal, diOggi, euro, il, importo, minuti, numero, percento, quantita, tempoDiPaga, testoVoce, unisci, type Testo } from './formato.ts';
+import { SP, al, dal, diOggi, euro, il, importo, minuti, numero, percento, periodi, quantita, quantitaDiCibo, tempoDiPaga, testoVoce, unisci, type Testo } from './formato.ts';
+import { mestiere, type Mestiere } from './mestieri.ts';
 
 export interface Cella {
   anno: number;
@@ -68,7 +71,7 @@ export interface Gruppo {
 }
 
 /** Come si chiama una serie dentro una nota. */
-const nomeInNota = (s: NomeSerie): string => {
+const nomeInNota = (s: Serie): string => {
   if (s.startsWith('paga-')) return s.endsWith('-netta') ? 'Paga netta' : 'Paga lorda';
   if (s.startsWith('ore-')) return 'Ore di lavoro';
   if (s.startsWith('prezzo-') || s === 'casa-prezzo-al-metro' || s === 'auto-piu-venduta') return 'Prezzo';
@@ -128,9 +131,9 @@ const rigaSemplice = (serie: NomeSerie, anni: number[], altro: Partial<Pick<Riga
   );
 };
 
-const testoPrezzo = (n: number, anno: number): string => {
+const testoPrezzo = (n: number, anno: number, per = ''): string => {
   const oggi = diOggi(n, anno, ULTIMO_ANNO);
-  return importo(n, anno, true) + (oggi ? `, ${oggi}` : '');
+  return importo(n, anno, true) + per + (oggi ? `, ${oggi}` : '');
 };
 
 /** Oltre questo numero di mattoncini il muro non si leggerebbe più. */
@@ -197,30 +200,54 @@ export function righePaese(anni: number[]): Riga[] {
   ];
 }
 
-export function righePaga(anni: number[], m: Mestiere): Riga[] {
+/** Che cosa misura la paga di un lavoro. La tabella descrive il lordo; il netto è la stessa paga dopo le trattenute. */
+export const misuraPaga = (m: Mestiere, tipo: TipoPaga): string => {
+  const { misura } = descrizione(seriePaga(m, 'lorda'));
+  return tipo === 'lorda' ? misura : misura.replace('prima di contributi e imposte', 'dopo contributi e imposte, per chi non ha familiari a carico');
+};
+
+/** Quante giornate sono state pagate in media in un anno, per i lavori in cui la fonte lo dice. */
+export const giornatePagate = (m: Mestiere, anno: number): number | null => {
+  const g = /con (\d+) giornate pagate/.exec(voce(seriePaga(m, 'lorda'), anno).nota);
+  return g && Number(g[1]);
+};
+
+/** Che cosa va saputo prima di leggere la paga, quando non è quella di un contratto o quando c'è solo il lordo. */
+export function avvisoPaga(m: Mestiere, anni: number[]): string {
+  const { misura, netto } = mestiere(m);
+  const giornate = anni.map((a) => ({ a, g: giornatePagate(m, a) })).filter((x) => x.g !== null);
+  return [
+    ['autonomo', 'inps', 'sondaggio'].includes(misura.id) && `${misura.breve}.`,
+    giornate.length > 0 && `Giornate pagate in media: ${giornate.map(({ a, g }) => `${g} nel ${a}`).join(', ')}.`,
+    !netto && `C’è solo il lordo. ${misura.senzaNetto}`,
+  ]
+    .filter(Boolean)
+    .join(' ');
+}
+
+export function gruppoPaga(anni: number[], m: Mestiere): Gruppo {
+  const { dell, misura, nota, netto } = mestiere(m);
   const una = (tipo: TipoPaga, nome: string, precisazione: string): Riga =>
     riga(
       { id: `paga-${tipo}`, nome, precisazione },
       anni,
       anni.map((a) => paga(m, tipo, a)),
       (n) => ({ testo: testoVoce(n.voci[0], ULTIMO_ANNO) }),
-      [
-        tipo === 'lorda'
-          ? descrizione(`paga-${m}-lorda`).misura
-          : descrizione(`paga-${m}-lorda`).misura.replace('prima di contributi e imposte', 'dopo contributi e imposte, per chi non ha familiari a carico'),
-      ],
+      [misuraPaga(m, tipo)],
     );
-  return [
-    una('netta', 'Paga netta', 'al mese, quella che resta in tasca'),
-    una('lorda', 'Paga lorda', 'al mese, prima di contributi e imposte'),
-    riga(
-      { id: 'ore', nome: 'Ore di lavoro', precisazione: 'all’anno, secondo il contratto' },
-      anni,
-      anni.map((a) => oreDiLavoro(m, a)),
-      (n) => ({ testo: testoVoce(n.voci[0], ULTIMO_ANNO) }),
-      [descrizione(`ore-${m}`).misura],
-    ),
-  ];
+  const righe = [una('lorda', 'Paga lorda', 'al mese, prima di contributi e imposte')];
+  if (netto) righe.unshift(una('netta', 'Paga netta', 'al mese, quella che resta in tasca'));
+  if (CON_LE_ORE.includes(m))
+    righe.push(
+      riga(
+        { id: 'ore', nome: 'Ore di lavoro', precisazione: 'all’anno, secondo il contratto' },
+        anni,
+        anni.map((a) => oreDiLavoro(m, a)),
+        (n) => ({ testo: testoVoce(n.voci[0], ULTIMO_ANNO) }),
+        [descrizione(`ore-${m}` as NomeSerie).misura],
+      ),
+    );
+  return { id: 'paga', titolo: `La paga ${dell}`, premessa: `${[misura.breve, nota].filter(Boolean).join('. ')}.`, righe };
 }
 
 const rigaMoneta = (anni: number[]): Riga =>
@@ -236,24 +263,37 @@ const rigaMoneta = (anni: number[]): Riga =>
     ['Serve a riportare a oggi gli importi del passato: tiene conto di quanto sono aumentati i prezzi.'],
   );
 
-const righeCibo = (anni: number[], m: Mestiere, tipo: TipoPaga): Riga[] =>
-  CIBI.map((c) =>
+/** Pane, pasta e il resto: in minuti di lavoro se ci sono le ore del contratto, se no in quanto se ne compra con uno stipendio. */
+const righeCibo = (anni: number[], m: Mestiere, tipo: TipoPaga): Riga[] => {
+  const conLeOre = ciSonoLeOre(m, anni);
+  return CIBI.map((c) =>
     riga(
-      { id: c.id, nome: c.nome, precisazione: c.quanto, bene: c.id },
+      { id: c.id, nome: c.nome, precisazione: conLeOre ? c.quanto : undefined, bene: c.id },
       anni,
-      anni.map((a) => inMinuti(c.id, a, m, tipo)),
+      anni.map((a) => (conLeOre ? inMinuti : inQuantita)(c.id, a, m, tipo)),
       (n, anno) => {
         const p = prezzo(c.id, anno).valore;
         return {
-          testo: n.valore === null ? null : { valore: minuti(n.valore), sotto: 'di lavoro' },
-          prezzo: p === null ? undefined : testoPrezzo(p, anno),
-          // Se manca solo il lato del lavoro, lo dice la premessa del gruppo: qui basta il prezzo.
+          testo:
+            n.valore === null
+              ? null
+              : conLeOre
+                ? { valore: minuti(n.valore), sotto: 'di lavoro' }
+                : { valore: quantitaDiCibo(n.valore, c.quanto), sotto: 'con uno stipendio' },
+          prezzo: p === null ? undefined : testoPrezzo(p, anno, conLeOre ? '' : c.quanto === 'un chilo' ? ' al chilo' : ' al litro'),
+          // Se manca solo la paga, lo dice la premessa del gruppo: qui basta il prezzo.
           perche: p === null ? percheManca(n) : undefined,
         };
       },
-      [descrizione(c.serie).misura, `Il conto: prezzo diviso la paga di un’ora ${mestiere(m).dell}.`],
+      [
+        descrizione(c.serie).misura,
+        conLeOre
+          ? `Il conto: prezzo diviso la paga di un’ora ${mestiere(m).dell}.`
+          : `Il conto: la paga di un mese ${mestiere(m).dell} divisa per il prezzo ${c.quanto === 'un chilo' ? 'di un chilo' : 'di un litro'}.`,
+      ],
     ),
   );
+};
 
 const rigaStranieri = (anni: number[]): Riga => {
   const r = rigaSemplice('stranieri-residenti', anni);
@@ -290,12 +330,16 @@ const rigaGoverno = (anni: number[]): Riga => ({
   fonti: ['wikipedia-governi', 'governo-it'].map(fonteDi),
 });
 
-/** Prima del 2005 le ore di lavoro ci sono solo per due mestieri: senza, i minuti non si calcolano. */
+/** Perché il cibo non è in minuti di lavoro, oppure perché c'è solo il prezzo. */
 function premessaCibo(anni: number[], m: Mestiere): string | undefined {
-  const senza = anni.filter((a) => oreDiLavoro(m, a).valore === null);
-  if (!senza.length) return undefined;
-  const v = oreDiLavoro(m, senza[0]).voci[0];
-  return `Per ${mestiere(m).un} i minuti di lavoro non si calcolano: mancano le ore previste dal contratto. ${motivoMancanza(v)}. Resta il prezzo.`;
+  const { un, dell } = mestiere(m);
+  const senzaPaga = anni.filter((a) => paga(m, 'lorda', a).valore === null);
+  if (senzaPaga.length) return `La paga ${dell} ${periodi(senzaPaga)} non è disponibile: resta il prezzo.`;
+  if (ciSonoLeOre(m, anni)) return undefined;
+  const inizio = CON_LE_ORE.includes(m) ? anni.map((a) => oreDiLavoro(m, a)).find((n) => n.valore === null) : undefined;
+  return `Quanto se ne comprava con la paga di un mese. In minuti di lavoro il conto non si può fare: per ${un} mancano le ore previste dal contratto${
+    inizio ? `, che partono dal ${/\d{4}/.exec(motivoMancanza(inizio.voci[0]))?.[0]}` : ''
+  }.`;
 }
 
 export function altriDati(anni: number[], m: Mestiere, tipo: TipoPaga): Gruppo[] {

@@ -1,0 +1,534 @@
+# Elenco dei lavori. Ogni riga: codice | nome | genere | sinonimi (separati da virgola) | come si calcola | nota
+# Il codice va nell'indirizzo delle pagine: solo lettere minuscole e trattini. Il genere serve per l'articolo (un, una).
+# Come si calcola:
+#   sito                                           uno dei sei mestieri con una tabella propria (parte5.py)
+#   ctr CODICE INDICE op|im MENSILITA              paga scritta nel contratto per una professione: Istat 1998-2006, prima OWW, dopo l'indice del contratto
+#   ann INDICE operai|impiegati|totale CONTRATTO   paga annua media di un contratto: Istat 2005-2010, dopo l'indice (- se l'indice non c'è)
+#   pub INDICE                                     dipendenti pubblici: spesa divisa per persone, conto annuale 2001-2024
+#   mef CODICI                                     autonomi: reddito medio dichiarato, studi di settore e Isa 2005-2024
+#   sal PROVINCE[/PROVINCE]                        salariati fissi dell'agricoltura 1953-1964; dopo la barra le province usate dal 1960
+#   ope RAMO:CATEGORIA[:CITTA]                     paghe minime al giorno degli operai 1947-1953, Torino se la città non è scritta
+#   cas                                            casse dei professionisti (casse.csv)
+#   man                                            cifre lette a mano da leggi, contratti e articoli (a-mano.csv)
+#   son RUOLO                                      sondaggio di Stack Overflow: valore centrale delle risposte dall'Italia
+#   inp OSSERVATORIO:VOCE                          osservatori Inps: media di quanto ricevuto davvero in un anno
+#   spe GRUPPO, spo GRUPPO                         osservatorio Inps dello spettacolo e dello sport
+# Aggiunte facoltative:
+#   dal=, al=, no=        primo anno, ultimo anno, anni da saltare
+#   som=, lega=           paga media del Sommario Istat 1953-1985; anno a cui si lega la serie del contratto
+#   edi                   mestieri dell'edilizia: paga all'ora portata al mese, prima del 1995 in rapporto a un muratore
+#   pre=, ope=            prolunga al 1947 con le paghe minime al giorno, stesso formato di ope
+#   ctr=CODICE            prolunga indietro una paga media con quella del contratto
+#   ist=CODICE, ist_dal=  prolunga indietro una paga pubblica con l'andamento del contratto, da quell'anno
+#   da=                   usa le cifre di un altro lavoro finché manca la propria
+[agricoltura] Agricoltura, pesca e ambiente
+operaio-agricolo|Operaio agricolo|m|contadino, contadina, operaia agricola, lavoratore dei campi, farmer, farm worker|ctr 2 Z0010 op 14.87|
+bracciante|Bracciante agricolo|m|bracciante, raccoglitore, raccoglitrice, giornaliero di campagna, avventizio, stagionale dei campi|ctr 4 Z0010 op 14.87 som=bracciante lega=1995|
+fattore|Fattore di azienda agricola|m|fattoressa, capo azienda agricola, amministratore agricolo, farm manager|ctr 1 Z0010 im 14.42 dal=1995|
+boscaiolo|Boscaiolo|m|boscaiola, taglialegna, operaio forestale, spaccalegna|ctr 6 Z0010 op 14.87 al=1994|
+mondina|Mondina|f|mondariso, risaiola, lavoratrice delle risaie, raccoglitrice di riso|man|Conto fatto come se avesse lavorato tutto l'anno, 285 giornate. La monda del riso durava circa 40 giorni
+gestore-di-agriturismo|Gestore di agriturismo|m|agriturismo, titolare di agriturismo|mef G02S+G02U|
+giardiniere|Giardiniere o titolare di impresa di pulizie|m|giardiniera, impresa di pulizie, manutentore del verde, gardener|mef G70U|Le due attività sono nello stesso gruppo del Ministero
+agronomo|Agronomo|m|agronoma, dottore agronomo|mef K25U|
+perito-agrario|Perito agrario o agrotecnico|m|agrotecnica, perita agraria, consulente agrario|mef K24U|
+veterinario|Veterinario|m|veterinaria, medico degli animali, vet|mef K22U|
+mungitore|Mungitore|m|bergamino, mungitrice, stalla, vacche da latte|sal Alessandria+Bergamo+Cremona+Piacenza|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+boaro|Boaro|m|bovaro, bovaio, buoi, custode dei buoi|sal Torino+Vercelli+Padova+Rovigo+Bologna+Ferrara+Modena|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+bifolco|Bifolco|m|cavallante, aratore, aratro, buoi, cavalli|sal Novara+Milano+Pavia|Arava i campi con i buoi o con i cavalli. Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+vaccaro|Vaccaro|m|vaccara, mandria, campagna romana|sal Roma|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+massaro|Massaro|m|masseria, capo dei bovari, capo dei pastori|sal Salerno+Bari|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+mandriano|Mandriano|m|mandria, bestiame|sal Brescia|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+stalliere|Stalliere|m|foraggiatore, stalla, cavalli, fieno|sal Bolzano|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+margaro|Margaro|m|malgaro, alpeggio, malga, formaggio di montagna|sal Torino/Cuneo|Portava le mucche in montagna d'estate. Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+garzone-di-fattoria|Garzone di fattoria|m|famiglio, fatutto, ragazzo di fattoria|sal Pisa+Roma+Viterbo/Frosinone+Macerata+Teramo|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+pastore|Pastore|m|pecoraio, pastora, pecore, gregge, transumanza|sal Foggia/Sassari|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+buttero|Buttero|m|Maremma, mandriano a cavallo, cowboy|sal Grosseto|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+mulattiere|Mulattiere|m|muli, carrettiere, mulo, aratore|sal Foggia|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+campiere|Campiere|m|guardia dei campi, feudo, sovrastante|sal Messina|Sorvegliava i campi di una grande proprietà in Sicilia. Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+curatolo|Curatolo|m|capo dei pastori, masseria, Sicilia|sal Trapani|In Sicilia guidava il lavoro di una masseria. Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+annaloro|Annaloro|m|contadino assunto per un anno, Sicilia|sal Palermo|Nome siciliano di chi era assunto nei campi per un anno intero. Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+capo-stalla|Capo stalla|m|stalla, responsabile della stalla|sal Livorno|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+salariato-fisso|Salariato fisso agricolo|m|contadino con salario annuale, bracciante fisso|sal Taranto+Cagliari|Paga in denaro più il valore di casa, latte, grano e legna dati dal padrone
+[miniere-energia] Miniere, energia e chimica
+minatore|Minatore|m|minatrice, operaio di miniera, cavatore di carbone, zolfataro, miner|ctr 12 Z0140 op 13.02 som=minatore pre=cave:specializzati:Genova|
+manovale-di-miniera|Manovale di miniera|m|aiuto minatore, vagonista|ctr 13 Z0140 op 13.02|
+ingegnere-minerario|Ingegnere minerario|m|ingegnera mineraria|ctr 11 Z0140 im 13.02|
+cavatore|Cavatore di pietra|m|operaio di cava, cava di marmo, marmista di cava|ctr 19 Z0700 im 13.0 pre=cave:qualificati|
+ingegnere-petrolifero|Ingegnere petrolifero|m|ingegnera petrolifera, petroleum engineer|ctr 14 Z0520 im 14.0|
+tecnico-petrolifero|Tecnico del petrolio e del gas|m|tecnica del petrolio|ctr 15 Z0520 im 14.0|
+perforatore-di-pozzi|Perforatore di pozzi petroliferi|m|trivellatore, addetto alle trivelle, piattaforma petrolifera|ctr 17 Z0520 op 14.0|
+operatore-di-raffineria|Operatore di raffineria|m|raffineria, operaio di raffineria|ctr 60 Z0520 op 14.0|
+ingegnere-elettrotecnico|Ingegnere elettrotecnico|m|ingegnera elettrotecnica, ingegnere elettrico|ctr 76 Z0940 im 14.17|
+operaio-delle-linee-elettriche|Operaio delle linee elettriche|m|elettricista di linea, guardafili, operaio Enel|ctr 78 Z0940 op 14.14 pre=elettricita:qualificati|
+operatore-di-centrale-elettrica|Operatore di centrale elettrica|m|centrale elettrica, turbinista|ctr 79 Z0940 op 14.14|
+manovale-dell-energia-elettrica|Manovale dell'energia elettrica|m|operaio comune dell'energia elettrica|ctr 80 Z0940 op 14.14 pre=elettricita:manovali|
+operaio-del-gas-e-dell-acqua|Operaio del gas e dell'acqua|m|letturista, acquedotto, fontaniere, lettura contatori|ann Z0960 operai gas|Media di tutti gli operai del contratto del gas
+ingegnere-chimico|Ingegnere chimico|m|ingegnera chimica|ctr 52 Z0540 im 13.0|
+perito-chimico|Perito chimico|m|tecnico chimico, perita chimica, tecnico di laboratorio chimico|ctr 53 Z0540 im 13.0 dal=1981|
+capo-reparto-chimico|Capo reparto chimico|m|capoturno, caporeparto|ctr 54 Z0540 im 13.0|
+operaio-chimico|Operaio chimico|m|operaia chimica, addetto alle miscele, farmaceutica|ctr 57 Z0540 op 13.0 pre=chimica:qualificati|
+addetto-al-confezionamento-chimico|Addetto al confezionamento di prodotti chimici|m|confezionatrice, imballatore|ctr 58 Z0540 im 13.0|
+manovale-chimico|Manovale dell'industria chimica|m|operaio comune chimico|ctr 59 Z0540 op 13.0 pre=chimica:manovali|
+operaio-della-gomma|Operaio della gomma e della plastica|m|operaia della gomma, gommista di fabbrica, stampatore plastica, pneumatici|ann Z0580 operai gomma e materie plastiche|Media di tutti gli operai del contratto
+operaio-del-vetro|Operaio del vetro|m|vetraio di fabbrica, soffiatore di vetro, vetreria|ann Z0620 operai vetro|Media di tutti gli operai del contratto
+operaio-della-ceramica|Operaio della ceramica|m|ceramista di fabbrica, piastrelle|ann Z0640 operai ceramica|Media di tutti gli operai del contratto
+operaio-del-cemento|Operaio del cemento|m|cementificio|ann Z0680 operai cemento, calce e gesso|Media di tutti gli operai del contratto
+fornaciaio|Fornaciaio|m|operaio delle fornaci, mattoni, laterizi|ann Z0660 operai laterizi e manufatti in cemento ope=fornaci:specializzati|Media di tutti gli operai del contratto dei laterizi
+operaio-siderurgico|Operaio siderurgico|m|acciaieria, Ilva, siderurgia, metallurgico, ferriera|ann Z0740 operai siderurgica|Media di tutti gli operai del contratto siderurgico
+arganista|Arganista di cava|m|argano, verricello, cava|ope cave:comuni|
+scalpellino|Scalpellino di cava|m|tagliapietre, pietra, cava|ope cave:qualificati|
+guardiano-di-centrale-elettrica|Guardiano di centrale elettrica|m|diga, custode, centrale|ope elettricita:comuni|
+[industria] Fabbriche e officine
+operaio-metalmeccanico|Operaio metalmeccanico|m|operaia metalmeccanica, metalmeccanico, operaio di fabbrica, operaio specializzato, tuta blu, factory worker|sito|
+attrezzista-di-macchine-utensili|Attrezzista di macchine utensili|m|tornitore, tornitrice, fresatore, fresatrice, operatore CNC, macchine utensili|ctr 66 Z0720 op 13.0 pre=meccanica:specializzati|
+montatore-meccanico|Montatore meccanico|m|aggiustatore meccanico, montatrice, operaio Fiat, meccanico di fabbrica|ctr 69 Z0720 op 13.0 pre=meccanica:qualificati|
+manovale-metalmeccanico|Manovale metalmeccanico|m|operaio comune metalmeccanico, operaio generico di fabbrica|ctr 70 Z0720 op 13.0 pre=meccanica:manovali|
+saldatore|Saldatore|m|saldatrice, saldocarpentiere, welder|ctr 67 Z0720 op 13.0|
+operaio-di-altoforno|Operaio d'altoforno|m|altoforno, siderurgico, acciaieria, metallurgico, siderurgia, Ilva|ctr 62 Z0720 op 13.0|
+laminatore|Laminatore di acciaio|m|laminatoio, siderurgico, acciaieria|ctr 63 Z0720 op 13.0|
+fonditore|Fonditore|m|fonditrice, operaio di fonderia|ctr 64 Z0720 op 13.0|Nelle tavole Istat la stessa voce è chiamata anche «addetto ai laminatoi a caldo»
+manovale-di-fonderia|Manovale di fonderia|m|operaio comune di fonderia|ctr 65 Z0720 op 13.0 pre=metallurgia:manovali|
+formatore-di-fonderia|Formatore di fonderia|m|animista, stampi per fusione|ctr 68 Z0720 op 13.0 pre=metallurgia:qualificati|
+modellista-in-legno|Modellista in legno per fonderia|m|modellista di fonderia, stampi in legno|ctr 300 Z0720 op 13.0 al=1983|
+montatore-elettronico|Montatore elettronico|m|montatrice elettronica, elettronica|ctr 73 Z0720 op 13.0|
+assemblatore-elettronico|Assemblatore elettronico|m|assemblatrice, catena di montaggio, elettrodomestici|ctr 74 Z0720 op 13.0|
+tecnico-elettronico|Tecnico elettronico|m|tecnica elettronica, perito elettronico|ctr 72 Z0720 im 13.0|
+disegnatore-elettronico|Disegnatore elettronico|m|disegnatrice, disegno tecnico, progettista elettronico|ctr 71 Z0720 im 13.0|
+carpentiere-navale|Carpentiere navale|m|cantiere navale, operaio dei cantieri navali, Fincantieri|ctr 75 Z0720 op 13.0|
+infermiere-di-fabbrica|Infermiere di fabbrica|m|infermiera di fabbrica, infermeria aziendale|ctr 61 Z0720 im 13.0|
+fabbro|Fabbro|m|fabbra, carpentiere metallico, lavorazione del ferro, officina metallica, blacksmith|mef D20U|
+riparatore-di-macchine-industriali|Riparatore di macchine industriali|m|manutentore industriale, installatore di macchinari|mef D32U|
+rottamaio|Rottamaio|m|ferrovecchio, straccivendolo, riciclo, recupero metalli, robivecchi|mef D30U|
+costruttore-di-barche|Costruttore di barche|m|maestro d'ascia, cantiere nautico, nautica|mef D37U|
+operaio-dell-auto|Operaio dell'industria dell'auto|m|operaio Fiat, catena di montaggio, Mirafiori, Stellantis, automobili|ann Z0880 operai auto-avio|Media di tutti gli operai del contratto auto e aerei
+riparatore-di-macchine-per-ufficio|Riparatore di macchine per ufficio|m|macchine da scrivere, fotocopiatrici, calcolatrici, Olivetti|mef D41U|
+riparatore-di-trattori|Riparatore di trattori e macchine agricole|m|meccanico agricolo, trattori|mef G46U|
+fuochista-di-fornace|Fuochista di fornace|m|sfornaciatore, mattoni, calce, forno|ope fornaci:qualificati|
+essiccatore|Essiccatore di fornace|m|mattoni, calce, essiccazione|ope fornaci:comuni|
+sbavatore-di-fonderia|Sbavatore di fonderia|m|imboccatore, ghisa, getti|ope metallurgia:comuni|
+[moda] Tessuti, abiti e pelle
+filatore|Filatore|m|filatrice, filandaia, operaia della filanda, filatura|ctr 25 Z0300 op 12.91|
+tessitore|Tessitore|m|tessitrice, operaia al telaio, tessitura|ctr 27 Z0300 op 12.91|
+tecnico-dei-telai|Tecnico dei telai|m|meccanico tessile, assistente di tessitura|ctr 26 Z0300 op 12.91|
+operaio-tessile|Operaio tessile comune|m|operaia tessile, cotonificio, lanificio|ctr 28 Z0300 op 12.91 pre=tessile:manovali|
+tagliatore-di-abiti|Tagliatore di abiti|m|tagliatrice, taglio tessuti, sartoria industriale|ctr 29 Z0300 op 13.0|
+cucitrice-a-macchina|Cucitrice a macchina|f|cucitore a macchina, sarta di fabbrica, sarto di fabbrica, macchinista di confezioni, sewing|ctr 30 Z0300 op 13.0|
+sarto|Sarto su misura|m|sarta, sartoria, tailor, abiti su misura|mef D16U|
+ricamatrice|Ricamatrice|f|ricamatore, ricami|mef D06U|
+pellicciaio|Pellicciaio|m|pellicciaia, pellicce, abiti in pelle|mef D24U|
+conciatore|Conciatore di pelli|m|conciatrice, conceria|ctr 31 Z0360 op 13.0|
+pellettiere|Pellettiere|m|pellettiera, borse, pelletteria, valigeria|ctr 32 Z0340 op 13.0|
+artigiano-della-pelle|Artigiano di borse e articoli in pelle|m|borsettiere, pellettiere artigiano, sellaio, marocchineria|mef D27U|
+tagliatore-di-scarpe|Tagliatore di scarpe|m|tagliatrice di tomaie, calzaturificio|ctr 33 Z0380 op 13.0 pre=cuoio:specializzati|
+montatore-di-scarpe|Montatore di scarpe|m|montatrice di scarpe, calzaturificio|ctr 34 Z0380 op 13.0|
+orlatrice|Orlatrice di scarpe|f|orlatore, cucitrice di scarpe, cucitore di scarpe, calzaturificio|ctr 35 Z0380 op 13.0|
+artigiano-delle-scarpe|Artigiano produttore di scarpe|m|calzaturificio artigiano, fabbricante di scarpe|mef D08U|
+calzolaio|Calzolaio|m|calzolaia, ciabattino, riparatore di scarpe, risuolatura, shoemaker|mef G38U|
+orafo|Orafo|m|orafa, gioielliere artigiano, argentiere, bigiotteria|mef D33U|
+artigiano-dell-abbigliamento|Artigiano produttore di abiti|m|confezionista, maglierista, magliaia, maglificio, confezioni|mef D07A+D07B+D07U|
+produttore-di-occhiali|Produttore di occhiali|m|occhialaio, occhialeria, montature|mef D21U|
+tranciatore-di-pelli|Tranciatore di pelli|m|segnatore, cuoio, calzaturificio|ope cuoio:qualificati|
+ribattitore-di-scarpe|Ribattitore di scarpe|m|calzaturificio, scarpe, suole|ope cuoio:comuni|
+colorista-tessile|Colorista tessile|m|tintore, tintoria, colori delle stoffe|ope tessile:specializzati|
+piegatore-di-tessuti|Piegatore di tessuti|m|confezionatore, stoffe, piegatrice|ope tessile:qualificati|
+caricatelai|Caricatelai|m|telaio, tessitura, cilindratore|ope tessile:comuni|
+[legno-stampa] Legno, carta e stampa
+ebanista|Ebanista|m|falegname di fabbrica, mobiliere, operaio dei mobili|ctr 40 Z0420 op 13.0 pre=legno:specializzati|
+falegname|Falegname in proprio|m|falegname artigiano, mobili su misura, falegnameria, carpenter|mef D09A+D09U|
+operaio-di-segheria|Operaio di segheria|m|segantino, segheria|ctr 36 Z0420 im 13.0 pre=legno:comuni|
+addetto-al-taglio-del-compensato|Addetto al taglio del compensato|m|sfogliatura del legno, pannelli|ctr 37 Z0420 im 13.0|
+addetto-alla-pressa-del-compensato|Addetto alla pressa del compensato|m|pannelli di legno, pressa|ctr 38 Z0420 op 13.0|
+tappezziere|Tappezziere|m|tappezziera, divani, poltrone, imbottiti|ctr 39 Z0420 im 13.0|
+lucidatore-di-mobili|Lucidatore di mobili|m|lucidatrice, verniciatore di mobili|ctr 41 Z0420 op 13.0 pre=legno:qualificati|
+corniciaio|Corniciaio|m|corniciaia, cornici|mef D23U|
+operaio-della-pasta-di-legno|Operaio della pasta di legno|m|cartiera, cellulosa|ctr 42 Z0460 op 13.18|
+operaio-di-cartiera|Operaio di cartiera|m|cartaio, cartiera, macchina della carta|ctr 43 Z0460 op 13.18|
+compositore-a-mano|Compositore a mano|m|tipografo, caratteri mobili, tipografa, compositrice|ctr 47 Z0500 op 13.16 al=2006 pre=poligrafica:specializzati|I caratteri mobili sono spariti dalle tipografie. La voce è rimasta nelle tavole fino al 2006
+linotipista|Linotipista|m|linotype, tipografo, compositore a macchina, tipografa|ctr 48 Z0500 op 13.16 al=2006|Le macchine linotype sono sparite dalle tipografie. La voce è rimasta nelle tavole fino al 2006
+stampatore|Stampatore|m|stampatrice, tipografo, tipografa, macchina da stampa, rotativista|ctr 49 Z0500 op 13.16 pre=poligrafica:qualificati|
+rilegatore|Rilegatore|m|rilegatrice, legatore di libri, legatoria|ctr 50 Z0500 op 13.16|
+manovale-di-tipografia|Manovale di tipografia|m|operaio comune di tipografia|ctr 51 Z0500 op 13.16|
+tipografo-in-proprio|Titolare di tipografia|m|tipografo, tipografa, editore, stampatore, serigrafia|mef D35U|
+titolare-di-copisteria|Titolare di copisteria|m|fotocopie, copisteria, centro stampa|mef G89U|
+operaio-cartotecnico|Operaio cartotecnico|m|scatolificio, imballaggi di cartone, scatole|ann Z0480 operai cartotecnica|Media di tutti gli operai del contratto
+poligrafico-di-quotidiano|Poligrafico di quotidiano|m|tipografo di giornale, rotativa, stampa dei giornali|ann Z1940 operai editoria giornali|Media di tutti gli operai del contratto dei quotidiani
+mettifoglio|Mettifoglio|m|metteva i fogli, tipografia, macchina da stampa a mano|ope poligrafica:manovali:Milano|Infilava a mano i fogli di carta nella macchina da stampa
+[edilizia] Edilizia e impianti
+muratore|Muratore|m|muratrice, capomastro, mastro, bricklayer, operaio edile|ctr 85 Z1180 op 13.12 edi som=muratore lega=1995 pre=edilizia:specializzati|
+manovale-edile|Manovale edile|m|manovale, operaio comune edile, aiuto muratore, bracciante edile|ctr 90 Z1180 op 13.12 edi pre=edilizia:manovali|
+carpentiere-in-legno|Carpentiere in legno|m|carpentiere edile, casseri|ctr 88 Z1180 op 13.12 edi pre=edilizia:specializzati|
+carpentiere-in-ferro|Carpentiere in ferro|m|montatore di strutture in acciaio, ferraiolo|ctr 83 Z1180 op 13.12 edi|
+cementista|Cementista|m|cemento armato, getti di cemento|ctr 86 Z1180 op 13.12 edi pre=edilizia:qualificati|
+rifinitore-di-cemento|Rifinitore di pavimenti in cemento|m|pavimentista|ctr 87 Z1180 op 13.12 edi|
+intonacatore|Intonacatore|m|stuccatore, gessista, cartongessista|ctr 89 Z1180 op 13.12 edi|
+imbianchino|Imbianchino|m|imbianchina, pittore edile, verniciatore, decoratore, tinteggiatore|ctr 84 Z1180 op 13.12 edi|
+elettricista|Elettricista|m|elettricista edile, impianti elettrici, electrician|ctr 81 Z1180 op 13.12 edi|
+idraulico|Idraulico|m|idraulica, impianti idraulici, tubista, plumber|ctr 82 Z1180 op 13.12 edi|
+installatore-di-impianti|Elettricista o idraulico in proprio|m|installatore, termoidraulico, antennista, impiantista, artigiano, caldaie|mef G75U|
+artigiano-delle-finiture-edili|Imbianchino o piastrellista in proprio|m|piastrellista, parquettista, pittore, decoratore, artigiano edile|mef G50U|
+impresario-edile|Impresario edile|m|costruttore, impresa edile, imprenditore edile, muratore in proprio|mef G69U|
+serramentista|Serramentista|m|infissi, porte e finestre, tende da sole, vetrinista|mef D19U|
+marmista|Marmista|m|marmo, scalpellino, tagliapietre|mef D04B+D04U|
+vetraio|Vetraio|m|vetraia, vetri, vetrate, soffiatore di vetro|mef D28U|
+ceramista|Ceramista|m|terracotta, vasaio, vasi, ceramiche artistiche|mef D18U|
+restauratore|Restauratore di opere d'arte|m|restauratrice, restauro|mef G51U|
+architetto|Architetto|m|architetta, architect, studio di architettura|cas|
+ingegnere|Ingegnere libero professionista|m|ingegnera, engineer, studio di ingegneria|cas|
+geometra|Geometra|m|geometra libero professionista, catasto, surveyor|mef K03U|
+geologo|Geologo|m|geologa|mef K29U|
+perito-industriale|Perito industriale|m|perita industriale, perito tecnico|mef K17U|
+disegnatore-tecnico|Disegnatore tecnico|m|disegnatrice, CAD, cadista|mef K08U|
+[negozi] Negozi e commercio
+commesso|Commesso|m|commessa, commesso, venditrice, negozio, addetto alle vendite, shop assistant|sito|
+addetto-alla-contabilita-di-magazzino|Addetto alla contabilità di magazzino|m|magazziniere, magazziniera, scaffalista, addetto al magazzino|ctr 92 Z1260 im 14.01|
+cassiere|Cassiere|m|cassiera, cassa, supermercato|ctr 95 Z1260 im 14.01|
+venditore-all-ingrosso|Venditore all'ingrosso|m|venditrice, addetto alle vendite, commerciale|ctr 93 Z1260 im 14.01|
+rappresentante-di-commercio|Rappresentante di commercio|m|agente di commercio, commesso viaggiatore, agente di vendita, piazzista, salesman|mef G61A+G61B+G61C+G61D+G61E+G61F+G61G+G61H+G61U|
+venditore-porta-a-porta|Venditore porta a porta|m|venditrice porta a porta, vendita a domicilio, piazzista|inp collab:Venditore porta a porta|
+ambulante|Venditore ambulante|m|ambulante, mercato, bancarella, venditrice ambulante|mef M03A+M03B+M03C+M03D+M03U|
+negoziante-di-alimentari|Negoziante di alimentari|m|salumiere, droghiere, pizzicagnolo, bottegaio, alimentarista, minimarket|mef M01U|
+macellaio|Macellaio con negozio|m|macellaia, macelleria, beccaio, butcher|mef M02U|
+fruttivendolo|Fruttivendolo|m|fruttivendola, ortolano, verduraio, frutta e verdura|mef M27A|
+pescivendolo|Pescivendolo|m|pescivendola, pescheria|mef M27B|
+fioraio|Fioraio|m|fioraia, fiorista, florist|mef M40A|
+libraio|Libraio|m|libraia, libreria|mef M12U|
+edicolante|Edicolante|m|giornalaio, giornalaia, edicola|mef M13U|
+tabaccaio|Tabaccaio|m|tabaccaia, tabaccheria, tabacchino|mef M85U|
+farmacista|Farmacista titolare di farmacia|m|farmacista, farmacia, pharmacist|mef M04U|
+erborista|Erborista|m|erboristeria|mef M35U|
+ottico|Ottico|m|ottica, occhiali, optometrista|mef M15B|
+orologiaio|Orologiaio o gioielliere|m|orologiaia, gioielliera, gioielleria, orologi|mef M15A|
+cartolaio|Cartolaio|m|cartolaia, cartoleria|mef M20U|
+merciaio|Merciaio|m|merciaia, merceria, filati, bottoni|mef M07U+M28U|
+negoziante-di-abbigliamento|Negoziante di abbigliamento|m|boutique, negozio di vestiti, negozio di scarpe|mef M05U|
+negoziante-di-giocattoli|Negoziante di giocattoli e articoli sportivi|m|giocattolaio, negozio sportivo|mef M08U|
+negoziante-di-elettrodomestici|Negoziante di elettrodomestici e casalinghi|m|casalinghi, elettronica|mef M06A|
+negoziante-di-mobili|Negoziante di mobili|m|mobiliere, arredamento, mobilificio|mef M29U|
+ferramenta|Negoziante di ferramenta|m|ferramenta, utensili|mef M11U|
+profumiere|Profumiere|m|profumeria, profumiera, cosmetici|mef M16U|
+antiquario|Antiquario o gallerista|m|antiquaria, antichità, galleria d'arte, mercante d'arte|mef M32U|
+rigattiere|Rigattiere|m|mobili usati, usato, mercatino dell'usato|mef M45U|
+negoziante-di-animali|Negoziante di animali|m|negozio di animali, pet shop|mef M48U|
+concessionario-di-auto|Concessionario di auto|m|venditore di auto, autosalone, concessionaria|mef M09A+M09B+M09U|
+ricambista|Ricambista d'auto|m|ricambi auto|mef M10U|
+benzinaio|Benzinaio|m|benzinaia, distributore, gestore di pompa di benzina, stazione di servizio|mef M80U|
+grossista-alimentare|Grossista alimentare|m|commercio all'ingrosso, mercato generale|mef M21A+M21B+M21C+M21D+M21E+M21U|
+venditore-online|Venditore online o a domicilio|m|e-commerce, negozio online, vendita su internet, dropshipping|mef M90S+M90U|
+negoziante-di-computer|Negoziante di computer e macchine per ufficio|m|negozio di informatica, computer|mef M44U|
+negoziante-di-strumenti-musicali|Negoziante di strumenti musicali|m|negozio di musica, pianoforti, chitarre|mef M06B|
+venditore-di-legna-e-bombole|Venditore di legna, carbone e bombole|m|carbonaio, bombolaio, gas in bombole, pellet|mef M39U|
+commerciante-di-bestiame|Commerciante di bestiame|m|mercante di bestiame, animali vivi, fiera del bestiame|mef M18B|
+gestore-di-distributori-automatici|Gestore di distributori automatici|m|macchinette, distributori di bevande, vending|mef M86U|
+[cibo-turismo] Cibo, bar e turismo
+panettiere|Panettiere|m|panettiera, fornaio, fornaia, panificatore, baker|ctr 24 Z0200 op 14.0|
+titolare-di-panificio|Titolare di panificio|m|panettiere in proprio, fornaio, forno, panificio|mef D12U|
+pasticciere|Pasticciere in proprio|m|pasticciera, pasticceria, pastry chef|mef D01U|
+pastaio|Pastaio in proprio|m|pastaia, pasta fresca, sfoglina|mef D02U|
+casaro|Casaro|m|casara, formaggiaio, caseificio, mozzarella|ctr 22 Z0200 op 14.0|
+titolare-di-caseificio|Titolare di caseificio|m|lattaio, formaggio, latteria|mef D15U|
+mugnaio|Mugnaio|m|mugnaia, mulino|ctr 23 Z0200 op 14.0 pre=mulini:qualificati|
+macellaio-di-stabilimento|Macellaio di stabilimento|m|macellatore, mattatoio, lavorazione carni|ctr 20 Z0200 op 14.0|
+confezionatore-alimentare|Addetto al confezionamento di alimenti|m|confezionatrice, operaia alimentare, conserviera, conserve|ctr 21 Z0200 op 14.0|
+frantoiano|Frantoiano|m|frantoio, olio d'oliva, oleificio|mef D11U|
+torrefattore|Torrefattore|m|caffè, torrefazione|mef D45U|
+produttore-di-bevande|Produttore di bevande|m|birraio, distillatore, cantina, birrificio, vino, liquori|mef D49U|
+cuoco|Cuoco|m|cuoca, chef, aiuto cuoco, pizzaiolo, cook|ctr 98 Z1840 im 14.0|
+cameriere|Cameriere|m|cameriera, cameriere di sala, waiter|ctr 99 Z1840 im 14.0|
+cameriera-ai-piani|Cameriera ai piani|f|cameriere ai piani, pulizie in albergo, governante|ctr 100 Z1840 im 14.0|
+portiere-d-albergo|Portiere d'albergo|m|receptionist, addetto al ricevimento, concierge, portiera, reception|ctr 97 Z1840 im 14.0|
+barista|Barista titolare di bar|m|bar, gelataio, gelataia, gelateria, caffetteria|mef G37U|
+ristoratore|Ristoratore|m|ristoratrice, oste, trattoria, pizzaiolo, pizzeria, ristorante|mef G36U|
+albergatore|Albergatore|m|albergatrice, hotel, bed and breakfast, affittacamere, locandiere|mef G44U|
+gestore-di-stabilimento-balneare|Gestore di stabilimento balneare|m|bagnino, balneare, spiaggia, ombrelloni, lido|mef G60U|
+agente-di-viaggio|Agente di viaggio|m|agenzia di viaggi, tour operator|mef G78U|
+guida-turistica|Guida turistica|f|accompagnatore turistico, guida alpina, guida ambientale, cicerone|mef K26U|
+produttore-di-salumi|Produttore di salumi e carni|m|norcino, salumificio, salumiere, insaccati|mef D05U|
+titolare-di-catering|Titolare di mensa o catering|m|catering, mensa, ristorazione collettiva|mef G76U|
+gestore-di-campeggio|Gestore di campeggio|m|camping, villaggio turistico, bungalow|mef G58U|
+operaio-del-tabacco|Operaio del tabacco|m|tabacchina, sigaraia, manifattura tabacchi, sigarette|ann - operai tabacco privato|Media di tutti gli operai del contratto
+operaio-di-oleificio|Operaio di oleificio|m|olio, margarina, frantoio industriale|ann Z0240 operai olearia e margariniera|Media di tutti gli operai del contratto
+capo-mugnaio|Capo mugnaio|m|mulino, capo squadra di mulino|ope mulini:specializzati|
+cilindrista|Cilindrista di mulino|m|mulino a cilindri, macinazione, spanditore|ope mulini:qualificati|
+gramolista|Gramolista|m|gramola, impastatore di pasta, pastificio|ope mulini:comuni|Lavorava l'impasto della pasta con la gramola
+[trasporti] Trasporti, poste e magazzini
+conducente-tram|Conducente di tram|m|tranviere, autista di tram, autista di autobus, autoferrotranviere, bus driver|sito|
+camionista|Camionista|m|autista di camion, autotrasportatore, trasporto a lunga distanza, truck driver, TIR|ctr 113 Z1480 op 13.89|
+autista-di-furgone|Autista di furgone|m|fattorino, consegne, autista di camioncino|ctr 112 Z1480 op 13.89|
+corriere|Corriere espresso|m|corriera, fattorino, consegna pacchi, spedizioni, Amazon, driver|ann Z1680 operai agenzie recapiti espressi|Media di tutti gli operai del contratto dei recapiti espressi
+autotrasportatore|Autotrasportatore in proprio|m|padroncino, camionista in proprio, trasloco, traslocatore|mef G68U|
+autista-di-autobus|Autista di autobus|m|conducente di autobus, autobus, pullman, corriera, bus driver|ctr 111 Z1440 im 14.0|
+bigliettaio|Bigliettaio dell'autobus|m|bigliettaia, controllore, tram|ctr 109 Z1440 im 14.0 al=1994|
+meccanico-di-autobus|Meccanico di autobus|m|officina autobus|ctr 110 Z1440 op 13.98|
+capo-servizio-autobus|Capo servizio degli autobus|m|capo movimento, capolinea, responsabile autolinee|ctr 108 Z1440 im 14.0|
+tassista|Tassista|m|taxi, noleggio con conducente, NCC, autista privato|mef G72A+G72U|
+macchinista|Macchinista di treno|m|macchinista, ferroviere, ferroviera, treni, train driver|ctr 105 Z1360 im 13.87|
+fuochista|Fuochista|m|fuochista di locomotiva a vapore, locomotiva, ferroviere, aiuto macchinista|ctr 106 Z1360 op 13.94 al=2006|La locomotiva a vapore è sparita, ma la voce è rimasta nelle tavole fino al 2006: era la paga di un ausiliario viaggiante
+capotreno|Capotreno|m|ferroviere, controllore, ferroviera|ctr 103 Z1360 im 13.87|
+responsabile-di-stazione|Responsabile di stazione|m|capostazione, capo gestione, capo stazione, ferroviere, ferroviera|ctr 102 Z1360 im 13.87|Nelle tavole Istat è il capo gestione, un quadro delle ferrovie
+bigliettaio-delle-ferrovie|Bigliettaio delle ferrovie|m|biglietteria, ferroviere, stazione|ctr 101 Z1360 im 13.87|
+scambista|Scambista ferroviario|m|deviatore, ferroviere, segnalatore|ctr 107 Z1360 op 13.94|
+manovale-ferroviario|Facchino delle ferrovie|m|manovale ferroviario, portabagagli, ferroviere, scarico merci|ctr 104 Z1360 op 13.94|
+operaio-dei-binari|Operaio dei binari|m|armamento ferroviario, cantoniere ferroviario, manutenzione binari|ctr 301 Z1360 op 13.94 al=1983|
+pilota-di-aereo|Pilota di aereo|m|pilota, comandante, aviatore, aviatrice, pilot|ctr 118 Z1520 im 13.18|La paga è quella di un comandante
+assistente-di-volo|Assistente di volo|m|hostess, steward, hostess di volo, cabin crew|ctr 121 Z1520 im 13.18|
+hostess-di-terra|Hostess di terra|f|check-in, aeroporto, addetto di scalo, steward di terra|ctr 120 Z1520 im 13.18|
+addetto-alle-operazioni-di-volo|Addetto alle operazioni di volo|m|flight dispatcher, piani di volo|ctr 119 Z1520 im 13.18|
+meccanico-di-aerei|Meccanico di aerei|m|motorista di aerei, manutenzione aerei|ctr 122 Z1520 op 13.22|
+facchino-d-aeroporto|Facchino d'aeroporto|m|carico e scarico bagagli, aeroporto, bagagli|ctr 123 Z1520 op 13.22|
+direttore-di-macchina|Direttore di macchina navale|m|ufficiale di macchina, navi, ingegnere navale|ctr 114 Z1500 im 13.79|
+marinaio|Marinaio|m|marinaia, marittimo, mozzo, sailor|ctr 116 Z1500 op 13.85|
+cameriere-di-bordo|Cameriere di bordo|m|cameriera di bordo, nave da crociera, crociere|ctr 115 Z1500 op 13.85|
+barcaiolo|Barcaiolo|m|gondoliere, traghettatore, trasporto su acqua, noleggio barche|mef G77U|
+scaricatore-di-porto|Scaricatore di porto|m|portuale, camallo, gruista, docker|ctr 117 Z1820 op 13.79|
+magazziniere-della-logistica|Operaio della logistica|m|magazziniere, facchino, mulettista, carrellista, polo logistico, e-commerce|ann Z1720 operai servizi di magazzinaggio|Media di tutti gli operai del contratto
+casellante|Casellante autostradale|m|casellante, esattore, autostrada, casello|ann Z1760 totale società e consorzi autostradali|Media di tutti i dipendenti del contratto delle autostrade
+addetto-di-autorimessa|Addetto di autorimessa|m|parcheggiatore, garagista, posteggiatore, autonoleggio, lavaggio auto|ann Z1800 operai autorimesse e autonoleggio|Media di tutti gli operai del contratto
+postino|Postino|m|postina, portalettere, mailman|ctr 127 Z1660 im 15.0|
+impiegato-postale|Impiegato delle poste|m|impiegata postale, sportello postale, ufficio postale|ctr 126 Z1660 im 15.0|
+meccanico-d-auto|Meccanico d'auto|m|meccanica, autoriparatore, carrozziere, officina, mechanic|mef G31U|
+meccanico-d-auto-dipendente|Meccanico d'auto dipendente|m|operaio di officina, autofficina, garzone di officina|ctr 159 Z0720 op 13.0 al=1997|
+gommista|Gommista|m|soccorso stradale, carro attrezzi, autolavaggio, elettrauto|mef G96U|
+noleggiatore-di-auto|Noleggiatore di auto|m|autonoleggio, rent a car|mef G79U|
+istruttore-di-guida|Titolare di autoscuola|m|istruttore di guida, scuola guida, pratiche auto|mef G88U|
+addetto-di-terra-in-aeroporto|Addetto di terra in aeroporto|m|handling, bagagli, aeroporto, rampista|ann Z1780 operai servizi a terra aeroporti|Media di tutti gli operai del contratto
+addetto-alle-pulizie-dei-treni|Addetto alle pulizie dei treni|m|pulizie ferroviarie, appalti ferroviari, accompagnatore di cuccette|ann Z1740 operai servizi di appalto dalle fs|Media di tutti gli operai del contratto degli appalti ferroviari
+spedizioniere|Spedizioniere|m|spedizioni, dogana, intermediario dei trasporti, logistica|mef G73A+G73B+G73U|
+[informatica] Computer e telecomunicazioni
+sviluppatore-software|Sviluppatore di software|m|sviluppatrice, programmatore, programmatrice, software engineer, ingegnere del software, developer, informatico, informatica, coder|son tutti|
+sviluppatore-full-stack|Sviluppatore full stack|m|full stack developer, sviluppatrice full stack, sviluppatore web, programmatore web|son sviluppatore-full-stack|
+sviluppatore-front-end|Sviluppatore front end|m|front end developer, sviluppatrice front end, sviluppatore web, siti web|son sviluppatore-front-end|
+sviluppatore-back-end|Sviluppatore back end|m|back end developer, sviluppatrice back end, server|son sviluppatore-back-end|
+sviluppatore-di-app|Sviluppatore di app per telefoni|m|mobile developer, sviluppatrice di app, Android, iPhone, iOS|son sviluppatore-app-mobili|
+sviluppatore-di-programmi-aziendali|Sviluppatore di programmi per aziende|m|desktop developer, applicazioni aziendali, gestionali|son sviluppatore-programmi-aziendali|
+sviluppatore-di-software-integrato|Sviluppatore di software per dispositivi|m|embedded developer, firmware, elettronica, sistemi integrati|son sviluppatore-software-integrato|
+sviluppatore-di-videogiochi|Sviluppatore di videogiochi|m|game developer, videogame, sviluppatrice di videogiochi|son sviluppatore-videogiochi|
+scienziato-dei-dati|Esperto di dati e intelligenza artificiale|m|data scientist, machine learning, AI engineer, intelligenza artificiale, scienziata dei dati|son scienziato-dei-dati|
+analista-dei-dati|Analista di dati|m|data analyst, business analyst|son analista-dei-dati|
+ingegnere-dei-dati|Ingegnere dei dati|m|data engineer, ingegnera dei dati|son ingegnere-dei-dati|
+specialista-devops|Specialista DevOps|m|devops engineer, site reliability|son specialista-devops|
+ingegnere-cloud|Ingegnere cloud|m|cloud engineer, infrastruttura cloud|son ingegnere-cloud|
+sistemista|Sistemista informatico|m|system administrator, amministratore di sistema, sysadmin, tecnico informatico|son sistemista|
+amministratore-di-database|Amministratore di database|m|database administrator, DBA, basi di dati|son amministratore-di-database|
+collaudatore-di-software|Collaudatore di software|m|tester, QA, quality assurance|son collaudatore-software|
+architetto-del-software|Architetto del software|m|software architect, solution architect|son architetto-del-software|
+responsabile-di-sviluppo|Responsabile di un gruppo di sviluppatori|m|engineering manager, team leader, capo progetto|son responsabile-di-sviluppo|
+responsabile-di-prodotto|Responsabile di prodotto|m|product manager, product owner|son responsabile-di-prodotto|
+grafico-di-interfacce|Grafico di siti e app|m|web designer, UX designer, UI designer, grafica|son grafico-di-interfacce|
+programmatore|Programmatore di computer|m|programmatrice, informatico, informatica, computer programmer, elaboratori elettronici|ctr 133 Z2220 im 15.19|
+programmatore-dei-ministeri|Programmatore dei ministeri|m|programmatrice, informatico pubblico, funzionario informatico|ctr 138 Z2700 im 13.0 dal=1995|
+perforatrice-di-schede|Perforatrice di schede|f|perforatore di schede, schede perforate, centro meccanografico, data entry, inserimento dati|ctr 135 Z2220 im 15.19 al=2006|Le schede perforate non si usano più. La voce è rimasta nelle tavole fino al 2006 per chi inserisce dati
+perforatrice-dei-ministeri|Perforatrice di schede dei ministeri|f|schede perforate, inserimento dati, data entry|ctr 141 Z2700 im 13.0 dal=1995 al=2006|Le schede perforate non si usano più. La voce è rimasta nelle tavole fino al 2006 per chi inserisce dati
+centralinista|Centralinista|m|centralinista telefonica, telefonista, operatrice telefonica, centralino|ctr 128 Z2080 im 13.46|
+impiegato-delle-telecomunicazioni|Impiegato delle telecomunicazioni|m|call center, operatore telefonico, operatrice di call center, Telecom, assistenza clienti|ann Z2080 impiegati telecomunicazioni|Media di tutti gli impiegati del contratto, compresi quelli dei call center
+informatico-libero-professionista|Informatico libero professionista|m|consulente informatico, freelance, partita IVA|mef K27U|
+titolare-di-software-house|Titolare di società di software|m|software house, assistenza computer, riparatore di computer, imprenditore digitale|mef G66U|
+[uffici] Uffici, banche e assicurazioni
+impiegato-industria|Impiegato dell'industria|m|impiegata, impiegato, ragioniere, colletto bianco, office worker|sito|
+aiuto-contabile|Aiuto contabile|m|contabile, ragioniere, ragioniera, addetto alla contabilità, accountant|ctr 94 Z1260 im 14.01|
+dattilografa|Dattilografa|f|dattilografo, stenodattilografa, macchina da scrivere, segretaria, copista|ctr 91 Z1260 im 14.01 al=2006|La macchina da scrivere è sparita dagli uffici. La voce è rimasta nelle tavole fino al 2006
+dattilografa-dei-ministeri|Dattilografa dei ministeri|f|dattilografo, stenodattilografa, macchina da scrivere|ctr 140 Z2700 im 13.0 al=2006|La macchina da scrivere è sparita dagli uffici. La voce è rimasta nelle tavole fino al 2006
+segretaria-di-studio|Impiegato di studio professionale|m|segretaria, segretario, assistente alla poltrona, praticante, impiegata di studio|ann Z2300 impiegati studi professionali|Media di tutti gli impiegati del contratto degli studi professionali
+impiegato-di-banca|Impiegato di banca allo sportello|m|impiegato di banca, impiegata di banca, bancario, bancaria, sportellista, cassiere di banca|ctr 131 Z2120 im 13.07 dal=1995|
+funzionario-di-banca|Funzionario di banca|m|quadro bancario, direttore di filiale, funzionaria di banca|ctr 129 Z2120 im 13.07 dal=1995|
+operatore-di-macchine-contabili|Operatore di macchine contabili|m|macchine contabili, operatrice, meccanografico|ctr 132 Z2120 im 13.07 al=1994|
+agente-di-assicurazioni|Agente di assicurazioni dipendente|m|assicuratore, assicuratrice, produttore assicurativo|ctr 136 Z2220 im 15.19 dal=2001|
+consulente-finanziario|Consulente finanziario o assicurativo in proprio|m|promotore finanziario, agente assicurativo, broker, assicuratore|mef G91U|
+agente-immobiliare|Agente immobiliare|m|mediatore, sensale, agenzia immobiliare, real estate|mef G39U|
+amministratore-di-condominio|Amministratore di condominio|m|condominio, amministratrice di condominio|mef K16U|
+consulente-aziendale|Consulente aziendale|m|consulenza, manager a contratto, business consultant|mef G87U|
+ricercatore-di-mercato|Ricercatore di mercato|m|sondaggi, sondaggista, marketing, intervistatore|mef G41U|
+amministratore-di-societa|Amministratore di società|m|amministratore delegato, consigliere di amministrazione, sindaco di società, CEO, imprenditore|inp collab:Amministratore, sindaco|Compensi di chi amministra o controlla una società come collaboratore
+collaboratore-a-progetto|Collaboratore a progetto|m|co.co.pro, cococo, co.co.co, collaboratrice, precario|inp collab:Collaboratore a progetto|
+dirigente-d-azienda|Dirigente d'azienda|m|manager, direttore, direttrice, dirigente, CEO|inp qualifica:Dirigenti|Media di tutti i dirigenti delle aziende private
+quadro-aziendale|Quadro aziendale|m|quadro, responsabile, middle manager|inp qualifica:Quadri|Media di tutti i quadri delle aziende private
+impiegato-privato|Impiegato (media di tutti i settori)|m|impiegata, colletto bianco, lavoro d'ufficio|inp qualifica:Impiegati|Media di tutti gli impiegati delle aziende private, anche a tempo parziale o assunti per pochi mesi
+operaio-privato|Operaio (media di tutti i settori)|m|operaia, tuta blu|inp qualifica:Operai|Media di tutti gli operai delle aziende private, anche a tempo parziale o assunti per pochi mesi
+apprendista|Apprendista|m|garzone, tirocinante, giovane di bottega|inp qualifica:Apprendisti|Media di tutti gli apprendisti, anche a tempo parziale o assunti per pochi mesi
+lavoratore-interinale|Lavoratore interinale|m|somministrato, agenzia interinale, lavoratrice interinale, temporaneo|inp interinali:Totale|Quello che si guadagna in media in un anno. Molti lavorano solo pochi mesi
+lavoratore-a-chiamata|Lavoratore a chiamata|m|intermittente, job on call, lavoratrice a chiamata, extra|inp chiamata:Totale|Quello che si guadagna in media in un anno. Molti lavorano solo pochi giorni
+impiegato-di-assicurazioni|Impiegato di assicurazioni|m|assicurazioni, assicuratore, impiegata di assicurazioni, polizze|ann Z2220 impiegati assicurazioni|Media di tutti gli impiegati del contratto
+lavoratore-occasionale|Lavoratore autonomo occasionale|m|prestazione occasionale, ritenuta d'acconto, lavoretti|inp collab:Autonomo occasionale|Quello che si guadagna in media in un anno. Quasi sempre è un secondo lavoro
+[professioni] Professioni e studi
+avvocato|Avvocato|m|avvocata, avvocatessa, legale, lawyer, studio legale|cas|
+notaio|Notaio|m|notaia, notary|mef K01U|
+commercialista|Commercialista|m|dottore commercialista, ragioniere, dottoressa commercialista, accountant|cas|
+revisore-contabile|Revisore contabile|m|revisora, perito, liquidatore|mef K06U|
+traduttore|Traduttore o interprete|m|traduttrice, interprete, organizzatore di convegni|mef G53U|
+designer|Designer|m|stilista, arredatore, arredatrice, interior designer, grafico, fashion designer|mef G93U|
+fotografo|Fotografo|m|fotografa, photographer|mef G74U|
+pubblicitario|Pubblicitario|m|pubblicitaria, pubbliche relazioni, comunicazione, social media manager, marketing|mef G82U|
+ricercatore-in-proprio|Ricercatore in proprio|m|ricerca e sviluppo, ricercatrice, consulente scientifico|mef G08S+G08U|
+[salute] Salute e assistenza
+infermiere|Infermiere|m|infermiera, nurse, infermiere professionale|pub Z3060 ist=154|
+infermiere-generico|Infermiere generico|m|infermiera generica, aiuto infermiere|pub Z3060 ist=155|Figura non più assunta: restano solo le persone già in servizio
+infermiere-libero-professionista|Infermiere libero professionista|m|infermiera a partita IVA, infermiera libera professionista|cas|
+ostetrica|Ostetrica|f|ostetrico, levatrice, midwife|pub Z3060 da=infermiere|
+operatore-socio-sanitario|Operatore socio-sanitario|m|OSS, operatrice socio-sanitaria, assistenza agli anziani|pub Z3060 dal=2005|
+ausiliario-ospedaliero|Ausiliario d'ospedale|m|portantino, inserviente, ausiliaria|pub Z3060|
+ausiliario-specializzato-ota|Aiutante di reparto|m|OTA, operatore tecnico addetto all'assistenza, ausiliaria di reparto|pub Z3060|
+fisioterapista|Fisioterapista|m|terapista della riabilitazione, massaggiatore, logopedista, physiotherapist|pub Z3060 ist=156 dal=2002|
+tecnico-sanitario|Tecnico di radiologia o di laboratorio|m|radiologo tecnico, tecnica di radiologia, analisi del sangue, raggi X|pub Z3060 ist=157 dal=2002|
+tecnico-della-prevenzione|Ispettore sanitario|m|tecnico della prevenzione, ispettore Asl, igiene|pub Z3060 dal=2002|
+assistente-sociale|Assistente sociale|m|assistente sociale Asl, social worker|pub Z3060 dal=2002|
+impiegato-ospedaliero|Impiegato d'ospedale|m|impiegata Asl, ufficio Asl, assistente amministrativo|pub Z3060|
+autista-di-ambulanza|Autista di ambulanza|m|ambulanza, soccorritore, 118|ctr 158 Z3060 im 13.0 dal=1995|
+medico-ospedaliero|Medico ospedaliero|m|medica, dottore, dottoressa, chirurgo, chirurga, anestesista, doctor|pub Z2540 ist=152|
+primario|Primario|m|primaria, direttore di reparto, medico primario|pub Z2540|
+medico-specializzando|Medico specializzando|m|specializzanda, specializzazione, medico in formazione|man|
+medico-privato|Medico con studio privato|m|medico di famiglia, medico di base, pediatra, dermatologo, oculista, ginecologo, dottore|mef K10U|
+dentista|Dentista|m|odontoiatra, dentista privato, dentist|mef K21U|
+dentista-asl|Dentista dell'Asl|m|odontoiatra pubblico|pub Z2540 ist=153 no=2016|
+odontotecnico|Odontotecnico|m|protesi dentarie, dentiere|mef D34U|
+psicologo|Psicologo|m|psicologa, psicoterapeuta, psychologist|cas|
+psicologo-asl|Psicologo dell'Asl|m|psicologa pubblica, consultorio|pub Z2540|
+farmacista-ospedaliero|Farmacista d'ospedale|m|farmacia ospedaliera|pub Z2540|
+biologo-ospedaliero|Biologo d'ospedale|m|biologa, analisi cliniche|pub Z2540|
+biologo|Biologo libero professionista|m|biologa, nutrizionista|cas|
+chimico-ospedaliero|Chimico della sanità pubblica|m|chimica, laboratorio|pub Z2540|
+fisico-sanitario|Fisico sanitario|m|fisica sanitaria, radioterapia|pub Z2540|
+veterinario-asl|Veterinario dell'Asl|m|veterinaria pubblica, controllo carni|pub Z2540|
+terapista-in-proprio|Terapista in proprio|m|fisioterapista privato, logopedista, podologo, osteopata, igienista dentale, paramedico|mef K19U|
+direttore-generale-asl|Direttore generale dell'Asl|m|manager della sanità, direttrice generale|pub Z2540|
+dirigente-amministrativo-asl|Dirigente amministrativo dell'Asl|m|dirigente ospedaliero|pub Z2540|
+dipendente-di-clinica-privata|Impiegato o infermiere di clinica privata|m|casa di cura, infermiera privata, clinica|ann Z2420 impiegati case di cura e istituti privati|Media di tutti gli impiegati e infermieri del contratto delle case di cura
+badante|Badante|f|assistente familiare, assistenza agli anziani, caregiver|man|Lavora e vive nella casa della persona che assiste. Vitto e alloggio sono a parte
+colf|Colf|f|domestica, cameriera di casa, donna delle pulizie, collaboratrice domestica, domestico, serva|man|Paga di un'ora per 40 ore a settimana
+baby-sitter|Baby-sitter|f|bambinaia, tata, balia, governante|man|Paga di un'ora per 40 ore a settimana
+operatore-di-cooperativa-sociale|Operatore di cooperativa sociale|m|educatore, educatrice, assistenza domiciliare, cooperativa sociale, assistente familiare, RSA|ann - impiegati servizi socio assistenziali|Media di tutti gli impiegati del contratto
+gestore-di-casa-di-riposo|Gestore di casa di riposo|m|casa di riposo, RSA, ospizio|mef G12S+G12U|
+[scuola] Scuola, università e ricerca
+maestro-scuola-primaria|Maestro di scuola primaria|m|maestra, maestra elementare, insegnante elementare, scuola elementare, teacher|pub Z3180 ist=150|
+maestro-scuola-dell-infanzia|Maestro di scuola dell'infanzia|m|maestra d'asilo, scuola materna, maestra della materna, asilo|pub Z3180 ist=151|
+professore-scuola-media|Professore di scuola media|m|professoressa di scuola media, insegnante, docente, prof|pub Z3180 ist=147|
+professore-scuola-superiore|Professore di scuola superiore|m|professoressa, insegnante, docente, liceo, istituto tecnico, prof|pub Z3180 ist=147|
+insegnante-tecnico-pratico|Insegnante tecnico-pratico|m|insegnante di laboratorio, ITP, docente diplomato|pub Z3180 ist=149|
+insegnante-di-sostegno|Insegnante di sostegno|m|sostegno, docente di sostegno, maestra di sostegno|pub Z3180|
+insegnante-di-religione|Insegnante di religione|m|professore di religione, ora di religione|pub Z3180 dal=2008|
+insegnante-di-scuola-privata|Insegnante di scuola privata|m|scuola paritaria, docente privato|ann Z2380 impiegati scuola privata laica|Media di tutti i dipendenti del contratto delle scuole private non religiose
+insegnante-di-scuola-religiosa|Insegnante di scuola privata religiosa|m|scuola cattolica, scuola delle suore|ann Z2400 impiegati scuola privata religiosa|Media di tutti i dipendenti del contratto delle scuole religiose
+bidello|Bidello|m|bidella, collaboratore scolastico, collaboratrice scolastica, ATA|pub Z3180|
+segretario-scolastico|Segretario di scuola|m|segretaria di scuola, assistente amministrativo, ATA|pub Z3180|
+direttore-dei-servizi-scolastici|Direttore dei servizi scolastici|m|DSGA, segretario capo|pub Z3180|
+preside|Preside|m|dirigente scolastico, direttrice didattica, direttore didattico|pub Z3160|
+professore-di-conservatorio|Professore di conservatorio|m|maestro di musica, insegnante di musica, accademia|pub Z3170|
+professore-ordinario|Professore universitario ordinario|m|professoressa ordinaria, docente universitario, cattedra, university professor|pub Z2540 ist=145 ist_dal=1995|
+professore-associato|Professore universitario associato|m|professoressa associata, docente universitario|pub Z2540|
+ricercatore-universitario|Ricercatore universitario|m|ricercatrice universitaria, researcher|pub Z2540|
+dottorando|Dottorando|m|dottoranda, dottorato, PhD, borsa di dottorato|man|
+impiegato-universita|Impiegato dell'università|m|segreteria studenti, tecnico amministrativo|pub Z3240|
+funzionario-universita|Funzionario dell'università|m|funzionaria dell'università|pub Z3240|
+ricercatore|Ricercatore di ente pubblico|m|ricercatrice, scienziato, scienziata, CNR, scientist|pub Z3110|
+primo-ricercatore|Primo ricercatore di ente pubblico|m|ricercatrice, scienziato, CNR|pub Z3110|
+dirigente-di-ricerca|Dirigente di ricerca|m|direttore di ricerca, scienziato, CNR|pub Z3110|
+tecnologo|Tecnologo di ente di ricerca|m|tecnologa, CNR, ente di ricerca|pub Z3110|
+tecnico-di-ricerca|Tecnico di ente di ricerca|m|tecnica di laboratorio, CNR|pub Z3110|
+insegnante-in-proprio|Formatore o insegnante in proprio|m|lezioni private, ripetizioni, corsi, scuola di lingue, formatrice|mef G10S+G10U|
+[stato] Uffici pubblici e giustizia
+impiegato-ministeri|Impiegato dei ministeri|m|impiegata statale, statale, dipendente pubblico, dipendente statale, ministeriale|sito|
+funzionario-ministeri|Funzionario dei ministeri|m|funzionaria, statale, dipendente pubblico, dipendente statale|sito|
+impiegato-comunale|Impiegato comunale|m|impiegata comunale, anagrafe, ufficio comunale, vigile urbano, istruttore amministrativo|pub Z3000|
+funzionario-comunale|Funzionario comunale|m|funzionaria comunale, architetto comunale, bibliotecario|pub Z3000|
+operaio-comunale|Operaio comunale|m|operaia comunale, cantoniere, necroforo, autista scuolabus|pub Z3000|
+usciere-comunale|Usciere comunale|m|commesso comunale, custode, usciera|pub Z3000|
+vigile-urbano|Vigile urbano|m|vigilessa, polizia locale, polizia municipale, agente municipale|pub Z3000 da=impiegato-comunale|Paga media degli impiegati comunali della stessa categoria, che comprende gli agenti di polizia locale
+educatrice-di-asilo-nido|Educatrice di asilo nido|f|educatore, asilo nido, puericultrice, maestra del nido|pub Z3000 da=impiegato-comunale|Paga media degli impiegati comunali della stessa categoria, che comprende le educatrici
+segretario-comunale|Segretario comunale|m|segretaria comunale|pub Z3000|
+dirigente-comunale|Dirigente comunale|m|capo settore, comandante dei vigili|pub Z3000|
+usciere-ministeri|Usciere dei ministeri|m|commesso ministeriale, ausiliario, usciera|pub Z2700|
+dirigente-ministeri|Dirigente ministeriale|m|dirigente statale, dirigente pubblico|pub Z2540|
+direttore-generale-ministero|Direttore generale di ministero|m|capo dipartimento, alto dirigente|pub Z2540|
+impiegato-agenzia-entrate|Impiegato dell'Agenzia delle Entrate|m|fisco, ufficio delle imposte, impiegata, dogane|pub Z2760|
+funzionario-agenzia-entrate|Funzionario dell'Agenzia delle Entrate|m|fisco, funzionaria, ispettore del fisco, dogane|pub Z2760|
+impiegato-inps|Impiegato dell'Inps|m|impiegata Inps, enti pubblici, Inail|pub Z2940|Media degli enti pubblici non economici, soprattutto Inps e Inail
+funzionario-inps|Funzionario dell'Inps|m|funzionaria Inps, enti pubblici, Inail|pub Z2940|Media degli enti pubblici non economici, soprattutto Inps e Inail
+magistrato|Magistrato|m|giudice, pubblico ministero, magistrata, pm, judge|pub Z2540|
+magistrato-della-corte-dei-conti|Magistrato della Corte dei conti|m|consigliere della Corte dei conti|pub Z2540|
+consigliere-di-stato|Consigliere di Stato|m|giudice amministrativo, Tar|pub Z2540|
+avvocato-dello-stato|Avvocato dello Stato|m|avvocatura dello Stato|pub Z2540 no=2012-2014|
+prefetto|Prefetto|m|prefetta, prefettura|pub Z2540|
+viceprefetto|Viceprefetto|m|viceprefetta, prefettura|pub Z2540 dal=2003|
+diplomatico|Diplomatico|m|diplomatica, console, consolato, ambasciata|pub Z2540|
+ambasciatore|Ambasciatore|m|ambasciatrice, ambasciata, feluca|pub Z2540 no=2011-2014|
+operatore-ecologico|Netturbino|m|operatore ecologico, spazzino, spazzina, raccolta rifiuti, nettezza urbana|ann Z1120 operai servizio smaltimento rifiuti ctr=144|Media di tutti gli operai del contratto dei rifiuti
+[sicurezza] Forze dell'ordine e militari
+poliziotto|Poliziotto|m|poliziotta, agente di polizia, celerino, policeman|pub Z3340|
+ispettore-di-polizia|Ispettore di polizia|m|ispettrice, detective|pub Z3340|
+commissario-di-polizia|Commissario di polizia|m|commissaria, vicequestore, funzionario di polizia|pub Z3340|
+carabiniere|Carabiniere|m|carabiniera, appuntato, Arma|pub Z3340|
+brigadiere-dei-carabinieri|Brigadiere dei carabinieri|m|sovrintendente|pub Z3340|
+maresciallo-dei-carabinieri|Maresciallo dei carabinieri|m|comandante di stazione, marescialla|pub Z3340|
+finanziere|Finanziere|m|finanziera, guardia di finanza, Fiamme Gialle|pub Z3340|
+maresciallo-della-guardia-di-finanza|Maresciallo della Guardia di Finanza|m|finanza, Fiamme Gialle|pub Z3340|
+agente-penitenziario|Agente penitenziario|m|secondino, guardia carceraria, polizia penitenziaria, carcere|pub Z3340|
+direttore-di-carcere|Direttore di carcere|m|direttrice di carcere, penitenziario|pub Z2540|
+guardia-forestale|Guardia forestale|f|forestale, Corpo forestale dello Stato, guardaboschi|pub Z3340|Il Corpo forestale dello Stato è confluito nei Carabinieri il 1° gennaio 2017
+vigile-del-fuoco|Vigile del fuoco|m|pompiere, pompiera, firefighter|pub Z3500|
+capo-squadra-dei-vigili-del-fuoco|Capo squadra dei vigili del fuoco|m|pompiere, caposquadra|pub Z3500|
+volontario-in-ferma|Soldato volontario|m|soldatessa, militare, volontario in ferma prefissata, VFP, soldier|pub Z3440|
+soldato-di-leva|Soldato di leva|m|naia, servizio militare, coscritto, militare di leva, recluta|man|
+graduato-dell-esercito|Graduato dell'esercito|m|caporal maggiore, militare, soldato di carriera|pub Z3440|
+sergente|Sergente dell'esercito|m|sergente maggiore, sottufficiale|pub Z3440|
+maresciallo-dell-esercito|Maresciallo dell'esercito|m|sottufficiale|pub Z3440|
+capitano-dell-esercito|Capitano dell'esercito|m|ufficiale|pub Z3440|
+colonnello|Colonnello|m|ufficiale superiore|pub Z3440 no=2011-2014|
+generale|Generale dell'esercito|m|generale di brigata|pub Z3440 no=2012-2014|
+graduato-della-marina|Graduato della Marina militare|m|marinaio militare, sottocapo|pub Z3440|
+graduato-dell-aeronautica|Graduato dell'Aeronautica militare|m|aviere, primo aviere|pub Z3440 dal=2012|
+graduato-della-guardia-costiera|Graduato della Guardia costiera|m|capitaneria di porto|pub Z3440|
+cappellano-militare|Cappellano militare|m|prete militare, sacerdote militare|pub Z3440|
+guardia-giurata|Guardia giurata|f|vigilante, metronotte, vigilanza privata, portavalori, security|ann Z2320 operai vigilanza privata|Media di tutti gli operai del contratto della vigilanza
+[politica] Politica
+deputato|Deputato o senatore|m|deputata, senatrice, senatore, parlamentare, onorevole, politico, politica|man|Solo l'indennità, senza diaria e rimborsi
+europarlamentare|Europarlamentare|m|eurodeputato, eurodeputata, politico, Parlamento europeo|man|Solo l'indennità, senza rimborsi
+presidente-della-repubblica|Presidente della Repubblica|m|capo dello Stato, Quirinale, politico|man|
+presidente-di-regione|Presidente di regione|m|governatore, governatrice, politico|man|
+sindaco-di-una-grande-citta|Sindaco di una grande città|m|sindaca, primo cittadino, politico|man|Importo massimo previsto dalla legge
+sindaco-di-una-cittadina|Sindaco di una cittadina|m|sindaca, primo cittadino, politico, sindaco|man|Importo massimo previsto dalla legge
+sindaco-di-un-piccolo-comune|Sindaco di un piccolo comune|m|sindaca, primo cittadino, politico, sindaco di paese|man|Importo massimo previsto dalla legge
+[spettacolo] Spettacolo, sport e giornali
+giornalista|Giornalista redattore|m|giornalista, redattrice, reporter, cronista, journalist|ctr 44 Z1960 im 13.72|
+giornalista-freelance|Giornalista freelance|m|giornalista libero professionista, collaboratore, pubblicista|cas|
+collaboratore-di-giornali|Collaboratore di giornali|m|collaboratrice, corrispondente, pubblicista|inp collab:Collaboratore di giornali|
+tecnico-radio-tv|Tecnico della radio e della tv|m|cameraman, operatore tv, regia, radio, Rai|ann Z1980 impiegati attività radiotelevisive|Media di tutti gli impiegati del contratto radio e tv
+attore|Attore|m|attrice, cinema, teatro, actor|spe attori|
+cantante|Cantante|m|canto, corista, lirica, singer|spe canto|
+regista|Regista o sceneggiatore|m|sceneggiatrice, cinema, film director|spe registi e sceneggiatori|
+conduttore|Conduttore o animatore|m|conduttrice, presentatore, presentatrice, animatore turistico, animatrice|spe conduttori e animatori|
+ballerino|Ballerino, comparsa o modello|m|ballerina, danzatore, modella, indossatrice, figurante|spe ballo|
+orchestrale|Musicista d'orchestra|m|orchestrale, concertista, violinista, pianista, musicista|spe concertisti e orchestrali|
+direttore-d-orchestra|Direttore d'orchestra|m|direttrice d'orchestra, maestro|spe direttori e maestri|
+musicista-autonomo|Musicista autonomo|m|musicista, cantautore, DJ, piano bar|spe lavoratori autonomi esercenti|
+direttore-di-doppiaggio|Direttore di scena o di doppiaggio|m|doppiaggio, direttrice di scena|spe direttori di scena|
+scenografo|Scenografo o costumista|m|scenografa, costumista, arredatore di scena|spe scenografi|
+truccatore|Truccatore o parrucchiere di scena|m|truccatrice, make-up artist|spe truccatori|
+tecnico-dello-spettacolo|Tecnico dello spettacolo|m|tecnico del suono, tecnico luci, fonico|spe tecnici|
+macchinista-teatrale|Operatore e maestranza dello spettacolo|m|macchinista teatrale, attrezzista, maschera, elettricista di scena|spe operatori e maestranze (raggruppamento A)|
+artista-in-proprio|Artista in proprio|m|regista, attore, scrittore, pittore, scultore, autore, artist|mef K28U|
+produttore-cinematografico|Produttore cinematografico|m|produttrice, video, casa di produzione, videomaker, radio|mef G94U|
+calciatore|Calciatore professionista|m|calciatrice, giocatore, Serie A, footballer|spo calciatori|Media di tutti i professionisti, dalla Serie A alle serie minori
+allenatore-di-calcio|Allenatore di calcio professionista|m|mister, allenatrice, preparatore atletico, coach|spo allenatori di calcio|Comprende direttori tecnici e preparatori atletici
+cestista|Giocatore di basket professionista|m|cestista, pallacanestro|spo cestisti|
+ciclista|Ciclista professionista|m|corridore, ciclismo|spo ciclisti|
+istruttore-sportivo|Lavoratore di impianti e circoli sportivi|m|istruttore di palestra, istruttrice, bagnino, personal trainer, maestro di tennis|spe lavoratori degli impianti|
+gestore-di-impianto-sportivo|Gestore di impianto sportivo|m|palestra, piscina, campo da calcio|mef G83U|
+gestore-di-discoteca|Gestore di discoteca o scuola di ballo|m|discoteca, sala da ballo, night|mef G85U|
+gestore-di-sala-giochi|Gestore di sala giochi|m|videogiochi, slot, biliardo, bowling|mef G54U|
+maschera|Maschera di cinema o teatro|f|custode di teatro, guardarobiere, addetto alla sala, strappabiglietti|spe operatori e maestranze (raggruppamento B)|Il gruppo comprende custodi, guardarobieri e addetti alle pulizie
+addetto-di-luna-park|Addetto di luna park, ippodromo o sala giochi|m|giostraio, circense, circo, stalliere, scuderia, croupier, casinò, scommesse|spe dipendenti imprese di spettacoli viaggianti|
+collaboratore-sportivo|Collaboratore sportivo|m|istruttore di palestra, allenatore dilettante, istruttrice, società sportiva dilettantistica|inp collab:Lavoratori dello sport|Quello che si guadagna in media in un anno. Spesso è un secondo lavoro
+[servizi] Servizi alla persona e alla casa
+parrucchiere|Parrucchiere|m|parrucchiera, barbiere, barbiera, coiffeur, hairdresser|mef G34U|
+estetista|Estetista|m|centro estetico, manicure, tatuatore, tatuatrice, massaggiatrice|mef G33U|
+lavandaio|Titolare di lavanderia|m|lavandaia, tintoria, lavasecco, stiratrice|mef G67U|
+operaio-di-lavanderia|Operaio di lavanderia industriale|m|stiratrice, lavandaia, lavanderia|ann Z2500 operai lavanderia industriale|Media di tutti gli operai del contratto
+addetto-alle-pulizie|Addetto alle pulizie|m|addetta alle pulizie, donna delle pulizie, impresa di pulizie, cleaner|ann Z2340 operai pulizia locali|Media di tutti gli operai del contratto delle pulizie
+riparatore-di-elettrodomestici|Riparatore di elettrodomestici|m|riparatore di televisori, tecnico tv, lavatrici, radiotecnico|mef G48U|
+impresario-funebre|Impresario di pompe funebri|m|becchino, pompe funebri, onoranze funebri|mef G55U|
+sacerdote|Sacerdote|m|prete, parroco, don, clero, priest|man|Misura di partenza del sostentamento. Chi ha più anni e incarichi riceve di più
+volontario-del-servizio-civile|Volontario del servizio civile|m|servizio civile, volontaria|man|
+riparatore-di-oggetti|Riparatore di oggetti di casa e biciclette|m|arrotino, ombrellaio, ciclista riparatore, biciclette, chiavi, sarta per riparazioni|mef G98U|
+gestore-di-centro-benessere|Gestore di centro benessere|m|terme, sauna, spa, bagno turco|mef G95U|
+
+# Due gruppi per chi cerca nella pagina «Lavori». Li abbiamo scelti noi: nessuna fonte li elenca. Dopo il nome, i codici.
+{spariti o quasi} mondina boaro bifolco massaro garzone-di-fattoria buttero mulattiere campiere curatolo annaloro salariato-fisso fuochista-di-fornace compositore-a-mano linotipista mettifoglio gramolista bigliettaio fuochista perforatrice-di-schede perforatrice-dei-ministeri dattilografa dattilografa-dei-ministeri operatore-di-macchine-contabili infermiere-generico soldato-di-leva
+{nati dopo il 1946} sviluppatore-software sviluppatore-full-stack sviluppatore-front-end sviluppatore-back-end sviluppatore-di-app sviluppatore-di-programmi-aziendali sviluppatore-di-software-integrato sviluppatore-di-videogiochi scienziato-dei-dati analista-dei-dati ingegnere-dei-dati specialista-devops ingegnere-cloud sistemista amministratore-di-database collaudatore-di-software architetto-del-software responsabile-di-sviluppo responsabile-di-prodotto grafico-di-interfacce programmatore programmatore-dei-ministeri informatico-libero-professionista titolare-di-software-house lavoratore-interinale lavoratore-a-chiamata collaboratore-a-progetto operatore-socio-sanitario direttore-generale-asl insegnante-di-sostegno dottorando europarlamentare presidente-di-regione volontario-del-servizio-civile gestore-di-agriturismo

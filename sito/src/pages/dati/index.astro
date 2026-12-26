@@ -3,9 +3,44 @@ import Base from '../../layouts/Base.astro';
 import { ANNI, FONTI, NOMI_SERIE, PRIMO_ANNO, ULTIMO_ANNO, descrizione, raggruppa, voce, type NomeSerie } from '../../lib/archivio.ts';
 import { METRI, inEuroDiOggi, inMinuti, inStipendi, oreDiLavoro, paga, prezzo } from '../../lib/calcoli.ts';
 import { SP, euro, lire, minuti, numero, stipendi } from '../../lib/formato.ts';
+import { MESTIERI } from '../../lib/mestieri.ts';
 import { NOME_SITO, percorso } from '../../lib/sito.ts';
 
-const testo = `Come si fanno i conti, che cosa è una stima, che cosa manca, tutte le fonti e le ${NOMI_SERIE.length} tabelle da scaricare.`;
+const testo = `Come si fanno i conti, da dove vengono le paghe di ${MESTIERI.length} lavori, che cosa è una stima, che cosa manca, tutte le fonti e le tabelle da scaricare.`;
+
+// Che cosa misura la paga, dal gruppo di lavori più grande al più piccolo.
+const paghe = [
+  [
+    'Contratto nazionale',
+    ['contratto', 'contratto-medio', 'contratto-agricolo', 'contratto-di-casa'],
+    'La paga scritta nel contratto, senza straordinari e premi. Per alcuni lavori è la media di tutti i livelli del contratto. Dove le cifre pubblicate si fermano, la paga segue l’indice Istat di quel contratto. Per i lavori agricoli di una volta e per chi lavora in casa di una famiglia c’è solo il lordo.',
+  ],
+  [
+    'Lavoro in proprio',
+    ['autonomo'],
+    'Il reddito medio di un anno, tolte le spese e prima di contributi e imposte. Viene dai dati del ministero dell’Economia e dalle casse dei professionisti. In quelli del ministero non c’è chi è in regime forfettario, riservato a chi ha ricavi bassi. C’è solo il lordo.',
+  ],
+  [
+    'Settore pubblico',
+    ['pubblico'],
+    'Quanto lo Stato ha pagato davvero, in media, per ogni persona: stipendio, tredicesima e indennità fisse, senza straordinari e arretrati. Prima del 2001 la paga è ricavata da quella del contratto.',
+  ],
+  [
+    'Media dell’Inps',
+    ['inps'],
+    'Quanto ha ricevuto in un anno, in media, chi ha fatto quel lavoro. Conta anche chi ha lavorato pochi mesi o pochi giorni: per questo attori, musicisti e lavoratori a chiamata hanno cifre molto basse.',
+  ],
+  [
+    'Sondaggio',
+    ['sondaggio'],
+    'Per i lavori dell’informatica, la paga dichiarata da chi lavora in Italia nel sondaggio annuale di Stack Overflow: metà prende di più, metà di meno. A volte le risposte sono poche, ma mai meno di dieci.',
+  ],
+  ['Importo fissato', ['fissata'], 'Sindaci, parlamentari, sacerdoti, soldati di leva e altri incarichi: la somma scritta in una legge o in un accordo. C’è solo il lordo.'],
+].map(([nome, misure, come]) => {
+  const suoi = MESTIERI.filter((m) => misure.includes(m.misura.id));
+  return { nome, come, quanti: suoi.length, primo: Math.min(...suoi.map((m) => m.primo)), ultimo: Math.max(...suoi.map((m) => m.ultimo)) };
+});
+if (paghe.reduce((n, p) => n + p.quanti, 0) !== MESTIERI.length) throw new Error('Nella pagina «Dati e fonti» manca la spiegazione di una misura della paga');
 
 // L'esempio dei conti, con i numeri veri del 1981.
 const E = 1981;
@@ -28,13 +63,15 @@ const conti = [
 const stime = [
   ['Casa e monolocale', 'tutti gli anni', `Dal 2012 è il valore medio delle case vendute diviso per la loro superficie media. Prima è il prezzo del 2012 riportato indietro con l’indice della Banca dei regolamenti internazionali, che fino al 1965 è stimato dai costi di costruzione. Il 2013 è la media tra 2012 e 2014.`],
   ['Auto', '44 anni su 70', 'Tra due listini dello stesso modello il prezzo segue l’inflazione e si chiude sul secondo listino. Dal 1980 al 1982 segue gli aumenti medi dichiarati da Fiat.'],
-  ['Paga lorda', 'dal 1986 al 1989, dal 2011 e altri anni secondo il mestiere', 'Dal 2011 la paga del 2010 è aggiornata con l’indice Istat del contratto. Dal 1986 al 1989 sta tra due valori pubblicati e segue l’indice Istat del settore. Per gli altri anni il conto è scritto nella tabella.'],
-  ['Paga netta', 'dal 1986 e altri anni secondo il mestiere; per i ministeri tutti', 'Dal 2000 si usa la quota di trattenute calcolata da Eurostat per una persona sola senza figli. Dal 1986 al 1999 la quota sta tra quella Istat e quella Eurostat.'],
+  ['Paga lorda dei primi sei lavori', 'dal 1986 al 1989, dal 2011 e altri anni secondo il lavoro', 'Dal 2011 la paga del 2010 è aggiornata con l’indice Istat del contratto. Dal 1986 al 1989 sta tra due valori pubblicati e segue l’indice Istat del settore. Per gli altri anni il conto è scritto nella tabella.'],
+  ['Paga netta', 'per i primi sei lavori dal 1986 e in altri anni; per tutti gli altri lavori sempre', 'Per gli altri lavori, fino al 1973 si usa la quota di trattenute di un operaio o di un impiegato, e dal 1974 si aggiungono gli scaglioni dell’Irpef. Dal 2000 si usa per tutti la quota di trattenute calcolata da Eurostat per una persona sola senza figli. Dal 1986 al 1999 la quota sta tra quella Istat e quella Eurostat.'],
+  ['Paghe di tutti gli altri lavori', 'più di metà delle cifre', 'Dal 1953 al 1983 si conosce il rapporto tra la paga di molti lavori e quella di un operaio metalmeccanico: la paga è calcolata da lì. Dopo l’ultima cifra pubblicata segue l’indice Istat del contratto. Il conto di ogni anno è scritto nella tabella.'],
   ['Ore di lavoro', 'tutti gli anni, tranne dal 2005 al 2011', 'Fino al 1976 sono calcolate da orario, ferie e festività. Dal 1977 al 2004 sono valori tra quello del 1976 e quello del 2005. Dal 2012 sono quelle del 2011.'],
   ['Pane, pasta, latte, carne, olio, zucchero, caffè', 'dal 2011', 'Il prezzo medio del 2010 è aggiornato con l’indice Istat del prodotto.'],
 ];
 
 const attenzioni = [
+  ['Paghe di lavori diversi', 'Contratto, reddito in proprio e media dell’Inps misurano cose diverse. Due lavori si confrontano bene solo quando la paga misura la stessa cosa: è scritto nella pagina di ogni lavoro.'],
   ['Paghe, fino agli anni Settanta', 'I contratti davano paghe diverse da città a città. Le tabelle usano Torino per l’operaio e Milano, poi Torino, per l’impiegato, fino al 1972; Roma per il commesso fino al 1975 e per il conducente di tram fino al 1985.'],
   ['Paghe, tra il 1985 e il 1990', 'Le tavole Istat passano a categorie diverse. La paga nelle tabelle quindi non cresce come l’indice Istat del settore, e la differenza cade su questi anni, che sono stime.'],
   ['Casa, 1974', 'Il prezzo cresce del 51% in un anno, dopo il 20% del 1973. Il salto è nell’indice da cui viene il dato, non è un errore di copiatura.'],
@@ -46,8 +83,9 @@ const attenzioni = [
 
 const manca = [
   'Il prezzo della Fiat Topolino, cioè l’auto dal 1946 al 1955.',
-  'La paga del 1946 per tutti i mestieri tranne i due dei ministeri.',
-  'Le ore di lavoro del 1946 per tutti i mestieri, e fino al 2004 per commesso, conducente di tram e ministeri: senza, i minuti di lavoro non si calcolano.',
+  'La paga di molti lavori in molti anni. Ogni lavoro comincia dal primo anno in cui è stata trovata una cifra, e quasi mai è l’anno in cui il lavoro è nato.',
+  'I lavori di cui non è stata trovata una paga con una fonte sicura, come rider, youtuber, pescatore e mezzadro.',
+  'Le ore di lavoro previste dai contratti. Ci sono dal 1947 per operaio metalmeccanico e impiegato dell’industria, dal 2005 per commesso, conducente di tram e ministeri. Dove mancano, il cibo si conta in chili e litri con uno stipendio, non in minuti.',
   'Il prezzo del caffè nel 1946 e nel 1947.',
   'Occupati e disoccupati prima del 1959.',
   'Tasse e contributi in rapporto al PIL prima del 1980.',
@@ -73,6 +111,11 @@ const conta = (s: NomeSerie) => {
 const enti = [...raggruppa(FONTI, (f) => f.ente)].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'it'));
 const condizioni = (c: string) => (c === 'Da verificare' ? 'Condizioni di riuso non scritte dalla fonte' : c);
 const altre = [
+  ['mestieri-paghe', 'Le paghe dei lavori', 'Una riga per ogni lavoro e anno, con lordo, netto, fonte e nota. I primi sei lavori hanno le loro tabelle, più in alto.'],
+  ['mestieri', 'L’elenco dei lavori', 'Nome, settore, che cosa misura la paga, primo e ultimo anno.'],
+  ['mestieri-misure', 'Che cosa misurano le paghe', 'La spiegazione di ogni misura e il motivo per cui a volte manca il netto.'],
+  ['mestieri-cambi', 'I cambi nelle paghe dei lavori', 'Gli anni in cui la paga di un lavoro cambia fonte o modo di contare.'],
+  ['mestieri-settori', 'I settori dei lavori', 'I nomi dei settori in cui sono divisi i lavori.'],
   ['serie', 'L’elenco delle serie', 'Nome, che cosa misurano, quanti anni hanno un dato, una stima o niente.'],
   ['fonti', 'Le fonti', 'Titolo, indirizzo e condizioni d’uso.'],
   ['cambi-di-definizione', 'I cambi di definizione', 'Gli anni in cui una serie cambia fonte o modo di contare.'],
@@ -80,6 +123,7 @@ const altre = [
 ];
 const indice = [
   ['conti', 'I conti'],
+  ['paghe', 'Le paghe'],
   ['stime', 'Dati e stime'],
   ['confronti', 'Prima di confrontare'],
   ['manca', 'Che cosa manca'],
@@ -117,8 +161,7 @@ const indice = [
       <h2 id="conti">Come si fanno i conti</h2>
       <div class="testo">
         <p>
-          La paga è quella del contratto nazionale, senza straordinari e premi. Una mensilità è la paga di un anno divisa per 13. Il netto è quello che resta a chi non ha familiari a
-          carico.
+          Una mensilità è la paga di un anno divisa per 13. Il netto è quello che resta a chi non ha familiari a carico. Che cosa misura la paga dipende dal lavoro: <a href="#paghe">è spiegato qui sotto</a>.
         </p>
         <p>
           Gli esempi sono del {E}, per l’operaio metalmeccanico, in lire.
@@ -133,6 +176,28 @@ const indice = [
                 {conto}
                 <span>{esempio}</span>
               </dd>
+            </div>
+          ))
+        }
+      </dl>
+    </section>
+
+    <section aria-labelledby="paghe">
+      <h2 id="paghe">Le paghe dei lavori</h2>
+      <p class="premessa">
+        I lavori sono {MESTIERI.length} e non c’è una fonte che li conti tutti allo stesso modo. Ogni lavoro ha una sola misura, scritta nella <a href={percorso('/lavori/')}>sua pagina</a>.
+      </p>
+      <dl class="elenco">
+        {
+          paghe.map(({ nome, come, quanti, primo, ultimo }) => (
+            <div>
+              <dt>
+                {nome}
+                <span>
+                  {quanti} lavori, dal {primo} al {ultimo}
+                </span>
+              </dt>
+              <dd>{come}</dd>
             </div>
           ))
         }
@@ -270,12 +335,25 @@ const indice = [
       <div class="testo">
         <p>
           Le tabelle hanno la licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" rel="noreferrer">CC BY 4.0</a>: si possono copiare, modificare e usare anche a pagamento,
-          citando questo sito e la fonte scritta nella tabella. Ci sono tre eccezioni, che dipendono dalle fonti.
+          citando questo sito e la fonte scritta nella tabella. Ci sono alcune eccezioni, che dipendono dalle fonti.
         </p>
         <ul class="punti">
           <li><strong>Prezzo delle case.</strong> L’Agenzia delle Entrate permette di usare ed elaborare i suoi dati citando la fonte, ma non di venderli, affittarli, trasferirli o cederli.</li>
           <li><strong>Deficit e interessi sul debito, dal 1946 al 1979.</strong> Vengono dal Fondo monetario internazionale: per usarli a scopo commerciale serve il suo permesso.</li>
-          <li><strong>Governi.</strong> Le date vengono da Wikipedia e seguono la sua licenza, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="noreferrer">CC BY-SA 4.0</a>.</li>
+          <li>
+            <strong>Paghe dei lavori dell’informatica prese dal sondaggio di Stack Overflow.</strong> Sono le righe con la fonte «stackoverflow-sondaggio». Seguono la licenza del sondaggio, <a
+              href="https://opendatacommons.org/licenses/odbl/1-0/"
+              rel="noreferrer">ODbL{SP}1.0</a>: chi le mette in un’altra tabella pubblica deve tenere la stessa licenza.
+          </li>
+          <li>
+            <strong>Governi e paga dei soldati di leva.</strong> Vengono da Wikipedia e seguono la sua licenza, <a
+              href="https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+              rel="noreferrer">CC{SP}BY‑SA{SP}4.0</a>.
+          </li>
+          <li>
+            <strong>Paghe da fonti che non scrivono le condizioni.</strong> Riguarda l’archivio del National Bureau of Economic Research, usato per molte paghe dal 1953 al 2000, le casse dei
+            professionisti, i giornali e alcuni siti. Prima di riusarle va chiesto a loro. La fonte è scritta su ogni riga.
+          </li>
         </ul>
         <h3>Che cosa va detto delle fonti</h3>
         <ul class="punti">
