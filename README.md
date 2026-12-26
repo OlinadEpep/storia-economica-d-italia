@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset=".github/immagini/testata-telefono.png">
-    <img src=".github/immagini/testata.png" width="100%" alt="Quanti stipendi servivano per comprare casa, anno per anno: 75 nel 1971, 148 nel 2007, 86 nel 2025. Sono stime per 90 m² e la paga netta di un operaio metalmeccanico.">
+    <source media="(max-width: 600px)" srcset="./.github/immagini/testata-telefono.png">
+    <img src="./.github/immagini/testata.png" width="100%" alt="Quanti stipendi servivano per comprare casa, anno per anno: 75 nel 1971, 148 nel 2007, 86 nel 2025. Sono stime per 90 m² e la paga netta di un operaio metalmeccanico.">
   </picture>
 </p>
 
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/immagini/anni.gif" width="100%" alt="Il sito mentre si scorrono gli anni dal 1950 al 2025: cambiano l'anno, gli stipendi che servono per una casa, il muro di mattoncini e il colore della pagina.">
+  <img src="./.github/immagini/anni.gif" width="100%" alt="Il sito mentre si scorrono gli anni dal 1950 al 2025: cambiano l'anno, gli stipendi che servono per una casa, il muro di mattoncini e il colore della pagina.">
 </p>
 
 <p align="center">Ogni barra è un anno, ogni mattoncino è uno stipendio, ogni decennio ha il suo colore.</p>
@@ -31,24 +31,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src=".github/immagini/un-anno.png" width="100%" alt="Una casa di 90 m² nel 1965 e nel 2025: 92 e 86 stipendi, disegnati come due muri di mattoncini. Sono stime.">
+      <img src="./.github/immagini/un-anno.png" width="100%" alt="Una casa di 90 m² nel 1965 e nel 2025: 92 e 86 stipendi, disegnati come due muri di mattoncini. Sono stime.">
       <h3>Scegliere un anno</h3>
       <p>Sei numeri accanto a quelli dell'ultimo anno: casa, monolocale, auto, inflazione, disoccupati e debito pubblico. Sotto trovi la paga e tutti gli altri dati.</p>
     </td>
     <td width="50%" valign="top">
-      <img src=".github/immagini/due-anni.png" width="100%" alt="Il 1985 e il 2015 a confronto: 80 e 115 stipendi per una casa di 90 m², sulla striscia di tutti gli anni.">
+      <img src="./.github/immagini/due-anni.png" width="100%" alt="Il 1985 e il 2015 a confronto: 80 e 115 stipendi per una casa di 90 m², sulla striscia di tutti gli anni. Sono stime, con la paga netta di un operaio metalmeccanico.">
       <h3>Confrontarne due</h3>
       <p>Gli stessi dati, uno accanto all'altro. Se tra i due anni è cambiato il modo di contare, c'è scritto.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src=".github/immagini/il-tuo-stipendio.png" width="100%" alt="La pagina «Quanto vale il tuo stipendio» con 1.500 euro netti al mese nel 2025.">
+      <img src="./.github/immagini/il-tuo-stipendio.png" width="100%" alt="La pagina «Quanto vale il tuo stipendio» con 1.500 euro netti al mese nel 2025.">
       <h3>Partire dal tuo stipendio</h3>
       <p>Scrivi quanto prendi e vedi quanto valeva la stessa cifra in ogni altro anno. L'importo resta sulla pagina: non viene salvato né spedito.</p>
     </td>
     <td width="50%" valign="top">
-      <img src=".github/immagini/nel-tempo.png" width="100%" alt="I minuti di lavoro per un chilo di pane: 48 nel 1949, 14 nel 1976, 19 nel 2025. Sono stime.">
+      <img src="./.github/immagini/nel-tempo.png" width="100%" alt="I minuti di lavoro per un chilo di pane: 48 nel 1949, 14 nel 1976, 19 nel 2025. Sono stime.">
       <h3>Seguire un prezzo</h3>
       <p>Casa, monolocale, auto e sette cibi, dal 1946 al 2025. Qui sopra, quanti minuti di lavoro servono per un chilo di pane.</p>
     </td>
@@ -67,7 +67,7 @@ Si divide il prezzo per lo stipendio. Ecco il conto di un operaio metalmeccanico
 | Prezzo della casa | 53.067.510&nbsp;lire | 136.350&nbsp;€ |
 | **Stipendi che servono** | **102** | **86** |
 
-La paga è quella del contratto nazionale, divisa in 13 mensilità. Il prezzo delle case è una stima in tutti gli anni, la paga netta dal 1986 in poi.
+La paga è quella del contratto nazionale, divisa in 13 mensilità. In questo esempio la paga del 1981 è un dato, mentre quella del 2025 e i due prezzi della casa sono stime.
 
 ## I dati
 
@@ -128,6 +128,7 @@ Il sito funziona, da computer e da telefono, ma non è ancora pubblicato. Per pu
 | Codice | [MIT](sito/LICENSE) |
 | Tabelle | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it), con le eccezioni qui sotto |
 | Prezzo delle case | Si può usare citando l'Agenzia delle Entrate, ma non vendere o cedere |
+| Prezzo delle auto | Da chiarire: le fonti non scrivono se si può riusare |
 | Deficit e interessi dal 1946 al 1979 | Si possono usare citando il Fondo monetario internazionale. Per usi commerciali serve un permesso |
 | Governi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it), come Wikipedia |
 | Carattere Archivo | [SIL Open Font License 1.1](sito/public/licenze/archivo.txt) |
