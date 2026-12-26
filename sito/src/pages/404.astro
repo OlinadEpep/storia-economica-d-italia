@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { PRIMO_ANNO, ULTIMO_ANNO } from '../lib/archivio.ts';
+import { NOME_SITO, percorso } from '../lib/sito.ts';
+---
+
+<Base titolo={`Pagina non trovata | ${NOME_SITO}`} descrizione="Questa pagina non esiste.">
+  <section class="campo">
+    <div class="contenuto pagina-testo">
+      <h1 class="titolo-pagina">Questa pagina non esiste</h1>
+      <p>Forse l’indirizzo è scritto male. Gli anni vanno dal {PRIMO_ANNO} al {ULTIMO_ANNO}: li trovi tutti qui sotto.</p>
+      <p><a class="pulsante" href={percorso('/')}>Vai all’ultimo anno</a></p>
+    </div>
+  </section>
+</Base>

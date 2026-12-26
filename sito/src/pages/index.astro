@@ -1,0 +1,11 @@
+---
+import Scheda from '../componenti/Scheda.tsx';
+import Base from '../layouts/Base.astro';
+import { ULTIMO_ANNO } from '../lib/archivio.ts';
+import { descrizioneAnno, titoloAnno } from '../lib/titoli.ts';
+---
+
+<Base titolo={titoloAnno(ULTIMO_ANNO)} descrizione={descrizioneAnno(ULTIMO_ANNO)} anno={ULTIMO_ANNO} sezione="anno" canonico="/" conScelte
+  anteprima={{ indirizzo: `/anteprime/${ULTIMO_ANNO}.png`, testo: descrizioneAnno(ULTIMO_ANNO) }}>
+  <Scheda client:load modo="anno" primo={ULTIMO_ANNO} secondo={ULTIMO_ANNO} />
+</Base>

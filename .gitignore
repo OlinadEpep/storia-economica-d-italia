@@ -1,0 +1,10 @@
+# Si rifanno da soli
+node_modules/
+__pycache__/
+*.pyc
+
+# Restano sul proprio computer
+.claude/settings.local.json
+.env*
+*.log
+.DS_Store

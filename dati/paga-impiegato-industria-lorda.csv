@@ -1,0 +1,81 @@
+anno,valore,unita,etichetta,fonte,nota
+1946,,,non disponibile,,Per il 1946 si conosce solo un indice di dicembre
+1947,23400,lire al mese,stima,istat-asi-1944-48,"Stipendio di ottobre a Milano, portato alla media dell'anno con l'indice Istat"
+1948,31360,lire al mese,stima,istat-asi-1944-48,"Stipendio di ottobre a Milano, portato alla media dell'anno con l'indice Istat"
+1949,31760,lire al mese,dato,istat-asi-1952,Stipendio mensile a Milano
+1950,31968,lire al mese,dato,istat-asi-1952,Stipendio mensile a Milano
+1951,35976,lire al mese,dato,istat-asi-1952,Stipendio mensile a Milano
+1952,37373,lire al mese,dato,istat-asi-1953,Stipendio mensile a Milano
+1953,38091,lire al mese,dato,istat-asi-1954,Paga annua divisa per 13; paga di Milano
+1954,40081,lire al mese,dato,istat-asi-1955,Paga annua divisa per 13; paga di Torino
+1955,41537,lire al mese,dato,istat-asi-1956,Paga annua divisa per 13; paga di Torino
+1956,44617,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1957,46128,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1958,48191,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1959,48857,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1960,51618,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1961,53403,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1962,56516,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1963,69035,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1964,76006,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1965,80329,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1966,83297,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1967,87627,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1968,89084,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1969,93982,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1970,113466,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1971,118365,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1972,123849,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Torino
+1973,146682,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1974,175297,lire al mese,dato,istat-annuari-lavoro,Minimo mensile della 3ª categoria impiegati
+1975,204249,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1976,251682,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1977,317655,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1978,364979,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1979,425558,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1980,527615,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1981,652237,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1982,757045,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1983,918169,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1984,1032144,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1985,1134651,lire al mese,dato,istat-sommario-1985-17.2,Dal contratto del 1973 operai e impiegati hanno le stesse categorie
+1986,1166000,lire al mese,stima,istat150-10.21,"Tra il 1985 e il 1990, con l'indice Istat delle paghe metalmeccaniche"
+1987,1244000,lire al mese,stima,istat150-10.21,"Tra il 1985 e il 1990, con l'indice Istat delle paghe metalmeccaniche"
+1988,1307000,lire al mese,stima,istat150-10.21,"Tra il 1985 e il 1990, con l'indice Istat delle paghe metalmeccaniche"
+1989,1382000,lire al mese,stima,istat150-10.21,"Tra il 1985 e il 1990, con l'indice Istat delle paghe metalmeccaniche"
+1990,1430442,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1991,1603529,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1992,1686908,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1993,1754395,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1994,1792986,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1995,1880848,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1996,1942913,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1997,2030343,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1998,2095312,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1999,2143510,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2000,2237822,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2001,2280345,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2002,1214.56,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2003,1239.82,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2004,1278.94,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2005,1303.22,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2006,1351.53,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2007,1384.19,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2008,1432.95,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2009,1477.57,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2010,1519.34,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2011,1557,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2012,1594,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2013,1626,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2014,1667,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2015,1713,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2016,1713,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2017,1715,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2018,1724,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2019,1738,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2020,1750,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2021,1768,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2022,1791,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2023,1864,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2024,1983,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2025,2049,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto

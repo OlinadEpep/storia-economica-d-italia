@@ -1,0 +1,13 @@
+---
+import MioStipendio from '../componenti/MioStipendio.tsx';
+import Base from '../layouts/Base.astro';
+import { ULTIMO_ANNO } from '../lib/archivio.ts';
+import { NOME_SITO } from '../lib/sito.ts';
+
+const descrizione = 'Scrivi il tuo stipendio: vedi quante paghe servono per una casa, un monolocale e un’auto, e quanto valeva negli altri anni.';
+---
+
+<Base titolo={`Quanto vale il tuo stipendio | ${NOME_SITO}`} {descrizione} sezione="stipendio" canonico="/il-tuo-stipendio/" conScelte
+  anteprima={{ indirizzo: `/anteprime/${ULTIMO_ANNO}.png`, testo: descrizione }}>
+  <MioStipendio client:load />
+</Base>

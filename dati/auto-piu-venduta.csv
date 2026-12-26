@@ -1,0 +1,81 @@
+anno,modello,versione,valore,unita,etichetta,fonte,nota
+1946,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1947,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1948,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1949,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1950,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1951,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1952,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1953,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1954,Fiat Topolino,,,,non disponibile,,Modello più venduto: stima. Prezzo del dopoguerra non trovato
+1955,Fiat Topolino,,,,non disponibile,,"Modello più venduto: stima. Prezzo non trovato. La Fiat 600, in vendita da marzo, costava 590.000 lire"
+1956,Fiat 600,600,621000,lire,stima,focus-fiat-600;dannatavintage-anni-60,Tra due listini: 590.000 lire nel marzo 1955 e 655.000 nel 1959-60
+1957,Fiat 600,600,630000,lire,stima,focus-fiat-600;dannatavintage-anni-60,Tra due listini: 590.000 lire nel marzo 1955 e 655.000 nel 1959-60
+1958,Fiat 600,600,655000,lire,stima,focus-fiat-600;dannatavintage-anni-60,Tra due listini: 590.000 lire nel marzo 1955 e 655.000 nel 1959-60
+1959,Fiat 600,600,655000,lire,stima,dannatavintage-anni-60;unita-1959-10-27,Listino in vigore fino all'autunno 1960. Nell'ottobre 1959 Fiat dichiara che il prezzo della 600 non cambia
+1960,Fiat 600,600 D,640000,lire,dato,dannatavintage-anni-60,"Listino della 600 D, uscita in autunno. Prima dell'autunno la 600 costava 655.000 lire"
+1961,Fiat 600,600 D,640000,lire,stima,dannatavintage-anni-60;dannatavintage-listino-1966,Stesso listino nel 1960 e nel novembre 1966
+1962,Fiat 600,600 D,640000,lire,stima,dannatavintage-anni-60;dannatavintage-listino-1966,Stesso listino nel 1960 e nel novembre 1966
+1963,Fiat 600,600 D,640000,lire,stima,dannatavintage-anni-60;dannatavintage-listino-1966,Stesso listino nel 1960 e nel novembre 1966
+1964,Fiat 500,500 D,474000,lire,stima,quattroruote-500;quotidiano-fiat-500,Tra due listini: 450.000 lire nel 1962 e 475.000 nel 1965
+1965,Fiat 500,500 F,475000,lire,dato,quotidiano-fiat-500,
+1966,Fiat 500,500,475000,lire,dato,dannatavintage-listino-1966,Listino di novembre
+1967,Fiat 500,500,475000,lire,stima,dannatavintage-listino-1966;motor1-fiat-500,Stesso listino nel 1966 e nel 1968
+1968,Fiat 500,500,475000,lire,dato,motor1-fiat-500,
+1969,Fiat 500,500,494000,lire,dato,dannatavintage-listino-1969,
+1970,Fiat 500,500,494000,lire,stima,dannatavintage-listino-1969;unita-1970-11-10,"Listino del 1969. L'aumento medio Fiat del 3,5% partì il 10 novembre 1970"
+1971,Fiat 500,500,511000,lire,stima,dannatavintage-listino-1969;unita-1970-11-10,"Listino del 1969 più l'aumento medio Fiat del 3,5% di novembre 1970"
+1972,Fiat 128,128 berlina,1125000,lire,stima,automoto-fiat-127;aci-fiat-128,Tra due listini: 1.000.000 di lire nel 1971 e 1.322.720 nel 1973
+1973,Fiat 128,128 berlina,1322720,lire,dato,aci-fiat-128,"La fonte lo indica come prezzo del 1972, ma comprende l'IVA del 12% in vigore dal 1° gennaio 1973"
+1974,Fiat 127,127 base,1521000,lire,stima,automoto-fiat-127;fiat-bilancio-1975;dannatavintage-listino-1977,"Tra due listini, 920.000 lire nel 1971 e 2.867.000 nel 1977, con l'aumento Fiat del 23,5% nel corso del 1975"
+1975,Fiat 127,127 base,1876000,lire,stima,automoto-fiat-127;fiat-bilancio-1975;dannatavintage-listino-1977,"Tra due listini, 920.000 lire nel 1971 e 2.867.000 nel 1977, con l'aumento Fiat del 23,5% nel corso del 1975"
+1976,Fiat 127,127 base,2308000,lire,stima,automoto-fiat-127;fiat-bilancio-1975;dannatavintage-listino-1977,"Tra due listini, 920.000 lire nel 1971 e 2.867.000 nel 1977, con l'aumento Fiat del 23,5% nel corso del 1975"
+1977,Fiat 127,127 base,2867000,lire,dato,dannatavintage-listino-1977,IVA compresa
+1978,Fiat 127,127 base,3207000,lire,stima,dannatavintage-listino-1977;unita-1979-02-15,Tra due listini: 2.867.000 lire nel 1977 e 3.504.600 nel febbraio 1979
+1979,Fiat 127,127 900 L 2 porte,3879300,lire,dato,unita-1979-02-15;autoblog-listini,Media di due listini dell'anno: 3.504.600 lire a febbraio (IVA compresa) e 4.254.000 più tardi
+1980,Fiat 127,127 900 L 2 porte,4492000,lire,stima,autoblog-listini;fiat-auto-1980,"Listino di fine 1979 aggiornato con l'aumento medio Fiat in Italia: +11,5% nel 1980"
+1981,Fiat 127,127 900 L 2 porte,5107000,lire,stima,autoblog-listini;fiat-auto-1981,"Prezzo del 1980 aggiornato con l'aumento medio Fiat in Italia: +13,7%"
+1982,Fiat 127,127 900 L 2 porte,5822000,lire,stima,autoblog-listini;fiat-auto-1982,Prezzo del 1981 aggiornato con l'aumento medio Fiat in Italia: +14%
+1983,Fiat Uno,Uno 45 3 porte,7344000,lire,dato,diario-fiat-uno,"6.120.000 lire più IVA del 20%, da gennaio"
+1984,Fiat Uno,Uno 45 3 porte,8476000,lire,stima,diario-fiat-uno;autoblog-listini,Tra due listini: 7.344.000 lire nel 1983 e 10.666.000 nel 1989
+1985,Fiat Uno,Uno 45 3 porte,9078000,lire,stima,diario-fiat-uno;autoblog-listini,Tra due listini: 7.344.000 lire nel 1983 e 10.666.000 nel 1989
+1986,Fiat Uno,Uno 45 3 porte,9499000,lire,stima,diario-fiat-uno;autoblog-listini,Tra due listini: 7.344.000 lire nel 1983 e 10.666.000 nel 1989
+1987,Fiat Uno,Uno 45 3 porte,9800000,lire,stima,diario-fiat-uno;autoblog-listini,Tra due listini: 7.344.000 lire nel 1983 e 10.666.000 nel 1989
+1988,Fiat Uno,Uno 45 3 porte,10145000,lire,stima,diario-fiat-uno;autoblog-listini,Tra due listini: 7.344.000 lire nel 1983 e 10.666.000 nel 1989
+1989,Fiat Uno,Uno 45 3 porte Sting,10666000,lire,dato,autoblog-listini,
+1990,Fiat Uno,Uno 45 3 porte,10911000,lire,stima,autoblog-listini;automoto-catalogo,Tra due listini: 10.666.000 lire nel 1989 e 11.377.000 nel 1992
+1991,Fiat Uno,Uno 45 3 porte,11194000,lire,stima,autoblog-listini;automoto-catalogo,Tra due listini: 10.666.000 lire nel 1989 e 11.377.000 nel 1992
+1992,Fiat Uno,Uno 45 3 porte Trend,11377000,lire,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino al 1992"
+1993,Fiat Uno,Uno 1.0 i.e. 3 porte Rap Up,14309000,lire,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino a novembre 1993"
+1994,Fiat Punto,Punto 55 3 porte,14936000,lire,stima,neifatti-fiat-punto;automoto-catalogo,Tra due listini: 14.350.000 lire al lancio (novembre 1993) e 16.551.000 a fine 1995
+1995,Fiat Punto,Punto 55 3 porte ED,16551000,lire,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino a dicembre 1995"
+1996,Fiat Punto,Punto 55 3 porte,16824000,lire,stima,automoto-catalogo,Tra due listini: 16.551.000 lire a fine 1995 e 17.250.000 nel 1999
+1997,Fiat Punto,Punto 55 3 porte,16970000,lire,stima,automoto-catalogo,Tra due listini: 16.551.000 lire a fine 1995 e 17.250.000 nel 1999
+1998,Fiat Punto,Punto 55 3 porte,17128000,lire,stima,automoto-catalogo,Tra due listini: 16.551.000 lire a fine 1995 e 17.250.000 nel 1999
+1999,Fiat Punto,Punto 1.2 3 porte,17700000,lire,dato,autoblog-listini,
+2000,Fiat Punto,Punto 1.2 3 porte,18400000,lire,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino a febbraio 2001"
+2001,Fiat Punto,Punto 1.2 3 porte,18565000,lire,stima,automoto-catalogo,Tra due listini: 18.400.000 lire a inizio 2001 e 9.980 euro nel 2003
+2002,Fiat Punto,Punto 1.2 3 porte,9780,euro,stima,automoto-catalogo,Tra due listini: 18.400.000 lire a inizio 2001 e 9.980 euro nel 2003
+2003,Fiat Punto,Punto 1.2 3 porte Feel,9980,euro,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino al 2003"
+2004,Fiat Punto,Punto 1.2 3 porte,10190,euro,stima,automoto-catalogo,Tra due listini: 9.980 euro nel 2003 e 10.700 a fine 2006
+2005,Fiat Punto,Punto 1.2 3 porte,10390,euro,stima,automoto-catalogo,Tra due listini: 9.980 euro nel 2003 e 10.700 a fine 2006
+2006,Fiat Punto,Punto 1.2 3 porte Actual,10700,euro,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino a gennaio 2007"
+2007,Fiat Punto,Grande Punto 1.2 3 porte,11550,euro,stima,automoto-catalogo,Listino della stessa versione nel 2008
+2008,Fiat Punto,Grande Punto 1.2 3 porte,11550,euro,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino al 2008"
+2009,Fiat Punto,Grande Punto 1.2 3 porte Actual,11600,euro,stima,automoto-catalogo,Listino della stessa versione nel 2011
+2010,Fiat Punto,Grande Punto 1.2 3 porte Actual,11600,euro,stima,automoto-catalogo,Listino della stessa versione nel 2011
+2011,Fiat Punto,Grande Punto 1.2 3 porte Actual,11600,euro,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino al 2011"
+2012,Fiat Panda,Panda 1.2 Pop,10200,euro,dato,alvolante-panda-2012,"Listino di lancio, dicembre 2011"
+2013,Fiat Panda,Panda 1.2 Pop,10660,euro,stima,alvolante-panda-2012;fiat-listino-panda-2017,Tra due listini: 10.200 euro nel 2012 e 11.300 nel giugno 2017
+2014,Fiat Panda,Panda 1.2 Pop,10810,euro,stima,alvolante-panda-2012;fiat-listino-panda-2017,Tra due listini: 10.200 euro nel 2012 e 11.300 nel giugno 2017
+2015,Fiat Panda,Panda 1.2 Pop,10940,euro,stima,alvolante-panda-2012;fiat-listino-panda-2017,Tra due listini: 10.200 euro nel 2012 e 11.300 nel giugno 2017
+2016,Fiat Panda,Panda 1.2 Pop,11060,euro,stima,alvolante-panda-2012;fiat-listino-panda-2017,Tra due listini: 10.200 euro nel 2012 e 11.300 nel giugno 2017
+2017,Fiat Panda,Panda 1.2 Pop,11300,euro,dato,fiat-listino-panda-2017,Listino ufficiale del 7 giugno 2017
+2018,Fiat Panda,Panda 1.2 Pop,11600,euro,stima,fiat-listino-panda-2017;automoto-panda-2020,Tra due listini: 11.300 euro nel giugno 2017 e 11.950 nel giugno 2020
+2019,Fiat Panda,Panda 1.2 Pop,11830,euro,stima,fiat-listino-panda-2017;automoto-panda-2020,Tra due listini: 11.300 euro nel giugno 2017 e 11.950 nel giugno 2020
+2020,Fiat Panda,Panda 1.2 Pop,11950,euro,dato,automoto-panda-2020,
+2021,Fiat Panda,Panda 1.2 Pop,11950,euro,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino a dicembre 2021"
+2022,Fiat Panda,Panda 1.0 Hybrid,14540,euro,stima,automoto-catalogo,La versione a benzina esce di listino. Tra due listini della ibrida: 13.900 euro nel 2021 e 15.500 nel 2023
+2023,Fiat Panda,Panda 1.0 Hybrid,15500,euro,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino a dicembre 2023"
+2024,Fiat Panda,Panda 1.0 Hybrid,15500,euro,dato,automoto-catalogo,"Ultimo listino della versione, in vendita fino a gennaio 2025"
+2025,Fiat Panda,Panda 1.0 Hybrid Pop,15950,euro,dato,automoto-catalogo,

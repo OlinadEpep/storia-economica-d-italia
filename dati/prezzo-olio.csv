@@ -1,0 +1,81 @@
+anno,valore,unita,etichetta,fonte,nota
+1946,406,lire al litro,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1947,582,lire al litro,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1948,508,lire al litro,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1949,583,lire al litro,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1950,453,lire al litro,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1951,522,lire al litro,dato,istat150-21.3,
+1952,457,lire al litro,dato,istat150-21.3,
+1953,485,lire al litro,dato,istat150-21.3,
+1954,473,lire al litro,dato,istat150-21.3,
+1955,549,lire al litro,dato,istat150-21.3,
+1956,807,lire al litro,dato,istat150-21.3,
+1957,686,lire al litro,dato,istat150-21.3,
+1958,594,lire al litro,dato,istat150-21.3,
+1959,607,lire al litro,dato,istat150-21.3,
+1960,618,lire al litro,dato,istat150-21.3,
+1961,614,lire al litro,dato,istat150-21.3,
+1962,635,lire al litro,dato,istat150-21.3,
+1963,817,lire al litro,dato,istat150-21.3,
+1964,740,lire al litro,dato,istat150-21.3,
+1965,773,lire al litro,dato,istat150-21.3,
+1966,828,lire al litro,dato,istat150-21.3,
+1967,749,lire al litro,dato,istat150-21.3,
+1968,739,lire al litro,dato,istat150-21.3,
+1969,729,lire al litro,dato,istat150-21.3,
+1970,731,lire al litro,dato,istat150-21.3,
+1971,743,lire al litro,dato,istat150-21.3,
+1972,760,lire al litro,dato,istat150-21.3,
+1973,925,lire al litro,dato,istat150-21.3,
+1974,1406,lire al litro,dato,istat150-21.3,
+1975,1726,lire al litro,dato,istat150-21.3,
+1976,1716,lire al litro,dato,istat150-21.3,
+1977,2249,lire al litro,dato,istat150-21.3,
+1978,2283,lire al litro,dato,istat150-21.3,
+1979,2369,lire al litro,dato,istat150-21.3,
+1980,2590,lire al litro,dato,istat150-21.3,
+1981,2871,lire al litro,dato,istat150-21.3,
+1982,3149,lire al litro,dato,istat150-21.3,
+1983,3458,lire al litro,dato,istat150-21.3,
+1984,3813,lire al litro,dato,istat150-21.3,
+1985,4211,lire al litro,dato,istat150-21.3,
+1986,4547,lire al litro,dato,istat150-21.3,
+1987,4450,lire al litro,dato,istat150-21.3,
+1988,4414,lire al litro,dato,istat150-21.3,
+1989,4850,lire al litro,dato,istat150-21.3,
+1990,5269,lire al litro,dato,istat150-21.3,
+1991,5745,lire al litro,dato,istat150-21.3,
+1992,5873,lire al litro,dato,istat150-21.3,
+1993,5865,lire al litro,dato,istat150-21.3,
+1994,6124,lire al litro,dato,istat150-21.3,
+1995,7153,lire al litro,dato,istat150-21.3,
+1996,9672,lire al litro,dato,istat150-21.3,
+1997,9412,lire al litro,dato,istat150-21.3,
+1998,7944,lire al litro,dato,istat150-21.3,
+1999,7447,lire al litro,dato,istat150-21.3,
+2000,7582,lire al litro,dato,istat150-21.3,
+2001,7365,lire al litro,dato,istat150-21.3,
+2002,3.83,euro al litro,dato,istat150-21.3,
+2003,3.84,euro al litro,dato,istat150-21.3,
+2004,3.96,euro al litro,dato,istat150-21.3,
+2005,4.05,euro al litro,dato,istat150-21.3,
+2006,4.87,euro al litro,dato,istat150-21.3,
+2007,4.95,euro al litro,dato,istat150-21.3,
+2008,4.84,euro al litro,dato,istat150-21.3,
+2009,4.65,euro al litro,dato,istat150-21.3,
+2010,4.51,euro al litro,dato,istat150-21.3,
+2011,4.72,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2012,4.95,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2013,5.06,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2014,5.11,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2015,5.14,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2016,5.2,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2017,5.34,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2018,5.49,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2019,5.46,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2020,5.58,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2021,5.58,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2022,6.58,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2023,7.59,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2024,7.65,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2025,7.78,euro al litro,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto

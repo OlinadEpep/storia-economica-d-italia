@@ -1,0 +1,15 @@
+---
+import NelTempo from '../../componenti/NelTempo.tsx';
+import Base from '../../layouts/Base.astro';
+import { PRIMO_ANNO, ULTIMO_ANNO } from '../../lib/archivio.ts';
+import { BENI, NOME_SITO } from '../../lib/sito.ts';
+
+export const getStaticPaths = () => BENI.map((b) => ({ params: { bene: b.id }, props: b }));
+const { id, titolo } = Astro.props;
+const descrizione = `${titolo}: quanto costa in lavoro e in euro di oggi, anno per anno dal ${PRIMO_ANNO} al ${ULTIMO_ANNO}.`;
+---
+
+<Base titolo={`${titolo} dal ${PRIMO_ANNO} al ${ULTIMO_ANNO} | ${NOME_SITO}`} {descrizione} sezione="tempo" canonico={`/nel-tempo/${id}/`} conScelte
+  anteprima={{ indirizzo: `/anteprime/${ULTIMO_ANNO}.png`, testo: descrizione }}>
+  <NelTempo client:load bene={id} />
+</Base>

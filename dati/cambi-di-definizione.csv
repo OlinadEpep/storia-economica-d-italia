@@ -1,0 +1,94 @@
+serie,anno,che_cosa_cambia
+casa-prezzo-al-metro,1966,Fino al 1965 l'indice dei prezzi è stimato dai costi di costruzione; dal 1966 dai prezzi delle case
+casa-prezzo-al-metro,1971,Fino al 1970 l'indice BIS usa uno studio della Banca d'Italia; dal 1971 usa l'indice storico della Banca d'Italia
+casa-prezzo-al-metro,1990,"Dal 1990 l'indice BIS usa i prezzi di tutte le abitazioni, nuove ed esistenti"
+casa-prezzo-al-metro,2012,"Fino al 2011 stima con l'indice BIS dei prezzi delle case; dal 2012 valore medio delle case vendute, Agenzia delle Entrate"
+debito-pubblico,1995,"Cambia la fonte: per il 1995 la serie precedente dava 119,8 invece di 119,1"
+deficit,1968,"Fino al 1967 solo lo Stato centrale; dal 1968 tutte le amministrazioni pubbliche, compresi gli enti locali"
+deficit,1980,"Cambia la fonte: per il 1980 la serie precedente dava 7 invece di 6,8"
+deficit,1995,"Cambia la fonte: per il 1995 la serie precedente dava 7,1 invece di 7,2"
+disoccupati,1977,Dal 1959 al 1976 dati ricostruiti da Istat; dal 1977 dati rilevati
+disoccupati,1993,Fino al 1992 sono compresi i quattordicenni; dal 1993 si parte da 15 anni
+disoccupati,2004,Dal 2004 i disoccupati sono le persone di 15-74 anni
+disoccupati,2009,Dal 2009 serie ricostruita con la definizione europea attuale
+emigrati,2011,Fino al 2008 dati Istat; dal 2011 dati Eurostat sui cittadini italiani
+inflazione,1955,Fino al 1954 prezzi per le famiglie di operai e impiegati; dal 1955 prezzi per l'intera collettività
+interessi-sul-debito,1968,"Fino al 1967 solo lo Stato centrale; dal 1968 tutte le amministrazioni pubbliche, compresi gli enti locali"
+interessi-sul-debito,1980,"Cambia la fonte: per il 1980 la serie precedente dava 4,4 invece di 4,3"
+occupati,1977,Dal 1959 al 1976 dati ricostruiti da Istat; dal 1977 dati rilevati
+occupati,1993,Fino al 1992 sono compresi i quattordicenni; dal 1993 si parte da 15 anni
+occupati,2004,Dal 2004 serie ricostruita con le definizioni attuali
+ore-impiegato-industria,1967,Fino al 1966 giornate lavorate per 8 ore; dal 1967 orario settimanale del contratto
+ore-impiegato-industria,2005,Fino al 2004 ore calcolate; dal 2005 ore pubblicate da Istat per contratto
+ore-operaio-metalmeccanico,1967,Fino al 1966 giornate lavorate per 8 ore; dal 1967 orario settimanale del contratto
+ore-operaio-metalmeccanico,2005,Fino al 2004 ore calcolate; dal 2005 ore pubblicate da Istat per contratto
+paga-commesso-lorda,1976,Fino al 1975 paga di Roma; dal 1976 paga uguale in tutta Italia
+paga-commesso-lorda,1990,Fino al 1985 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-commesso-lorda,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-commesso-netta,1976,Fino al 1975 paga di Roma; dal 1976 paga uguale in tutta Italia
+paga-commesso-netta,1990,Fino al 1985 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-commesso-netta,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat
+paga-commesso-netta,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-conducente-tram-lorda,1986,Fino al 1985 paga di Roma
+paga-conducente-tram-lorda,1990,Fino al 1985 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-conducente-tram-lorda,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-conducente-tram-netta,1986,Fino al 1985 paga di Roma
+paga-conducente-tram-netta,1990,Fino al 1985 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-conducente-tram-netta,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat
+paga-conducente-tram-netta,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-funzionario-ministeri-lorda,1956,Da luglio 1956 la qualifica di partenza passa da vicesegretario a consigliere
+paga-funzionario-ministeri-lorda,1990,Fino al 1984 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-funzionario-ministeri-lorda,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-funzionario-ministeri-netta,1956,Da luglio 1956 la qualifica di partenza passa da vicesegretario a consigliere
+paga-funzionario-ministeri-netta,1990,Fino al 1984 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-funzionario-ministeri-netta,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat
+paga-funzionario-ministeri-netta,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-impiegato-industria-lorda,1954,Fino al 1953 paga di Milano; dal 1954 paga di Torino
+paga-impiegato-industria-lorda,1973,Fino al 1972 paga di Torino; dal 1973 paga uguale in tutta Italia
+paga-impiegato-industria-lorda,1975,Dal contratto del 1973 operai e impiegati hanno le stesse categorie: dal 1975 al 1985 le due paghe coincidono
+paga-impiegato-industria-lorda,1990,Fino al 1985 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-impiegato-industria-lorda,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-impiegato-industria-netta,1954,Fino al 1953 paga di Milano; dal 1954 paga di Torino
+paga-impiegato-industria-netta,1973,Fino al 1972 paga di Torino; dal 1973 paga uguale in tutta Italia
+paga-impiegato-industria-netta,1975,Dal contratto del 1973 operai e impiegati hanno le stesse categorie: dal 1975 al 1985 le due paghe coincidono
+paga-impiegato-industria-netta,1990,Fino al 1985 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-impiegato-industria-netta,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat
+paga-impiegato-industria-netta,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-impiegato-ministeri-lorda,1970,Da luglio 1970 la qualifica passa da applicato a coadiutore
+paga-impiegato-ministeri-lorda,1990,Fino al 1984 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-impiegato-ministeri-lorda,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-impiegato-ministeri-netta,1970,Da luglio 1970 la qualifica passa da applicato a coadiutore
+paga-impiegato-ministeri-netta,1990,Fino al 1984 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-impiegato-ministeri-netta,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat
+paga-impiegato-ministeri-netta,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-operaio-metalmeccanico-lorda,1973,Fino al 1972 paga di Torino; dal 1973 paga uguale in tutta Italia
+paga-operaio-metalmeccanico-lorda,1975,Dal contratto del 1973 operai e impiegati hanno le stesse categorie: dal 1975 al 1985 le due paghe coincidono
+paga-operaio-metalmeccanico-lorda,1990,Fino al 1985 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-operaio-metalmeccanico-lorda,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+paga-operaio-metalmeccanico-netta,1973,Fino al 1972 paga di Torino; dal 1973 paga uguale in tutta Italia
+paga-operaio-metalmeccanico-netta,1975,Dal contratto del 1973 operai e impiegati hanno le stesse categorie: dal 1975 al 1985 le due paghe coincidono
+paga-operaio-metalmeccanico-netta,1990,Fino al 1985 e dal 1990 le tavole Istat usano categorie diverse: il livello non è confrontabile con precisione
+paga-operaio-metalmeccanico-netta,2000,Dal 2000 le trattenute sono quelle calcolate da Eurostat
+paga-operaio-metalmeccanico-netta,2011,Dal 2011 la paga del 2010 è aggiornata con l'indice Istat del contratto
+pensione-media,1975,Fino al 1974 dati dei principali enti che pagano le pensioni; dal 1975 indagine Istat
+pensione-media,1997,Fino al 1996 indagine Istat; dal 1997 archivio Inps dei pensionati
+pensioni-numero,1975,Fino al 1974 dati dei principali enti che pagano le pensioni; dal 1975 indagine Istat
+pensioni-numero,1997,Fino al 1996 indagine Istat; dal 1997 archivio Inps dei pensionati
+pil,1995,"Cambia la fonte: per il 1995 la serie precedente dava una cifra più bassa dello 0,6%"
+pressione-fiscale,1995,"Cambia la fonte: per il 1995 la serie precedente dava 41,2 invece di 40,2"
+prezzo-caffe,2011,Fino al 2010 prezzo medio rilevato; dal 2011 prezzo del 2010 aggiornato con l'indice Istat del prodotto
+prezzo-carne,2011,Fino al 2010 prezzo medio rilevato; dal 2011 prezzo del 2010 aggiornato con l'indice Istat del prodotto
+prezzo-latte,2011,Fino al 2010 prezzo medio rilevato; dal 2011 prezzo del 2010 aggiornato con l'indice Istat del prodotto
+prezzo-olio,1951,Fino al 1950 media tra prezzo di tessera e prezzo libero; dal 1951 solo prezzo libero
+prezzo-olio,2011,Fino al 2010 prezzo medio rilevato; dal 2011 prezzo del 2010 aggiornato con l'indice Istat del prodotto
+prezzo-pane,1950,Fino al 1949 media tra prezzo di tessera e prezzo libero; dal 1950 solo prezzo libero
+prezzo-pane,2011,Fino al 2010 prezzo medio rilevato; dal 2011 prezzo del 2010 aggiornato con l'indice Istat del prodotto
+prezzo-pasta,1950,Fino al 1949 media tra prezzo di tessera e prezzo libero; dal 1950 solo prezzo libero
+prezzo-pasta,2011,Fino al 2010 prezzo medio rilevato; dal 2011 prezzo del 2010 aggiornato con l'indice Istat del prodotto
+prezzo-zucchero,1951,Fino al 1950 media tra prezzo di tessera e prezzo libero; dal 1951 solo prezzo libero
+prezzo-zucchero,2011,Fino al 2010 prezzo medio rilevato; dal 2011 prezzo del 2010 aggiornato con l'indice Istat del prodotto
+rimpatriati,2011,Fino al 2008 dati Istat; dal 2011 dati Eurostat sui cittadini italiani
+scioperi,1975,Dal 1975 sono esclusi gli scioperi estranei al rapporto di lavoro
+stranieri-residenti,1998,Fino al 1991 stranieri contati dal censimento di ottobre; dal 1998 residenti al 1° gennaio
+stranieri-residenti,2001,Nel 2001 stranieri contati dal censimento di ottobre; negli anni vicini residenti al 1° gennaio
+stranieri-residenti,2002,Nel 2001 stranieri contati dal censimento di ottobre; dal 2002 residenti al 1° gennaio

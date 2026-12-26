@@ -1,0 +1,81 @@
+anno,valore,unita,etichetta,fonte,nota
+1946,357,lire al kg,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1947,382,lire al kg,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1948,364,lire al kg,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1949,271,lire al kg,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1950,262,lire al kg,dato,istat150-21.3,Media tra prezzo di tessera e prezzo libero
+1951,264,lire al kg,dato,istat150-21.3,
+1952,264,lire al kg,dato,istat150-21.3,
+1953,263,lire al kg,dato,istat150-21.3,
+1954,264,lire al kg,dato,istat150-21.3,
+1955,264,lire al kg,dato,istat150-21.3,
+1956,259,lire al kg,dato,istat150-21.3,
+1957,249,lire al kg,dato,istat150-21.3,
+1958,250,lire al kg,dato,istat150-21.3,
+1959,249,lire al kg,dato,istat150-21.3,
+1960,233,lire al kg,dato,istat150-21.3,
+1961,204,lire al kg,dato,istat150-21.3,
+1962,209,lire al kg,dato,istat150-21.3,
+1963,216,lire al kg,dato,istat150-21.3,
+1964,220,lire al kg,dato,istat150-21.3,
+1965,231,lire al kg,dato,istat150-21.3,
+1966,240,lire al kg,dato,istat150-21.3,
+1967,240,lire al kg,dato,istat150-21.3,
+1968,240,lire al kg,dato,istat150-21.3,
+1969,241,lire al kg,dato,istat150-21.3,
+1970,242,lire al kg,dato,istat150-21.3,
+1971,252,lire al kg,dato,istat150-21.3,
+1972,257,lire al kg,dato,istat150-21.3,
+1973,260,lire al kg,dato,istat150-21.3,
+1974,314,lire al kg,dato,istat150-21.3,
+1975,416,lire al kg,dato,istat150-21.3,
+1976,481,lire al kg,dato,istat150-21.3,
+1977,581,lire al kg,dato,istat150-21.3,
+1978,640,lire al kg,dato,istat150-21.3,
+1979,712,lire al kg,dato,istat150-21.3,
+1980,823,lire al kg,dato,istat150-21.3,
+1981,914,lire al kg,dato,istat150-21.3,
+1982,1093,lire al kg,dato,istat150-21.3,
+1983,1197,lire al kg,dato,istat150-21.3,
+1984,1253,lire al kg,dato,istat150-21.3,
+1985,1282,lire al kg,dato,istat150-21.3,
+1986,1299,lire al kg,dato,istat150-21.3,
+1987,1330,lire al kg,dato,istat150-21.3,
+1988,1367,lire al kg,dato,istat150-21.3,
+1989,1394,lire al kg,dato,istat150-21.3,
+1990,1440,lire al kg,dato,istat150-21.3,
+1991,1602,lire al kg,dato,istat150-21.3,
+1992,1632,lire al kg,dato,istat150-21.3,
+1993,1760,lire al kg,dato,istat150-21.3,
+1994,1858,lire al kg,dato,istat150-21.3,
+1995,2051,lire al kg,dato,istat150-21.3,
+1996,2181,lire al kg,dato,istat150-21.3,
+1997,2118,lire al kg,dato,istat150-21.3,
+1998,2011,lire al kg,dato,istat150-21.3,
+1999,1937,lire al kg,dato,istat150-21.3,
+2000,1917,lire al kg,dato,istat150-21.3,
+2001,1931,lire al kg,dato,istat150-21.3,
+2002,1.01,euro al kg,dato,istat150-21.3,
+2003,1.01,euro al kg,dato,istat150-21.3,
+2004,1.02,euro al kg,dato,istat150-21.3,
+2005,1.01,euro al kg,dato,istat150-21.3,
+2006,0.99,euro al kg,dato,istat150-21.3,
+2007,0.98,euro al kg,dato,istat150-21.3,
+2008,0.98,euro al kg,dato,istat150-21.3,
+2009,0.96,euro al kg,dato,istat150-21.3,
+2010,0.96,euro al kg,dato,istat150-21.3,
+2011,1.05,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2012,1.14,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2013,1.15,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2014,1.11,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2015,1.06,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2016,1.04,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2017,1.04,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2018,1.03,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2019,1.03,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2020,1.04,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2021,1.05,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2022,1.24,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2023,1.69,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2024,1.54,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto
+2025,1.4,euro al kg,stima,istat-sdmx-167_747,Prezzo del 2010 aggiornato con l'indice Istat del prodotto

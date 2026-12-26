@@ -1,0 +1,142 @@
+/* Archivo in due larghezze: normale per il testo, larga per le cifre. */
+@font-face {
+  font-family: 'Archivo';
+  src: url('@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-stretch: 100%;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Archivo Largo';
+  src: url('@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-stretch: 125%;
+  font-display: swap;
+}
+
+@property --campo {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #0b6167;
+}
+
+@layer base, struttura, pezzi, stati;
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+    --carta: #ffffff;
+    --velo: #f1f3f6;
+    --filo: #d9dde3;
+    --testo: #14171c;
+    --testo-2: #535a65;
+    --collegamento: var(--campo);
+
+    --campo: #0b6167;
+    --sul-campo: #ffffff;
+    --sul-campo-2: rgb(255 255 255 / 0.86);
+    --filo-campo: rgb(255 255 255 / 0.28);
+
+    --margine: clamp(1.25rem, 4vw, 3rem);
+    --larghezza: 75rem;
+    --colonne: minmax(0, 1fr) minmax(0, 1fr);
+    --spazio-colonne: 1.25rem;
+
+    transition: --campo 0.35s ease-out;
+  }
+  :root[data-decennio='1940'] { --campo: #2d6049; }
+  :root[data-decennio='1950'] { --campo: #1a6594; }
+  :root[data-decennio='1960'] { --campo: #b3271c; }
+  :root[data-decennio='1970'] { --campo: #865700; }
+  :root[data-decennio='1980'] { --campo: #a3205f; }
+  :root[data-decennio='1990'] { --campo: #6a3a9e; }
+  :root[data-decennio='2000'] { --campo: #1f50a8; }
+  :root[data-decennio='2010'] { --campo: #56650f; }
+  :root[data-decennio='2020'] { --campo: #0b6167; }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --carta: #14171c;
+      --velo: #1f242b;
+      --filo: #343b45;
+      --testo: #eceef1;
+      --testo-2: #a7aebb;
+      --collegamento: #ffffff;
+    }
+  }
+  @media (min-width: 52rem) {
+    :root {
+      --colonne: minmax(12rem, 4fr) minmax(0, 6fr) minmax(0, 6fr);
+      --spazio-colonne: 2.5rem;
+    }
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    margin: 0;
+    background: var(--carta);
+    color: var(--testo);
+    font-family: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, p, ul, ol, dl, dd, figure {
+    margin: 0;
+    padding: 0;
+  }
+  ul, ol {
+    list-style: none;
+  }
+  h1, h2, h3 {
+    font-weight: 600;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  p, li, dd {
+    text-wrap: pretty;
+  }
+  a {
+    color: inherit;
+    text-decoration-thickness: 0.07em;
+    text-underline-offset: 0.18em;
+  }
+  a:hover {
+    text-decoration-thickness: 0.14em;
+  }
+  button, select, input {
+    font: inherit;
+    color: inherit;
+  }
+  button, select, a, summary, [role='slider'] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    cursor: pointer;
+  }
+  svg {
+    display: block;
+  }
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after, :root {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

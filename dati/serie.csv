@@ -1,0 +1,48 @@
+serie,nome,campo,che_cosa_misura,primo_anno,ultimo_anno,dati,stime,non_disponibili
+casa-prezzo-al-metro,Prezzo delle case,Potere d'acquisto,"Quanto costa in media un metro quadrato di un'abitazione venduta in Italia. Moltiplicato per 90 dà la casa, per 30 il monolocale.",1946,2025,0,80,0
+auto-piu-venduta,Auto più venduta,Potere d'acquisto,Il modello di auto nuova più venduto in Italia e il prezzo di listino della sua versione base.,1956,2025,26,44,10
+paga-operaio-metalmeccanico-lorda,Paga lorda: operaio metalmeccanico,Potere d'acquisto,"Paga mensile di un operaio qualificato metalmeccanico secondo il contratto nazionale, prima di contributi e imposte. È la paga di un anno divisa per 13, senza straordinari e premi.",1947,2025,46,33,1
+paga-operaio-metalmeccanico-netta,Paga netta: operaio metalmeccanico,Potere d'acquisto,"La stessa paga dopo contributi e imposte, per chi non ha familiari a carico.",1947,2025,25,54,1
+paga-impiegato-industria-lorda,Paga lorda: impiegato dell'industria,Potere d'acquisto,"Paga mensile di un impiegato d'ordine dell'industria metalmeccanica secondo il contratto nazionale, prima di contributi e imposte. È la paga di un anno divisa per 13, senza straordinari e premi.",1947,2025,58,21,1
+paga-impiegato-industria-netta,Paga netta: impiegato dell'industria,Potere d'acquisto,"La stessa paga dopo contributi e imposte, per chi non ha familiari a carico.",1947,2025,32,47,1
+paga-commesso-lorda,Paga lorda: commesso,Potere d'acquisto,"Paga mensile di un commesso di un negozio di alimentari secondo il contratto nazionale, prima di contributi e imposte. È la paga di un anno divisa per 13, senza straordinari e premi.",1947,2025,57,22,1
+paga-commesso-netta,Paga netta: commesso,Potere d'acquisto,"La stessa paga dopo contributi e imposte, per chi non ha familiari a carico.",1947,2025,31,48,1
+paga-conducente-tram-lorda,Paga lorda: conducente di tram,Potere d'acquisto,"Paga mensile di un conducente di tram e autobus secondo il contratto nazionale, prima di contributi e imposte. È la paga di un anno divisa per 13, senza straordinari e premi.",1947,2025,54,25,1
+paga-conducente-tram-netta,Paga netta: conducente di tram,Potere d'acquisto,"La stessa paga dopo contributi e imposte, per chi non ha familiari a carico.",1947,2025,33,46,1
+paga-impiegato-ministeri-lorda,Paga lorda: impiegato dei ministeri,Potere d'acquisto,"Paga mensile di un impiegato dei ministeri secondo il contratto nazionale, prima di contributi e imposte. È la paga di un anno divisa per 13, senza straordinari e premi.",1946,2025,40,40,0
+paga-impiegato-ministeri-netta,Paga netta: impiegato dei ministeri,Potere d'acquisto,"La stessa paga dopo contributi e imposte, per chi non ha familiari a carico.",1946,2025,0,80,0
+paga-funzionario-ministeri-lorda,Paga lorda: funzionario dei ministeri,Potere d'acquisto,"Paga mensile di un funzionario dei ministeri secondo il contratto nazionale, prima di contributi e imposte. È la paga di un anno divisa per 13, senza straordinari e premi.",1946,2025,40,40,0
+paga-funzionario-ministeri-netta,Paga netta: funzionario dei ministeri,Potere d'acquisto,"La stessa paga dopo contributi e imposte, per chi non ha familiari a carico.",1946,2025,0,80,0
+ore-operaio-metalmeccanico,Ore di lavoro: operaio metalmeccanico,Potere d'acquisto,"Ore di lavoro all'anno previste dal contratto, tolte ferie, festività e permessi. Servono a calcolare i minuti di lavoro.",1947,2025,7,72,1
+ore-impiegato-industria,Ore di lavoro: impiegato dell'industria,Potere d'acquisto,"Ore di lavoro all'anno previste dal contratto, tolte ferie, festività e permessi. Servono a calcolare i minuti di lavoro.",1947,2025,7,72,1
+ore-commesso,Ore di lavoro: commesso,Potere d'acquisto,"Ore di lavoro all'anno previste dal contratto, tolte ferie, festività e permessi. Servono a calcolare i minuti di lavoro.",2005,2025,7,14,59
+ore-conducente-tram,Ore di lavoro: conducente di tram,Potere d'acquisto,"Ore di lavoro all'anno previste dal contratto, tolte ferie, festività e permessi. Servono a calcolare i minuti di lavoro.",2005,2025,7,14,59
+ore-impiegato-ministeri,Ore di lavoro: impiegato dei ministeri,Potere d'acquisto,"Ore di lavoro all'anno previste dal contratto, tolte ferie, festività e permessi. Servono a calcolare i minuti di lavoro.",2005,2025,7,14,59
+ore-funzionario-ministeri,Ore di lavoro: funzionario dei ministeri,Potere d'acquisto,"Ore di lavoro all'anno previste dal contratto, tolte ferie, festività e permessi. Servono a calcolare i minuti di lavoro.",2005,2025,7,14,59
+valore-della-moneta,Valore della moneta,Prezzi,"Per quanto moltiplicare un importo di quell'anno per riportarlo al valore del 2025. Un importo in lire va poi diviso per 1936,27 per averlo in euro.",1946,2025,80,0,0
+inflazione,Inflazione,Prezzi,Di quanto sono cambiati in media i prezzi al consumo rispetto all'anno prima.,1946,2025,80,0,0
+prezzo-pane,Pane,Prezzi,Prezzo medio in Italia di un chilo di pane.,1946,2025,65,15,0
+prezzo-pasta,Pasta,Prezzi,Prezzo medio in Italia di un chilo di pasta.,1946,2025,65,15,0
+prezzo-latte,Latte,Prezzi,Prezzo medio in Italia di un litro di latte.,1946,2025,65,15,0
+prezzo-carne,Carne,Prezzi,Prezzo medio in Italia di un chilo di carne bovina.,1946,2025,65,15,0
+prezzo-olio,Olio,Prezzi,Prezzo medio in Italia di un litro di olio di oliva.,1946,2025,65,15,0
+prezzo-zucchero,Zucchero,Prezzi,Prezzo medio in Italia di un chilo di zucchero.,1946,2025,65,15,0
+prezzo-caffe,Caffè,Prezzi,Prezzo medio in Italia di un chilo di caffè tostato.,1948,2025,63,15,2
+debito-pubblico,Debito pubblico,Conti dello Stato,"Quanto devono Stato, regioni, comuni ed enti pubblici, in rapporto a ciò che il Paese produce in un anno (il PIL).",1946,2025,80,0,0
+debito-pubblico-importo,"Debito pubblico, importo",Conti dello Stato,"Il debito pubblico a fine anno, nella moneta dell'epoca.",1946,2025,80,0,0
+deficit,Deficit,Conti dello Stato,"Di quanto le spese pubbliche superano le entrate nell'anno, in rapporto al PIL. Fino al 1967 riguarda solo lo Stato centrale, poi tutte le amministrazioni pubbliche.",1946,2025,80,0,0
+interessi-sul-debito,Interessi sul debito,Conti dello Stato,"Quanto si paga di interessi sul debito pubblico nell'anno, in rapporto al PIL. Fino al 1967 riguarda solo lo Stato centrale, poi tutte le amministrazioni pubbliche.",1946,2025,80,0,0
+pressione-fiscale,Tasse e contributi,Conti dello Stato,"Il totale di imposte e contributi sociali, in rapporto al PIL.",1980,2025,46,0,34
+pil,PIL,Conti dello Stato,"Il valore dei beni e dei servizi prodotti in Italia nell'anno, ai prezzi di quell'anno.",1946,2025,80,0,0
+crescita-pil,Crescita del PIL,Conti dello Stato,"Di quanto è cambiata la produzione del Paese rispetto all'anno prima, tolto l'effetto dei prezzi.",1946,2025,80,0,0
+occupati,Occupati,Lavoro,Quante persone lavorano.,1959,2025,67,0,13
+disoccupati,Disoccupati,Lavoro,"Quante persone cercano lavoro senza trovarlo, ogni 100 che lavorano o cercano lavoro.",1959,2025,67,0,13
+scioperi,Scioperi,Lavoro,Ore di lavoro non svolte nell'anno per scioperi.,1949,2009,61,0,19
+residenti,Residenti,Popolazione,Quante persone risiedono in Italia al 1° gennaio.,1946,2025,80,0,0
+nati,Nati,Popolazione,Quanti bambini sono nati nell'anno.,1946,2025,80,0,0
+morti,Morti,Popolazione,Quante persone sono morte nell'anno.,1946,2025,80,0,0
+emigrati,Italiani partiti,Popolazione,Quanti italiani si sono trasferiti all'estero nell'anno.,1946,2024,75,0,5
+rimpatriati,Italiani tornati,Popolazione,Quanti italiani sono tornati a vivere in Italia nell'anno.,1946,2024,75,0,5
+stranieri-residenti,Stranieri residenti,Immigrazione,Quante persone con cittadinanza straniera risiedono in Italia.,1981,2025,30,0,50
+pensioni-numero,Pensioni pagate,Pensioni,Quante pensioni sono pagate a fine anno. Una persona può riceverne più di una.,1951,2023,55,0,25
+pensione-media,Pensione media,Pensioni,"Importo medio di una pensione in un anno, prima delle imposte.",1951,2023,55,0,25

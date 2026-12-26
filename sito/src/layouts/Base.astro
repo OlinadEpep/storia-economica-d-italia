@@ -1,0 +1,150 @@
+---
+// La cornice di ogni pagina: intestazione, piè di pagina e quello che serve ai motori di ricerca e alle anteprime.
+import '../stili/sito.css';
+import '../stili/pezzi.css';
+import carattere from '@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2?url';
+import { ANNI, ULTIMO_ANNO } from '../lib/archivio.ts';
+import { INDIRIZZO_PROGETTO, NOME_SITO, colore, decennio, percorso } from '../lib/sito.ts';
+
+interface Props {
+  titolo: string;
+  descrizione: string;
+  /** L'anno che dà il colore alla pagina. */
+  anno?: number;
+  /** La voce del menu da segnare come attuale. */
+  sezione?: 'anno' | 'confronto' | 'stipendio' | 'tempo' | 'dati';
+  /** L'immagine che compare quando si manda il link in una chat. */
+  anteprima?: { indirizzo: string; testo: string };
+  /** L'indirizzo principale, se la stessa pagina si apre da più indirizzi. */
+  canonico?: string;
+  /** Vero se la pagina legge delle scelte dal suo indirizzo. */
+  conScelte?: boolean;
+}
+const { titolo, descrizione, anno = ULTIMO_ANNO, sezione, anteprima, canonico, conScelte = false } = Astro.props;
+
+const voci = [
+  { id: 'anno', dove: '/', lungo: 'Un anno', corto: 'Anno' },
+  { id: 'confronto', dove: '/confronto/', lungo: 'Due anni a confronto', corto: 'Confronto' },
+  { id: 'stipendio', dove: '/il-tuo-stipendio/', lungo: 'Il tuo stipendio', corto: 'Stipendio' },
+  { id: 'tempo', dove: '/nel-tempo/casa/', lungo: 'Nel tempo', corto: 'Nel tempo' },
+  { id: 'dati', dove: '/dati/', lungo: 'Dati e fonti', corto: 'Dati' },
+];
+const assoluto = (p: string) => (Astro.site ? new URL(percorso(p), Astro.site).href : undefined);
+const decenni = [...new Set(ANNI.map(decennio))].map((d) => ANNI.filter((a) => decennio(a) === d));
+---
+
+<!doctype html>
+<html lang="it" data-decennio={decennio(anno)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{titolo}</title>
+    <meta name="description" content={descrizione} />
+    <meta name="theme-color" content={colore(anno)} />
+    <link rel="preload" as="font" type="font/woff2" href={carattere} crossorigin />
+    <link rel="icon" type="image/svg+xml" href={percorso('/icona.svg')} />
+    {canonico && assoluto(canonico) && <link rel="canonical" href={assoluto(canonico)} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:site_name" content={NOME_SITO} />
+    <meta property="og:title" content={titolo} />
+    <meta property="og:description" content={descrizione} />
+    {
+      anteprima && assoluto(anteprima.indirizzo) && (
+        <>
+          <meta property="og:image" content={assoluto(anteprima.indirizzo)} />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta property="og:image:alt" content={anteprima.testo} />
+          <meta name="twitter:card" content="summary_large_image" />
+        </>
+      )
+    }
+    {
+      conScelte && (
+        <script is:inline>
+          // Se l'indirizzo contiene delle scelte, aspetta che la pagina le abbia lette prima di mostrarsi.
+          if (location.search) {
+            document.documentElement.classList.add('attesa');
+            setTimeout(function () {
+              document.documentElement.classList.remove('attesa');
+            }, 2500);
+          }
+        </script>
+      )
+    }
+  </head>
+  <body>
+    <a class="salta" href="#contenuto">Vai al contenuto</a>
+    <header class="campo testata">
+      <div class="contenuto testata-riga">
+        <a class="nome-sito" href={percorso('/')} data-porta translate="no">{NOME_SITO}</a>
+        <nav aria-label="Sezioni">
+          <ul>
+            {
+              voci.map((v) => (
+                <li>
+                  <a href={percorso(v.dove)} data-porta aria-current={v.id === sezione ? 'page' : undefined}>
+                    <span class="solo-largo">{v.lungo}</span>
+                    <span class="solo-stretto">{v.corto}</span>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenuto" tabindex="-1"><slot /></main>
+    <footer class="piede">
+      <div class="contenuto">
+        <nav aria-label="Tutti gli anni">
+          <h2>Tutti gli anni</h2>
+          <ul class="tutti-gli-anni">
+            {
+              decenni.map((anni) => (
+                <li>
+                  {anni.map((a) => (
+                    <a href={percorso(`/${a}/`)} data-porta>
+                      {a}
+                    </a>
+                  ))}
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+        <p>
+          I dati vengono da Istat, Eurostat, Banca d’Italia, Fondo monetario, Banca dei regolamenti internazionali e Agenzia delle Entrate. I
+          prezzi delle auto vengono da listini, riviste e siti del settore. <a href={percorso('/dati/')} data-porta>Tutte le fonti, i conti e le tabelle da scaricare</a>.
+        </p>
+        <p>
+          Questo sito non usa cookie, non raccoglie statistiche e non chiede registrazione.
+          {
+            INDIRIZZO_PROGETTO && (
+              <>
+                {' '}
+                Il codice è aperto: <a href={INDIRIZZO_PROGETTO}>il progetto è su GitHub</a>.
+              </>
+            )
+          }
+        </p>
+      </div>
+    </footer>
+    <script is:inline>
+      // Porta avanti il mestiere e il tipo di paga anche dalle pagine senza comandi, come «Dati e fonti».
+      (function () {
+        var scelte = new URLSearchParams(location.search);
+        ['mestiere', 'paga'].forEach(function (nome) {
+          var valore = scelte.get(nome);
+          if (!valore || !/^[a-z-]+$/.test(valore)) return;
+          document.querySelectorAll('a[data-porta]').forEach(function (a) {
+            var u = new URL(a.href);
+            u.searchParams.set(nome, valore);
+            a.href = u.href;
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+anno,valore,unita,etichetta,fonte,nota
+1946,12919,lire al mese,dato,istat-asi-1954,Applicato (dal 1970 coadiutore); paga annua divisa per 13
+1947,22062,lire al mese,dato,istat-asi-1954,Applicato (dal 1970 coadiutore); paga annua divisa per 13
+1948,27448,lire al mese,dato,istat-asi-1954,Applicato (dal 1970 coadiutore); paga annua divisa per 13
+1949,29427,lire al mese,dato,istat-asi-1954,Applicato (dal 1970 coadiutore); paga annua divisa per 13
+1950,30972,lire al mese,dato,istat-asi-1954,Applicato (dal 1970 coadiutore); paga annua divisa per 13
+1951,31667,lire al mese,dato,istat-asi-1954,Applicato (dal 1970 coadiutore); paga annua divisa per 13
+1952,33786,lire al mese,dato,istat-asi-1954,Applicato (dal 1970 coadiutore); paga annua divisa per 13
+1953,35288,lire al mese,dato,istat-asi-1954,Applicato (dal 1970 coadiutore); paga annua divisa per 13
+1954,35410,lire al mese,stima,istat-asi-1955,Applicato (dal 1970 coadiutore); paga del 1953 aggiornata con la variazione pubblicata
+1955,39420,lire al mese,stima,istat-asi-1956,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio"
+1956,42320,lire al mese,stima,istat-asi-1957,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio"
+1957,45000,lire al mese,stima,istat-asi-1958,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio"
+1958,45000,lire al mese,stima,istat-asi-1959,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio"
+1959,46110,lire al mese,stima,istat-asi-1959,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio"
+1960,47220,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1960)"
+1961,47950,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1961, tav. 119)"
+1962,60690,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1962)"
+1963,74720,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1963)"
+1964,77680,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1964)"
+1965,83780,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1965)"
+1966,88970,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1966)"
+1967,90820,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1968)"
+1968,94230,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1969)"
+1969,100400,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1970)"
+1970,101700,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1971)"
+1971,104000,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1972, tav. 115)"
+1972,106900,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1973, tav. 102)"
+1973,158100,lire al mese,stima,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); stipendio e indennità del mese, senza straordinario; tredicesima calcolata sul solo stipendio (annuario 1974, tav. 108)"
+1974,164790,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1975, tav. 117)"
+1975,187902,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1976, tav. 117)"
+1976,234313,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1977, tav. 107)"
+1977,286599,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1978, tav. 85)"
+1978,339687,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1979, tav. 108)"
+1979,442054,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1980, tav. 134)"
+1980,582760,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1981, tav. 88)"
+1981,689285,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1982)"
+1982,792196,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1983, tav. 76)"
+1983,929500,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1984, tav. 53)"
+1984,1032769,lire al mese,dato,istat-annuari-lavoro,"Applicato (dal 1970 coadiutore); somma dei dodici mesi e della tredicesima, senza straordinario, divisa per 13 (annuario 1986)"
+1985,1147000,lire al mese,stima,istat150-10.21,"Applicato (dal 1970 coadiutore); tra il 1984 e il 1990, con l'indice Istat delle paghe pubbliche; nel 1990 cambia la fonte"
+1986,1218000,lire al mese,stima,istat150-10.21,"Applicato (dal 1970 coadiutore); tra il 1984 e il 1990, con l'indice Istat delle paghe pubbliche; nel 1990 cambia la fonte"
+1987,1348000,lire al mese,stima,istat150-10.21,"Applicato (dal 1970 coadiutore); tra il 1984 e il 1990, con l'indice Istat delle paghe pubbliche; nel 1990 cambia la fonte"
+1988,1540000,lire al mese,stima,istat150-10.21,"Applicato (dal 1970 coadiutore); tra il 1984 e il 1990, con l'indice Istat delle paghe pubbliche; nel 1990 cambia la fonte"
+1989,1719000,lire al mese,stima,istat150-10.21,"Applicato (dal 1970 coadiutore); tra il 1984 e il 1990, con l'indice Istat delle paghe pubbliche; nel 1990 cambia la fonte"
+1990,1961263,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1991,2092676,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1992,2136614,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1993,2155843,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1994,2170946,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1995,2227381,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1996,2314245,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1997,2448473,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1998,2482760,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+1999,2529930,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2000,2550172,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2001,2619029,lire al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2002,1352.62,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2003,1395.9,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2004,1439.17,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2005,1439.17,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2006,1519.38,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2007,1537.11,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2008,1618.71,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2009,1675.29,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2010,1686.46,euro al mese,dato,istat150-10.19,Paga contrattuale annua divisa per 13
+2011,1690,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2012,1690,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2013,1690,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2014,1690,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2015,1690,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2016,1690,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2017,1690,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2018,1745,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2019,1761,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2020,1764,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2021,1764,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2022,1851,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2023,1960,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2024,1907,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2025,2027,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto

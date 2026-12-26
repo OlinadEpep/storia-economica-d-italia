@@ -1,0 +1,81 @@
+anno,valore,unita,etichetta,fonte,nota
+1946,,,non disponibile,,Per il 1946 si conosce solo un indice di dicembre
+1947,21560,lire al mese,stima,istat-asi-1944-48,Riportato indietro con l'indice degli impiegati dell'industria: per il commercio non c'è un dato; paga di Roma
+1948,28090,lire al mese,stima,istat-asi-1952,Stipendio del 1949 riportato indietro con l'indice Istat del commercio; paga di Roma
+1949,30204,lire al mese,dato,istat-asi-1952,Stipendio mensile nei negozi di alimentari a Roma
+1950,31777,lire al mese,dato,istat-asi-1952,Stipendio mensile nei negozi di alimentari a Roma
+1951,33726,lire al mese,dato,istat-asi-1952,Stipendio mensile nei negozi di alimentari a Roma
+1952,34159,lire al mese,dato,istat-asi-1953,Stipendio mensile nei negozi di alimentari a Roma
+1953,35780,lire al mese,stima,istat-asi-1954,"Tra il 1952 e il 1954: il valore stampato per Roma (38.877) è fuori linea, probabile errore di stampa"
+1954,37161,lire al mese,dato,istat-annuari-lavoro,Paga annua divisa per 13; paga di Roma
+1955,37857,lire al mese,dato,istat-annuari-lavoro,Paga annua divisa per 13; paga di Roma
+1956,40254,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1957,45243,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1958,47160,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1959,49252,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1960,50728,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1961,52893,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1962,55271,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1963,62253,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1964,68432,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1965,73990,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1966,79294,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1967,81858,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1968,86292,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1969,89491,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1970,103715,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1971,112541,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1972,118067,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1973,137550,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1974,164286,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1975,213394,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13; paga di Roma
+1976,251033,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1977,337393,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1978,392036,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1979,462146,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1980,574674,lire al mese,dato,istat-annuari-lavoro,Paga annua divisa per 13
+1981,702504,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1982,821217,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1983,1040230,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1984,1072049,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1985,1235126,lire al mese,dato,istat-sommario-1985-17.2,Paga annua divisa per 13
+1986,1262000,lire al mese,stima,istat150-10.21,"Tra il 1985 e il 1990, con l'indice Istat delle paghe del commercio; nel 1990 cambia la fonte"
+1987,1300000,lire al mese,stima,istat150-10.21,"Tra il 1985 e il 1990, con l'indice Istat delle paghe del commercio; nel 1990 cambia la fonte"
+1988,1340000,lire al mese,stima,istat150-10.21,"Tra il 1985 e il 1990, con l'indice Istat delle paghe del commercio; nel 1990 cambia la fonte"
+1989,1371000,lire al mese,stima,istat150-10.21,"Tra il 1985 e il 1990, con l'indice Istat delle paghe del commercio; nel 1990 cambia la fonte"
+1990,1393772,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1991,1540124,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1992,1649479,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1993,1720406,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1994,1830505,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1995,1907390,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1996,1991320,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1997,2110802,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1998,2241679,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+1999,2356009,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2000,2386632,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2001,2417657,lire al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2002,1289.16,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2003,1318.39,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2004,1340.68,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2005,1419.98,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2006,1443.25,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2007,1474.03,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2008,1503.6,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2009,1559.48,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2010,1609.29,euro al mese,dato,istat150-10.20,Paga contrattuale annua divisa per 13
+2011,1640,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2012,1669,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2013,1704,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2014,1722,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2015,1736,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2016,1765,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2017,1784,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2018,1813,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2019,1816,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2020,1816,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2021,1816,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2022,1816,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2023,1842,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2024,1907,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto
+2025,1962,euro al mese,stima,istat-sdmx-155_318,Paga del 2010 aggiornata con l'indice Istat delle retribuzioni del contratto

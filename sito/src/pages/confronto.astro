@@ -1,0 +1,14 @@
+---
+import Scheda from '../componenti/Scheda.tsx';
+import Base from '../layouts/Base.astro';
+import { ULTIMO_ANNO } from '../lib/archivio.ts';
+import { titoloConfronto } from '../lib/titoli.ts';
+
+const PRIMO = 1975;
+const descrizione = 'Scegli due anni e confronta prezzi, paghe, inflazione, lavoro e conti dello Stato, con le stesse misure per entrambi.';
+---
+
+<Base titolo={titoloConfronto(PRIMO, ULTIMO_ANNO)} {descrizione} anno={PRIMO} sezione="confronto" canonico="/confronto/" conScelte
+  anteprima={{ indirizzo: `/anteprime/${PRIMO}.png`, testo: descrizione }}>
+  <Scheda client:load modo="confronto" primo={PRIMO} secondo={ULTIMO_ANNO} />
+</Base>

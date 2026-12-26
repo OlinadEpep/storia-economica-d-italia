@@ -1,0 +1,81 @@
+anno,valore,unita,etichetta,fonte,nota
+1946,9.8,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1947,6.6,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1948,4.6,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1949,2.8,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1950,2.4,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1951,3.9,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1952,4.1,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1953,2.3,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1954,1.8,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1955,2,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1956,1.5,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1957,1.1,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1958,1,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1959,1,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1960,0.3,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1961,0.6,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1962,0.9,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1963,0.3,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1964,2.4,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1965,2.7,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1966,1.6,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1967,1,% del PIL,dato,fmi-finanze-pubbliche,"Solo lo Stato centrale, senza gli enti locali"
+1968,2.5,% del PIL,dato,fmi-finanze-pubbliche,
+1969,2.9,% del PIL,dato,fmi-finanze-pubbliche,
+1970,3.2,% del PIL,dato,fmi-finanze-pubbliche,
+1971,4.7,% del PIL,dato,fmi-finanze-pubbliche,
+1972,6.8,% del PIL,dato,fmi-finanze-pubbliche,
+1973,6.4,% del PIL,dato,fmi-finanze-pubbliche,
+1974,6.2,% del PIL,dato,fmi-finanze-pubbliche,
+1975,10.3,% del PIL,dato,fmi-finanze-pubbliche,
+1976,7.9,% del PIL,dato,fmi-finanze-pubbliche,
+1977,7,% del PIL,dato,fmi-finanze-pubbliche,
+1978,8.5,% del PIL,dato,fmi-finanze-pubbliche,
+1979,8.2,% del PIL,dato,fmi-finanze-pubbliche,
+1980,6.8,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1981,10.6,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1982,9.7,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1983,9.8,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1984,11.1,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1985,12,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1986,11.6,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1987,11.1,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1988,10.7,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1989,11,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1990,11,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1991,11,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1992,10,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1993,9.7,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1994,8.8,% del PIL,dato,istat150-12.17;istat-pil-1861-2015,Importo della tavola 12.17 diviso per il PIL
+1995,7.2,% del PIL,dato,eurostat-gov_10dd_edpt1,
+1996,6.6,% del PIL,dato,eurostat-gov_10dd_edpt1,
+1997,3,% del PIL,dato,eurostat-gov_10dd_edpt1,
+1998,3,% del PIL,dato,eurostat-gov_10dd_edpt1,
+1999,1.8,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2000,2.4,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2001,3.2,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2002,2.9,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2003,3.2,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2004,3.5,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2005,4.1,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2006,3.6,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2007,1.3,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2008,2.6,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2009,5.1,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2010,4.2,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2011,3.5,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2012,3,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2013,2.9,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2014,2.8,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2015,2.5,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2016,2.4,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2017,2.5,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2018,2.2,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2019,1.5,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2020,9.4,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2021,8.9,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2022,8.1,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2023,7.1,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2024,3.4,% del PIL,dato,eurostat-gov_10dd_edpt1,
+2025,3.1,% del PIL,dato,eurostat-gov_10dd_edpt1,
